@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Solving First-Boot PRoot Timeouts, Java 8 Mismatches &amp; BDS Init Errors in Minexa | Minexa</title>
+  <meta name="description" content="Quick fixes for slow initial rootfs probes on budget devices, why Java 8 requires Ubuntu 20.04 (focal), and how to recover BDS gen=2 environments.">
+  <meta name="keywords" content="Minexa PRoot Timeout, BDS Init Error, Java 8 Ubuntu Focal">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-troubleshooting-bds-and-proot-timeouts.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Solving First-Boot PRoot Timeouts, Java 8 Mismatches &amp; BDS Init Errors in Minexa | Minexa">
+  <meta property="og:description" content="Quick fixes for slow initial rootfs probes on budget devices, why Java 8 requires Ubuntu 20.04 (focal), and how to recover BDS gen=2 environments.">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-troubleshooting-bds-and-proot-timeouts.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Solving First-Boot PRoot Timeouts, Java 8 Mismatches &amp; BDS Init Errors in Minexa | Minexa">
+  <meta name="twitter:description" content="Quick fixes for slow initial rootfs probes on budget devices, why Java 8 requires Ubuntu 20.04 (focal), and how to recover BDS gen=2 environments.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Solving First-Boot PRoot Timeouts, Java 8 Mismatches & BDS Init Errors in Minexa", "description": "Quick fixes for slow initial rootfs probes on budget devices, why Java 8 requires Ubuntu 20.04 (focal), and how to recover BDS gen=2 environments.", "keywords": "Minexa PRoot Timeout, BDS Init Error, Java 8 Ubuntu Focal", "inLanguage": "en", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-troubleshooting-bds-and-proot-timeouts.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Use Cases & Tuning", "item": "https://lovehutaocute.github.io/minexa-articles/category-en-usecases.html"}, {"@type": "ListItem", "position": 3, "name": "Solving First-Boot PRoot Timeouts, Java 8 Mismatches & BDS Init Errors in Minexa", "item": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-troubleshooting-bds-and-proot-timeouts.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="">中文专栏 (70)</a>
+      <a href="../en.html" class="active">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a> /
+    <a href="../category-en-usecases.html">Use Cases &amp; Tuning</a> /
+    <span>Solving First-Boot PRoot Timeouts, Java 8 Mismatches &amp; BDS Init Errors in Minexa</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">Use Cases &amp; Tuning</span>
+        <span>English</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>3 min read</span>
+      </div>
+      <h1>Solving First-Boot PRoot Timeouts, Java 8 Mismatches &amp; BDS Init Errors in Minexa</h1>
+      <p class="lead">Quick fixes for slow initial rootfs probes on budget devices, why Java 8 requires Ubuntu 20.04 (focal), and how to recover BDS gen=2 environments.</p>
+      <div class="card-meta"><span class="tag">#Minexa PRoot Timeout</span><span class="tag">#BDS Init Error</span><span class="tag">#Java 8 Ubuntu Focal</span></div>
+    </header>
+    <div class="article-body">
+      <h2>Common Edge Cases Solved</h2>
+<ul><li><strong>Slow First Container Probe</strong>: Unpacking 10,000+ rootfs files on slower flash can take 1–3 minutes on first entry; Minexa allows a generous <code>180s</code> probe timeout (<code>ROOTFS_PROBE_TIMEOUT_MS</code>) and caches <code>.mineserve-exec-repaired</code> afterward.</li><li><strong>Java 8 Missing?</strong>: Switch the PRoot distro pill from <code>Ubuntu 22.04 (jammy)</code> to <code>Ubuntu 20.04 (focal)</code>.</li><li><strong>BDS Re-Init Prompt</strong>: If upgrading from an older gen=1 install, tap re-initialize in the BDS tab—your worlds and PRoot rootfs remain untouched.</li></ul>
+      <div class="callout">
+  <strong>🚀 Try Minexa — Rootless Minecraft Server Manager for Android</strong>
+  <p>Supports Android 8.0–16 (arm64-v8a), 18 core options including Paper, Purpur, Fabric, Forge, NeoForge, PowerNukkitX, PocketMine-MP, Allay, and official BDS via box64.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Download Latest APK on GitHub</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">View Source Code (GPL v3.0)</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Manual</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>Related Guides &amp; Technical Articles</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">Use Cases &amp; Tuning</span></div>
+  <h3><a href="en-minexa-usecase-24-7-home-server-old-flagship.html">Repurposing a Retired Snapdragon Phone Into a Silent 24/7 Home Minecraft Node</a></h3>
+  <p>Practical thermal, charging, keep-alive, and scheduled-reboot tips for running a continuous family or friend SMP server on a spare Android handset.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Use Cases &amp; Tuning</span></div>
+  <h3><a href="en-minexa-usecase-ai-devops-with-claude.html">Conversational DevOps: Managing Your Phone Minecraft Server With Claude via MCP</a></h3>
+  <p>Forward port 8931 over ADB or trusted LAN and let an AI coding assistant inspect logs, diagnose crashes, tune view-distance, and manage plugins.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Use Cases &amp; Tuning</span></div>
+  <h3><a href="en-minexa-usecase-plugin-dev-portable-testbed.html">A Portable Sandbox for Bukkit, Paper &amp; Fabric Developers on the Go</a></h3>
+  <p>Test JAR builds across Paper, Purpur, Leaves, and Spigot right from your pocket using Minexa&#x27;s FTP server, Raw PTY logs, and multi-core switching.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Use Cases &amp; Tuning</span></div>
+  <h3><a href="en-minexa-tuning-ram-tps-and-view-distance.html">Mobile TPS &amp; Memory Tuning: Getting Smooth 20 TPS on 4 GB–12 GB Android Devices</a></h3>
+  <p>Avoid Android Low Memory Killer (LMK) crashes and lag spikes by sizing JVM heap under 60% RAM, trimming view-distance, and pruning unused chunks.</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa | Minexa</title>
+  <meta name="description" content="A concise step-by-step walkthrough from installing the Minexa arm64-v8a APK and granting storage access to installing Java 21 and connecting over LAN.">
+  <meta name="keywords" content="Minexa Quickstart, Android PaperMC Tutorial, How to Host MC on Phone">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-5-minute-quickstart-guide.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa | Minexa">
+  <meta property="og:description" content="A concise step-by-step walkthrough from installing the Minexa arm64-v8a APK and granting storage access to installing Java 21 and connecting over LAN.">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-5-minute-quickstart-guide.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa | Minexa">
+  <meta name="twitter:description" content="A concise step-by-step walkthrough from installing the Minexa arm64-v8a APK and granting storage access to installing Java 21 and connecting over LAN.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa", "description": "A concise step-by-step walkthrough from installing the Minexa arm64-v8a APK and granting storage access to installing Java 21 and connecting over LAN.", "keywords": "Minexa Quickstart, Android PaperMC Tutorial, How to Host MC on Phone", "inLanguage": "en", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-5-minute-quickstart-guide.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Setup & Core Guides", "item": "https://lovehutaocute.github.io/minexa-articles/category-en-guides.html"}, {"@type": "ListItem", "position": 3, "name": "5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa", "item": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-5-minute-quickstart-guide.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="">中文专栏 (70)</a>
+      <a href="../en.html" class="active">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a> /
+    <a href="../category-en-guides.html">Setup &amp; Core Guides</a> /
+    <span>5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">Setup &amp; Core Guides</span>
+        <span>English</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>3 min read</span>
+      </div>
+      <h1>5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa</h1>
+      <p class="lead">A concise step-by-step walkthrough from installing the Minexa arm64-v8a APK and granting storage access to installing Java 21 and connecting over LAN.</p>
+      <div class="card-meta"><span class="tag">#Minexa Quickstart</span><span class="tag">#Android PaperMC Tutorial</span><span class="tag">#How to Host MC on Phone</span></div>
+    </header>
+    <div class="article-body">
+      <h2>Prerequisites</h2>
+<ul><li>Android 8.0 (API 26) or newer, <code>arm64-v8a</code> device, 4 GB+ RAM recommended.</li><li>Download <code>Minexa-arm64-v8a-release.apk</code> from GitHub Releases.</li></ul><h2>Five Steps to Go Live</h2>
+<ul><li><strong>1. Grant All Files Access</strong> (Android 11+) so servers persist safely in <code>/storage/emulated/0/Minexa/Minecraftserver/</code>.</li><li><strong>2. Install a JDK</strong> under *Dependencies &amp; Environment* — pick <strong>Termux/Host JDK 21</strong> (or Pojav JRE 21) for modern 1.20.5+ servers.</li><li><strong>3. Download Paper</strong> from the Download tab. Minexa fetches live versions from PaperMC v3 API and writes <code>eula=true</code> automatically if missing.</li><li><strong>4. Start the Server</strong> from the Dashboard and monitor live output in the VT100 PTY Terminal until <code>Done (...)!</code> appears.</li><li><strong>5. Join on LAN</strong> using the device IP shown on the Dashboard (port <code>25565</code> for Java, <code>19132</code> UDP for Bedrock).</li></ul>
+      <div class="callout">
+  <strong>🚀 Try Minexa — Rootless Minecraft Server Manager for Android</strong>
+  <p>Supports Android 8.0–16 (arm64-v8a), 18 core options including Paper, Purpur, Fabric, Forge, NeoForge, PowerNukkitX, PocketMine-MP, Allay, and official BDS via box64.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Download Latest APK on GitHub</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">View Source Code (GPL v3.0)</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Manual</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>Related Guides &amp; Technical Articles</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">Setup &amp; Core Guides</span></div>
+  <h3><a href="en-minexa-choosing-java-vendor-termux-fcl-proot.html">Termux JDK vs. Pojav JRE vs. PRoot Container: Choosing the Right Java Runtime in Minexa</a></h3>
+  <p>Understand the exact version matrix for Minexa&#x27;s three Java sources—and why Java 8 lives exclusively in PRoot Ubuntu 20.04 (focal) while Java 25 is host-only.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Setup &amp; Core Guides</span></div>
+  <h3><a href="en-minexa-18-server-cores-cheat-sheet.html">All 18 Server Cores in Minexa Explained: Paper, Purpur, Fabric, NeoForge, BDS &amp; More</a></h3>
+  <p>A practical cheat sheet comparing every downloadable core in Minexa—from Paper forks and mod loaders to Velocity proxies and Bedrock engines.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Setup &amp; Core Guides</span></div>
+  <h3><a href="en-minexa-official-bedrock-bds-box64-guide.html">Running Mojang&#x27;s Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa</a></h3>
+  <p>How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Setup &amp; Core Guides</span></div>
+  <h3><a href="en-minexa-import-mrpack-zip-and-folders.html">Importing Existing Servers &amp; Modrinth .mrpack Modpacks Into Minexa</a></h3>
+  <p>Move an existing server or `.mrpack` modpack onto your Android phone effortlessly—with automatic client-only mod filtering, SHA-1 checks, and core detection.</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

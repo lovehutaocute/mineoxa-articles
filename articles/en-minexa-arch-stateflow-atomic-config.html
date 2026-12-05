@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa | Minexa</title>
+  <meta name="description" content="How `ServerRepository` eliminates stale snapshot overwrites using `MutableStateFlow.updateAndGet`, `Channel.CONFLATED` 300 ms debounce, and decode-failure guards.">
+  <meta name="keywords" content="Kotlin StateFlow Atomic, DataStore Race Condition, Minexa ServerRepository">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-stateflow-atomic-config.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa | Minexa">
+  <meta property="og:description" content="How `ServerRepository` eliminates stale snapshot overwrites using `MutableStateFlow.updateAndGet`, `Channel.CONFLATED` 300 ms debounce, and decode-failure guards.">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-stateflow-atomic-config.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa | Minexa">
+  <meta name="twitter:description" content="How `ServerRepository` eliminates stale snapshot overwrites using `MutableStateFlow.updateAndGet`, `Channel.CONFLATED` 300 ms debounce, and decode-failure guards.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa", "description": "How `ServerRepository` eliminates stale snapshot overwrites using `MutableStateFlow.updateAndGet`, `Channel.CONFLATED` 300 ms debounce, and decode-failure guards.", "keywords": "Kotlin StateFlow Atomic, DataStore Race Condition, Minexa ServerRepository", "inLanguage": "en", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-stateflow-atomic-config.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Deep Tech Architecture", "item": "https://lovehutaocute.github.io/minexa-articles/category-en-architecture.html"}, {"@type": "ListItem", "position": 3, "name": "Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa", "item": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-stateflow-atomic-config.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="">中文专栏 (70)</a>
+      <a href="../en.html" class="active">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a> /
+    <a href="../category-en-architecture.html">Deep Tech Architecture</a> /
+    <span>Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">Deep Tech Architecture</span>
+        <span>English</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>3 min read</span>
+      </div>
+      <h1>Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa</h1>
+      <p class="lead">How <code>ServerRepository</code> eliminates stale snapshot overwrites using <code>MutableStateFlow.updateAndGet</code>, <code>Channel.CONFLATED</code> 300 ms debounce, and decode-failure guards.</p>
+      <div class="card-meta"><span class="tag">#Kotlin StateFlow Atomic</span><span class="tag">#DataStore Race Condition</span><span class="tag">#Minexa ServerRepository</span></div>
+    </header>
+    <div class="article-body">
+      <h2>Protecting User Configuration Under Concurrency</h2>
+<p>Concurrent UI edits, distro switches (<code>applyRuntimeSelection</code>), and auto-Java upgrades used to risk clobbering each other across debounce windows. Minexa now routes every mutation through atomic <code>updateAndGet</code> on the authoritative <code>McConfig</code> state, emits only complete snapshots to a 300 ms <code>Channel.CONFLATED</code> saver, and blocks writes if disk decoding fails so defaults never overwrite corrupted files.</p>
+      <div class="callout">
+  <strong>🚀 Try Minexa — Rootless Minecraft Server Manager for Android</strong>
+  <p>Supports Android 8.0–16 (arm64-v8a), 18 core options including Paper, Purpur, Fabric, Forge, NeoForge, PowerNukkitX, PocketMine-MP, Allay, and official BDS via box64.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Download Latest APK on GitHub</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">View Source Code (GPL v3.0)</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Manual</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>Related Guides &amp; Technical Articles</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">Deep Tech Architecture</span></div>
+  <h3><a href="en-minexa-arch-android16-wx-and-16kb-pages.html">Targeting Android 16 (API 36) &amp; 16 KB Memory Pages in a Rootless Server App</a></h3>
+  <p>How Minexa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside `nativeLibraryDir` and locking `.so` files to `0444`.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Deep Tech Architecture</span></div>
+  <h3><a href="en-minexa-arch-pure-kotlin-apt-client.html">Replacing a 50 MB Termux Bootstrap With a Pure-Kotlin APT &amp; .deb Extractor</a></h3>
+  <p>Inside `TermuxAptClient` and `DebArchiveExtractor`: parsing RFC822 `Packages`, resolving minimal JDK dependency closures, and stripping X11/audio bloat.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Deep Tech Architecture</span></div>
+  <h3><a href="en-minexa-arch-libphploader-userspace-elf.html">Inside `libphploader.so`: A User-Space Static ELF Loader With SECCOMP `flock()` Translation</a></h3>
+  <p>How Minexa executes an aarch64 static PHP binary on strict Android FUSE storage without RW→RX violations or FUSE file-locking failures.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Deep Tech Architecture</span></div>
+  <h3><a href="en-minexa-arch-bds-dt-needed-and-zstd-workaround.html">Why Minexa Bundles box64 &amp; Parses ELF64 `DT_NEEDED` for Historical BDS Builds</a></h3>
+  <p>Solving Android 14+ ART `sun.misc.Unsafe` zstd crashes and automatically resolving x86_64 `.so` dependency closures for 123 Bedrock Dedicated Server builds.</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

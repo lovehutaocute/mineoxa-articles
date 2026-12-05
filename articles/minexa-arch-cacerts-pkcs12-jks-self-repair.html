@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案 | Minexa</title>
+  <meta name="description" content="一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。">
+  <meta name="keywords" content="trustAnchors parameter must be non-empty, Android Java证书库, JKS PKCS12, Minexa 1.5.7">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-cacerts-pkcs12-jks-self-repair.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案 | Minexa">
+  <meta property="og:description" content="一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-cacerts-pkcs12-jks-self-repair.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案 | Minexa">
+  <meta name="twitter:description" content="一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案", "description": "一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。", "keywords": "trustAnchors parameter must be non-empty, Android Java证书库, JKS PKCS12, Minexa 1.5.7", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-cacerts-pkcs12-jks-self-repair.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "底层技术解析", "item": "https://lovehutaocute.github.io/minexa-articles/category-tech.html"}, {"@type": "ListItem", "position": 3, "name": "彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-cacerts-pkcs12-jks-self-repair.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-tech.html">底层技术解析</a> /
+    <span>彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">底层技术解析</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案</h1>
+      <p class="lead">一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。</p>
+      <div class="card-meta"><span class="tag">#trustAnchors parameter must be non-empty</span><span class="tag">#Android Java证书库</span><span class="tag">#JKS PKCS12</span><span class="tag">#Minexa 1.5.7</span></div>
+    </header>
+    <div class="article-body">
+      <h2>两层极其隐蔽的 JDK 底层差异</h2>
+<p>许多安卓开服器都遇到过：明明系统里有 100 多张 CA 证书，一到正版登录验证或访问 Modrinth/Paper API 时 JVM 就抛出 <code>trustAnchors parameter must be non-empty</code>。Minexa 在 1.5.7 版本彻底定位了两条深层根因：</p>
+<ul><li><strong>编码格式冲突</strong>：Android Conscrypt 写出的 PKCS12 使用 <strong>BER 不定长编码</strong>（头字节 <code>30 80</code>），而 OpenJDK 的 <code>DerInputStream</code> 只认定长 DER，结果读成 <strong>0 个条目且不报错</strong>。</li><li><strong>无口令读盘行为差异</strong>：JDK <code>TrustStoreManager</code> 加载 <code>cacerts</code> 时传入空口令 <code>null</code>，JKS 格式会跳过完整性校验照常读出锚点，而 PKCS12 在部分实现下会静默返回 0 条目。</li></ul><h2>Minexa 的终极解法：`rebuildStoreWithJdk`</h2>
+<p>所有后续要给 JDK 读取的信任库，不再由 Android API 直接生成，而是导出 PEM 后以 JEP 330 单文件源码模式调用 JDK 自己运行 <code>RebuildTrustStore.java</code> 生成标准 <strong>JKS</strong> 库，再通过 <code>keytool</code>（锁定 <code>LANG=en_US</code> 并带超时线程）复检通过后才替换原文件。实测在 Android 16 真机 JDK 25 下 <code>accepted anchors=150</code>，开箱即稳。</p>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-pure-kotlin-apt-and-deb-extractor.html">技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so</a></h3>
+  <p>硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-four-runtime-pipelines-explained.html">四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘</a></h3>
+  <p>深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-atomic-config-and-debounce-safety.html">并发修改配置从不互相覆盖：Minexa 的权威 StateFlow 原子读改写与容错落盘</a></h3>
+  <p>探讨 Android 工程中极易忽略的并发竞态：Minexa 如何用 `MutableStateFlow.updateAndGet` + `Channel.CONFLATED` 消灭配置丢失 Bug。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-bds-elf-dependency-self-healing.html">让 123 个历史版 BDS 在手机上自愈启动：Minexa 的 ELF64 DT_NEEDED 解析与兼容库闭包</a></h3>
+  <p>揭秘 `BdsElfDeps` 与 `BdsCompatLibs`：如何在不依赖桌面包管理器的情况下，自动解析 x86_64 动态库依赖并补齐 `libnsl.so.1` 等老版本库。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

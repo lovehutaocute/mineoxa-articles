@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略 | Minexa</title>
+  <meta name="description" content="从 JVM 内存设置黄金比例、视距与模拟距离裁剪、核心更换到定期区块清理，全面提升安卓端 Minecraft 服务端的流畅度。">
+  <meta name="keywords" content="手机开服卡顿, TPS优化, MC内存分配, 视距优化">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-oom-cpu-and-tps-tuning.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略 | Minexa">
+  <meta property="og:description" content="从 JVM 内存设置黄金比例、视距与模拟距离裁剪、核心更换到定期区块清理，全面提升安卓端 Minecraft 服务端的流畅度。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-oom-cpu-and-tps-tuning.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略 | Minexa">
+  <meta name="twitter:description" content="从 JVM 内存设置黄金比例、视距与模拟距离裁剪、核心更换到定期区块清理，全面提升安卓端 Minecraft 服务端的流畅度。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略", "description": "从 JVM 内存设置黄金比例、视距与模拟距离裁剪、核心更换到定期区块清理，全面提升安卓端 Minecraft 服务端的流畅度。", "keywords": "手机开服卡顿, TPS优化, MC内存分配, 视距优化", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-oom-cpu-and-tps-tuning.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "避坑指南与排错", "item": "https://lovehutaocute.github.io/minexa-articles/category-troubleshoot.html"}, {"@type": "ListItem", "position": 3, "name": "手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-oom-cpu-and-tps-tuning.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-troubleshoot.html">避坑指南与排错</a> /
+    <span>手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">避坑指南与排错</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略</h1>
+      <p class="lead">从 JVM 内存设置黄金比例、视距与模拟距离裁剪、核心更换到定期区块清理，全面提升安卓端 Minecraft 服务端的流畅度。</p>
+      <div class="card-meta"><span class="tag">#手机开服卡顿</span><span class="tag">#TPS优化</span><span class="tag">#MC内存分配</span><span class="tag">#视距优化</span></div>
+    </header>
+    <div class="article-body">
+      <h2>手机端性能调优的三个最高性价比开关</h2>
+<ul><li><strong>黄金内存公式（不超过可用 RAM 的 60%）</strong>：4GB 手机建议设为 <code>1024–1536 MB</code>；6GB/8GB 手机建议 <code>2048–3072 MB</code>；12GB+ 旗舰机可给到 <code>4096 MB</code>（上限可设至 65536 MB，但设太大反而加剧 GC 停顿并触发系统杀后台）。</li><li><strong>调低 <code>view-distance</code> 与 <code>simulation-distance</code></strong>：在配置页把视距从默认 <code>10</code> 降到 <code>6–8</code>，模拟距离降到 <code>4–6</code>，服务端 CPU 与内存压力可瞬间下降一半。</li><li><strong>优先选用 Paper / Purpur / Leaf</strong>：相比纯原版 Vanilla，这三款优化核心在生物 AI 激活范围与异步区块读取上优势巨大。</li></ul><h2>进阶瘦身与实体排查</h2>
+<p>定期使用 Minexa 的「区块优化器」清理跑图留下的无人居住区块，同时用 <code>/tps</code> 与实体清理指令检查是否有人造了失控的刷怪塔或堆叠了上千只鸡/矿车。</p>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">避坑指南与排错</span></div>
+  <h3><a href="minexa-troubleshoot-server-start-fail-and-crash.html">开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法</a></h3>
+  <p>遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Minexa 运行诊断、PRoot 自检与终端日志快速定位元凶。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">避坑指南与排错</span></div>
+  <h3><a href="minexa-troubleshoot-mod-and-plugin-conflicts.html">装完模组或插件服务器就起不来了？用 Minexa 启停开关与日志关键词秒抓元凶</a></h3>
+  <p>面对动辄上百个文件的整合包冲突，教你在 Minexa 中看懂 `MissingMod`、`Mixin apply failed` 与 `ClassNotFoundException`，用二分法迅速救服。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">避坑指南与排错</span></div>
+  <h3><a href="minexa-troubleshoot-read-logs-in-30-seconds.html">小白看日志不求人：30 秒在 Minexa 终端与崩溃报告里读懂常见英文报错</a></h3>
+  <p>总结 Minecraft 服务端日志中最常见的 8 个关键信号（EULA、端口占用、正版验证、Java 版本错配、Watchdog 卡死），看懂一行就能自己修好。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">避坑指南与排错</span></div>
+  <h3><a href="minexa-troubleshoot-bds-and-box64-errors.html">BDS 启动报错 exit=255 或提示缺 .so 库怎么办？Minexa BDS 环境排查指南</a></h3>
+  <p>汇总运行官方基岩版 BDS 时的典型故障：忘记初始化环境、历史版本缺 x86_64 兼容库、存储空间不足或降级存档警告处理。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

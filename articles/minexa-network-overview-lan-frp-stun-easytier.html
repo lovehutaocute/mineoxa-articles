@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型 | Minexa</title>
+  <meta name="description" content="没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。">
+  <meta name="keywords" content="手机开服联机, Minexa内网穿透, 怎么让朋友进服, MC联机方式对比">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-network-overview-lan-frp-stun-easytier.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型 | Minexa">
+  <meta property="og:description" content="没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-network-overview-lan-frp-stun-easytier.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型 | Minexa">
+  <meta name="twitter:description" content="没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型", "description": "没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。", "keywords": "手机开服联机, Minexa内网穿透, 怎么让朋友进服, MC联机方式对比", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-network-overview-lan-frp-stun-easytier.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "公网联机与穿透", "item": "https://lovehutaocute.github.io/minexa-articles/category-network.html"}, {"@type": "ListItem", "position": 3, "name": "怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-network-overview-lan-frp-stun-easytier.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-network.html">公网联机与穿透</a> /
+    <span>怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">公网联机与穿透</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型</h1>
+      <p class="lead">没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。</p>
+      <div class="card-meta"><span class="tag">#手机开服联机</span><span class="tag">#Minexa内网穿透</span><span class="tag">#怎么让朋友进服</span><span class="tag">#MC联机方式对比</span></div>
+    </header>
+    <div class="article-body">
+      <h2>四种方式一张表定乾坤</h2>
+<div class="table-wrap"><table><thead><tr><th>联机方案</th><th>好友需要装额外软件吗？</th><th>适用网络条件</th><th>Minexa 支持细节</th></tr></thead><tbody><tr><td>局域网直连</td><td>不需要</td><td>同一 Wi-Fi / 热点下</td><td>概览页直接展示手机 LAN IP 与端口，一键复制</td></tr><tr><td>FRP 内网穿透</td><td>不需要（输域名:端口直连）</td><td>任何网络（最稳妥通用）</td><td>支持自建 frp（TOML）、SakuraFrp 与 ME Frp</td></tr><tr><td>STUN 直连打洞</td><td>不需要</td><td>仅 <strong>TCP + 全锥形 NAT1</strong></td><td>内置 6 台 STUN 服务器（无 UDP/无中继）</td></tr><tr><td>EasyTier 组网</td><td>需要（每位玩家装客户端进同网）</td><td>P2P 优先，失败可中继</td><td>需下载引擎并授予 VPN 权限，支持扫码邀请</td></tr></tbody></table></div><h2>给新手的选型口诀</h2>
+<ul><li>同学在同一个寝室或家里客厅 → 直接<strong>局域网</strong>，零延迟不折腾。</li><li>跨省跨网联机且想让朋友直接输入地址进服 → 首选 <strong>SakuraFrp / ME Frp / 自建 frp</strong>。</li><li>双方都愿意装一个轻量客户端、想跑超大流量 mod 服或直接连基岩版 UDP → 推荐 <strong>EasyTier</strong>。</li></ul>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-sakurafrp-and-mefrp-step-by-step.html">SakuraFrp 与 ME Frp 保姆级配置：在 Minexa 里 3 分钟打通公网联机</a></h3>
+  <p>手把手演示如何在 Minexa 网络页使用 Token 直连 SakuraFrp 与 ME Frp 官方 API，以及端口变更自动重读防踩坑技巧。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-self-hosted-frp-toml-guide.html">拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透</a></h3>
+  <p>详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-stun-nat1-direct-hole-punching.html">不花一分钱也不限速：Minexa 内置 STUN 打洞直连的原理与使用门槛</a></h3>
+  <p>实话实说 STUN 直连的能力边界：内置 6 台 STUN 服务器实现 TCP NAT1 零中继直连，哪些宽带环境能成功，哪些情况应该转用 FRP。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-easytier-mesh-vpn-gaming.html">基岩版与重度 Mod 服的联机福音：Minexa + EasyTier 异地组网与二维码邀请教程</a></h3>
+  <p>当移动网络遇上对称型 NAT 或需要超大流量传输整合包材质时，用 Minexa 内置的 EasyTier 引擎构建加密虚拟局域网。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

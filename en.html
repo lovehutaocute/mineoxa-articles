@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Minexa English Guides &amp; Deep-Dives (50 Articles)</title>
+  <meta name="description" content="50 original English guides covering Minexa, the rootless Android Minecraft server manager for Java &amp; Bedrock editions, box64 BDS, MCP 57 tools, and Android 16 architecture.">
+  <meta name="keywords" content="Minexa, MineServe Mobile, Android Minecraft Server, 手机开服, 安卓MC服务端, BDS box64, PaperMC Android, MCP Minecraft">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/en.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Minexa English Guides &amp; Deep-Dives (50 Articles)">
+  <meta property="og:description" content="50 original English guides covering Minexa, the rootless Android Minecraft server manager for Java &amp; Bedrock editions, box64 BDS, MCP 57 tools, and Android 16 architecture.">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/en.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Minexa English Guides &amp; Deep-Dives (50 Articles)">
+  <meta name="twitter:description" content="50 original English guides covering Minexa, the rootless Android Minecraft server manager for Java &amp; Bedrock editions, box64 BDS, MCP 57 tools, and Android 16 architecture.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Minexa", "alternateName": "MineServe Mobile", "operatingSystem": "Android 8.0+", "applicationCategory": "UtilitiesApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lovehutaocute/Minexa", "downloadUrl": "https://github.com/lovehutaocute/Minexa/releases", "softwareVersion": "1.5.8+", "description": "Run Minecraft Java and Bedrock servers directly on Android without root."}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html" class="">全部文章 (120)</a>
+      <a href="zh.html" class="">中文专栏 (70)</a>
+      <a href="en.html" class="active">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hero">
+    <h1>Minexa English Guides &amp; Deep-Dives (50 Articles)</h1>
+    <p>50 original English guides covering Minexa, the rootless Android Minecraft server manager for Java &amp; Bedrock editions, box64 BDS, MCP 57 tools, and Android 16 architecture.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 Minexa APK</a>
+      <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub 源码</a>
+    </div>
+    <div class="stats-strip">
+      <div class="stat-box"><div class="stat-val">50</div><div class="stat-lbl">当前收录文章数</div></div>
+      <div class="stat-box"><div class="stat-val">18</div><div class="stat-lbl">支持 Minecraft 核心选项</div></div>
+      <div class="stat-box"><div class="stat-val">57</div><div class="stat-lbl">内置 MCP 远程管理工具</div></div>
+      <div class="stat-box"><div class="stat-val">0 Root</div><div class="stat-lbl">Android 8–16 原生免 Root</div></div>
+    </div>
+  </section>
+
+  <section class="toolbar" aria-label="Search and filter articles">
+    <input id="article-search" class="search-input" type="search" placeholder="搜索文章标题、核心（Paper/Fabric/BDS）、功能（MCP/穿透/待机唤醒）..." aria-label="Search articles">
+    <div class="stat-lbl">显示 <strong id="visible-count">50</strong> 篇</div>
+  </section>
+
+  <div class="filter-chips"><button class="chip active" data-filter="all">全部显示</button><button class="chip" data-filter="en-overview">Overview &amp; Comparisons (7)</button><button class="chip" data-filter="en-guides">Setup &amp; Core Guides (13)</button><button class="chip" data-filter="en-features">Standout Features (11)</button><button class="chip" data-filter="en-networking">Multiplayer &amp; Tunnels (7)</button><button class="chip" data-filter="en-architecture">Deep Tech Architecture (6)</button><button class="chip" data-filter="en-usecases">Use Cases &amp; Tuning (6)</button></div>
+
+  <section class="grid article-grid" style="margin-top:20px;">
+    <article class="card" data-category="en-overview" data-lang="en" data-search="Minexa: Run Full Minecraft Java &amp; Bedrock Servers on Android Without Root Meet Minexa (formerly MineServe Mobile), an open-source GPLv3 Android app supporting Android 8.0–16 (targetSdk 36, 16 KB page-aligned) with 18 core options, box64 BDS, and 57 MCP tools. Minexa Android Minecraft Server No Root MC Server targetSdk 36 MineServe Mobile Overview &amp; Comparisons">
+  <div class="card-meta">
+    <span class="tag">Overview &amp; Comparisons</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-rootless-android-minecraft-server-overview.html">Minexa: Run Full Minecraft Java &amp; Bedrock Servers on Android Without Root</a></h2>
+  <p>Meet Minexa (formerly MineServe Mobile), an open-source GPLv3 Android app supporting Android 8.0–16 (targetSdk 36, 16 KB page-aligned) with 18 core options, box64 BDS, and 57 MCP tools.</p>
+</article><article class="card" data-category="en-overview" data-lang="en" data-search="Minexa vs. Manual Termux Server Setup: Why Native Runtime Architecture Matters Compare DIY Termux + proot shell scripts against Minexa&#x27;s pure-Kotlin APT client, four isolated runtimes, interactive PTY, and automated crash diagnostics. Minexa vs Termux Android Termux Minecraft Pure Kotlin APT W^X Android Overview &amp; Comparisons">
+  <div class="card-meta">
+    <span class="tag">Overview &amp; Comparisons</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-vs-manual-termux-hosting.html">Minexa vs. Manual Termux Server Setup: Why Native Runtime Architecture Matters</a></h2>
+  <p>Compare DIY Termux + proot shell scripts against Minexa&#x27;s pure-Kotlin APT client, four isolated runtimes, interactive PTY, and automated crash diagnostics.</p>
+</article><article class="card" data-category="en-overview" data-lang="en" data-search="Spare Android Phone vs. Cloud VPS: The Economics of Hosting With Minexa Why a retired Snapdragon 865/870 phone running Minexa outperforms budget shared Minecraft hosts in RAM, NVMe/UFS speed, and long-term cost. Free Minecraft Hosting Spare Phone Server Minexa Economics Self Hosted MC Overview &amp; Comparisons">
+  <div class="card-meta">
+    <span class="tag">Overview &amp; Comparisons</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-cost-comparison-spare-phone-vs-vps.html">Spare Android Phone vs. Cloud VPS: The Economics of Hosting With Minexa</a></h2>
+  <p>Why a retired Snapdragon 865/870 phone running Minexa outperforms budget shared Minecraft hosts in RAM, NVMe/UFS speed, and long-term cost.</p>
+</article><article class="card" data-category="en-overview" data-lang="en" data-search="Inside Minexa&#x27;s Material 3 Interface: 7 Navigation Tabs, 24 Subpages &amp; 4 Home Widgets Explore Minexa&#x27;s Jetpack Compose Material 3 layout, custom back-stack navigation, `.mctheme` skinning engine, and four interactive Android home-screen widgets. Minexa UI Jetpack Compose Minecraft Android Server Widgets mctheme Overview &amp; Comparisons">
+  <div class="card-meta">
+    <span class="tag">Overview &amp; Comparisons</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-material3-ui-and-widgets-tour.html">Inside Minexa&#x27;s Material 3 Interface: 7 Navigation Tabs, 24 Subpages &amp; 4 Home Widgets</a></h2>
+  <p>Explore Minexa&#x27;s Jetpack Compose Material 3 layout, custom back-stack navigation, `.mctheme` skinning engine, and four interactive Android home-screen widgets.</p>
+</article><article class="card" data-category="en-overview" data-lang="en" data-search="Open-Source Security &amp; Privacy in Minexa: No Root, Local Crash Analysis &amp; Loopback MCP A transparent look at Minexa&#x27;s GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint. Minexa Security Open Source Minecraft Android GPLv3 MCP Security Overview &amp; Comparisons">
+  <div class="card-meta">
+    <span class="tag">Overview &amp; Comparisons</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-open-source-security-model.html">Open-Source Security &amp; Privacy in Minexa: No Root, Local Crash Analysis &amp; Loopback MCP</a></h2>
+  <p>A transparent look at Minexa&#x27;s GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.</p>
+</article><article class="card" data-category="en-overview" data-lang="en" data-search="Java Edition &amp; Bedrock Edition Together: How Minexa Unifies Both Minecraft Worlds Whether your friends play PC Java (Paper/Fabric/NeoForge) or console/mobile Bedrock (PowerNukkitX/PocketMine-MP/Allay/BDS), Minexa manages them side by side. Java and Bedrock Android Crossplay Server Android Minexa Cores Paper Geyser Overview &amp; Comparisons">
+  <div class="card-meta">
+    <span class="tag">Overview &amp; Comparisons</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-java-and-bedrock-all-in-one.html">Java Edition &amp; Bedrock Edition Together: How Minexa Unifies Both Minecraft Worlds</a></h2>
+  <p>Whether your friends play PC Java (Paper/Fabric/NeoForge) or console/mobile Bedrock (PowerNukkitX/PocketMine-MP/Allay/BDS), Minexa manages them side by side.</p>
+</article><article class="card" data-category="en-overview" data-lang="en" data-search="What&#x27;s New in Minexa 1.5.x &amp; Beyond: Android 16, Native Runtime, Standby Wake &amp; Chunk Pruner Review the major engineering milestones transforming Minexa: from PKCS12/JKS cacerts self-repair in 1.5.7 and Forge PRoot fixes in 1.5.8 to Android 16 native runtimes. Minexa Changelog Minexa 1.5.8 Android 16 MC Server Minexa Updates Overview &amp; Comparisons">
+  <div class="card-meta">
+    <span class="tag">Overview &amp; Comparisons</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-1-5-8-changelog-and-evolution.html">What&#x27;s New in Minexa 1.5.x &amp; Beyond: Android 16, Native Runtime, Standby Wake &amp; Chunk Pruner</a></h2>
+  <p>Review the major engineering milestones transforming Minexa: from PKCS12/JKS cacerts self-repair in 1.5.7 and Forge PRoot fixes in 1.5.8 to Android 16 native runtimes.</p>
+</article><article class="card" data-category="en-guides" data-lang="en" data-search="5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa A concise step-by-step walkthrough from installing the Minexa arm64-v8a APK and granting storage access to installing Java 21 and connecting over LAN. Minexa Quickstart Android PaperMC Tutorial How to Host MC on Phone Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-5-minute-quickstart-guide.html">5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa</a></h2>
+  <p>A concise step-by-step walkthrough from installing the Minexa arm64-v8a APK and granting storage access to installing Java 21 and connecting over LAN.</p>
+</article><article class="card" data-category="en-guides" data-lang="en" data-search="Termux JDK vs. Pojav JRE vs. PRoot Container: Choosing the Right Java Runtime in Minexa Understand the exact version matrix for Minexa&#x27;s three Java sources—and why Java 8 lives exclusively in PRoot Ubuntu 20.04 (focal) while Java 25 is host-only. Minexa Java Runtime PRoot Java 8 Pojav JRE Termux APT JDK Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-choosing-java-vendor-termux-fcl-proot.html">Termux JDK vs. Pojav JRE vs. PRoot Container: Choosing the Right Java Runtime in Minexa</a></h2>
+  <p>Understand the exact version matrix for Minexa&#x27;s three Java sources—and why Java 8 lives exclusively in PRoot Ubuntu 20.04 (focal) while Java 25 is host-only.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="All 18 Server Cores in Minexa Explained: Paper, Purpur, Fabric, NeoForge, BDS &amp; More A practical cheat sheet comparing every downloadable core in Minexa—from Paper forks and mod loaders to Velocity proxies and Bedrock engines. Minexa Server Cores Paper vs Purpur Fabric vs NeoForge Bedrock Cores Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-18-server-cores-cheat-sheet.html">All 18 Server Cores in Minexa Explained: Paper, Purpur, Fabric, NeoForge, BDS &amp; More</a></h2>
+  <p>A practical cheat sheet comparing every downloadable core in Minexa—from Paper forks and mod loaders to Velocity proxies and Bedrock engines.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="Running Mojang&#x27;s Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades. Android BDS Server box64 Bedrock Server Minexa BDS bedrock_server arm64 Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-official-bedrock-bds-box64-guide.html">Running Mojang&#x27;s Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa</a></h2>
+  <p>How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="Importing Existing Servers &amp; Modrinth .mrpack Modpacks Into Minexa Move an existing server or `.mrpack` modpack onto your Android phone effortlessly—with automatic client-only mod filtering, SHA-1 checks, and core detection. mrpack Android Server Import Minecraft Server Minexa Modpack ServerCoreDetector Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-import-mrpack-zip-and-folders.html">Importing Existing Servers &amp; Modrinth .mrpack Modpacks Into Minexa</a></h2>
+  <p>Move an existing server or `.mrpack` modpack onto your Android phone effortlessly—with automatic client-only mod filtering, SHA-1 checks, and core detection.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="Modded Minecraft on Mobile: Running Fabric, Forge &amp; NeoForge Servers in Minexa Tips for smooth modded multiplayer on Android: automated installer execution, Java 8 PRoot setup for 1.12.2 Forge, and Modrinth server-side filtering. Android Modded Server Fabric Mobile Server Forge 1.12.2 Android NeoForge Minexa Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-forge-neoforge-and-fabric-modding-guide.html">Modded Minecraft on Mobile: Running Fabric, Forge &amp; NeoForge Servers in Minexa</a></h2>
+  <p>Tips for smooth modded multiplayer on Android: automated installer execution, Java 8 PRoot setup for 1.12.2 Forge, and Modrinth server-side filtering.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="Paper vs. Purpur vs. Leaves vs. Leaf: Picking the Best Plugin Core in Minexa Compare PaperMC&#x27;s four major forks supported natively by Minexa&#x27;s Download tab—and learn which one fits casual survival, technical redstone, or high-TPS worlds. Paper vs Purpur Leaves Server LeafMC Minexa Plugin Server Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-paper-purpur-leaves-leaf-comparison.html">Paper vs. Purpur vs. Leaves vs. Leaf: Picking the Best Plugin Core in Minexa</a></h2>
+  <p>Compare PaperMC&#x27;s four major forks supported natively by Minexa&#x27;s Download tab—and learn which one fits casual survival, technical redstone, or high-TPS worlds.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="High-Speed Native Bedrock Servers on Android: PowerNukkitX &amp; Allay in Minexa Want native arm64 JVM performance for Bedrock Edition instead of box64 translation? Compare PowerNukkitX and Allay inside Minexa. PowerNukkitX Android Allay Bedrock Server Minexa Bedrock UDP 19132 Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-powernukkitx-and-allay-bedrock.html">High-Speed Native Bedrock Servers on Android: PowerNukkitX &amp; Allay in Minexa</a></h2>
+  <p>Want native arm64 JVM performance for Bedrock Edition instead of box64 translation? Compare PowerNukkitX and Allay inside Minexa.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="Running PocketMine-MP on Android Without Root via Minexa&#x27;s User-Space PHP ELF Loader How Minexa downloads a compact 10 MB Android aarch64 PHP runtime with `chunkutils2`/`leveldb`/`pmmpthread` and executes it safely via `libphploader.so`. PocketMine Android PMMP Mobile Server libphploader Minexa PHP Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-pocketmine-mp-php-runtime.html">Running PocketMine-MP on Android Without Root via Minexa&#x27;s User-Space PHP ELF Loader</a></h2>
+  <p>How Minexa downloads a compact 10 MB Android aarch64 PHP runtime with `chunkutils2`/`leveldb`/`pmmpthread` and executes it safely via `libphploader.so`.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="Hosting Velocity &amp; BungeeCord Proxy Hubs on Android With Minexa Set up a multi-server lobby and backend network on a single Android device using Minexa&#x27;s isolated server directories and Modrinth proxy plugin filters. Velocity Proxy Android BungeeCord Mobile Minexa Multi Server Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-velocity-and-bungeecord-proxies.html">Hosting Velocity &amp; BungeeCord Proxy Hubs on Android With Minexa</a></h2>
+  <p>Set up a multi-server lobby and backend network on a single Android device using Minexa&#x27;s isolated server directories and Modrinth proxy plugin filters.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="Visual Config Editing in Minexa: Safe Merge-Writes for server.properties, pnx.yml &amp; BDS Edit difficulty, view distance, max players, and Bedrock-specific keys with range validation, per-key revert, and zero-clobber diff merging. server.properties Android Minexa Config Editor pnx.yml Editor Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-server-properties-and-pnx-editor.html">Visual Config Editing in Minexa: Safe Merge-Writes for server.properties, pnx.yml &amp; BDS</a></h2>
+  <p>Edit difficulty, view distance, max players, and Bedrock-specific keys with range validation, per-key revert, and zero-clobber diff merging.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="Managing Players, Whitelists, Bans &amp; Custom OP Levels in Minexa Keep griefers out using Minexa&#x27;s Player controls—supporting online tracking, whitelist enforcement, bans, and 1–4 OP permission levels. Minecraft Whitelist Android Minexa Player Management OP Levels Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-players-whitelist-op-levels.html">Managing Players, Whitelists, Bans &amp; Custom OP Levels in Minexa</a></h2>
+  <p>Keep griefers out using Minexa&#x27;s Player controls—supporting online tracking, whitelist enforcement, bans, and 1–4 OP permission levels.</p>
+</article><article class="card deferred-card" data-category="en-guides" data-lang="en" data-search="Developer Guide: Building &amp; Testing Minexa From Source With Gradle and NDK Clone `lovehutaocute/Minexa`, run Kotlin unit tests, compile native C/CMake loaders (`liblaunch.so`, `libphploader.so`), and produce an arm64-v8a APK. Build Minexa APK Kotlin Android NDK MCServerManager Gradle Setup &amp; Core Guides">
+  <div class="card-meta">
+    <span class="tag">Setup &amp; Core Guides</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-building-from-source-gradle.html">Developer Guide: Building &amp; Testing Minexa From Source With Gradle and NDK</a></h2>
+  <p>Clone `lovehutaocute/Minexa`, run Kotlin unit tests, compile native C/CMake loaders (`liblaunch.so`, `libphploader.so`), and produce an arm64-v8a APK.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="Low-Power Standby Auto-Wake: How Minexa Sleeps When Empty and Wakes on Player Ping Save battery and reduce phone heat by letting Minexa release WakeLock/WifiLock when stopped, then automatically boot the server on Java SLP or Bedrock RakNet pings. Minecraft Standby Wake StandbyPingManager Minexa Battery Saving Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-standby-auto-wake-feature.html">Low-Power Standby Auto-Wake: How Minexa Sleeps When Empty and Wakes on Player Ping</a></h2>
+  <p>Save battery and reduce phone heat by letting Minexa release WakeLock/WifiLock when stopped, then automatically boot the server on Java SLP or Bedrock RakNet pings.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="Shrink Bloated Worlds on Your Phone: Minexa&#x27;s Pure-Kotlin Anvil .mca Chunk Optimizer Prune unvisited or brief-pass-through chunks across Overworld, Nether, and End using `InhabitedTime` presets, dry-run previews, pre-backups, and atomic compaction. Minecraft Chunk Pruner Anvil MCA Optimizer ChunkOptimizer Minexa Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-anvil-mca-chunk-optimizer.html">Shrink Bloated Worlds on Your Phone: Minexa&#x27;s Pure-Kotlin Anvil .mca Chunk Optimizer</a></h2>
+  <p>Prune unvisited or brief-pass-through chunks across Overworld, Nether, and End using `InhabitedTime` presets, dry-run previews, pre-backups, and atomic compaction.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="AI-Assisted Server Ops: Controlling Minexa Through Its 57-Tool Embedded MCP Server Connect Claude or ZCode to Minexa&#x27;s Streamable HTTP `POST /mcp` server to inspect TPS, diagnose crashes, edit configs, install mods, and trigger backups via natural language. Minecraft MCP Server Claude Minecraft Ops Minexa 57 Tools Streamable HTTP Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-mcp-server-57-tools-guide.html">AI-Assisted Server Ops: Controlling Minexa Through Its 57-Tool Embedded MCP Server</a></h2>
+  <p>Connect Claude or ZCode to Minexa&#x27;s Streamable HTTP `POST /mcp` server to inspect TPS, diagnose crashes, edit configs, install mods, and trigger backups via natural language.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="Real VT100 PTY Terminal on Android: Raw Mode, 23 Quick Commands &amp; Multi-Session Tabs Powered by `libminexapty.so`, Minexa&#x27;s terminal offers a 1,000-line VT100/ANSI scrollback buffer, sticky CTRL/ALT keys, and side-by-side mksh/Termux/PRoot tabs. Android PTY Terminal libminexapty Minexa Console VT100 Terminal Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-interactive-pty-vt100-terminal.html">Real VT100 PTY Terminal on Android: Raw Mode, 23 Quick Commands &amp; Multi-Session Tabs</a></h2>
+  <p>Powered by `libminexapty.so`, Minexa&#x27;s terminal offers a 1,000-line VT100/ANSI scrollback buffer, sticky CTRL/ALT keys, and side-by-side mksh/Termux/PRoot tabs.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="Hands-Free Server Maintenance: Cron Tasks, Daily Schedules &amp; Staggered Auto-Backups Automate restarts, broadcasts, world snapshots, and custom commands in Minexa using interval triggers, weekly schedules, or 5-field Cron expressions. Minecraft Cron Android Auto Backup MC Minexa Automation Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-automation-cron-and-auto-backup.html">Hands-Free Server Maintenance: Cron Tasks, Daily Schedules &amp; Staggered Auto-Backups</a></h2>
+  <p>Automate restarts, broadcasts, world snapshots, and custom commands in Minexa using interval triggers, weekly schedules, or 5-field Cron expressions.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="Seamless File Access: Minexa&#x27;s Full File Manager, Dual-Stack FTP (2121) &amp; DocumentsProvider Transfer worlds over Wi-Fi using the embedded Apache FTP server, edit JSON/YAML atomically on-device, export folders as ZIPs, or browse via MT Manager. Minexa File Manager Android FTP Minecraft DocumentsProvider Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-file-manager-ftp-and-documents-provider.html">Seamless File Access: Minexa&#x27;s Full File Manager, Dual-Stack FTP (2121) &amp; DocumentsProvider</a></h2>
+  <p>Transfer worlds over Wi-Fi using the embedded Apache FTP server, edit JSON/YAML atomically on-device, export folders as ZIPs, or browse via MT Manager.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="Built-In Modrinth Integration: Search, Filter &amp; Toggle Plugins and Mods Safely Install version-matched plugins and mods directly from Modrinth, upload local files via SAF, or toggle extensions on/off for quick conflict isolation. Modrinth Android Minexa Plugin Manager Minecraft Mod Installer Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-modrinth-browser-and-plugin-toggles.html">Built-In Modrinth Integration: Search, Filter &amp; Toggle Plugins and Mods Safely</a></h2>
+  <p>Install version-matched plugins and mods directly from Modrinth, upload local files via SAF, or toggle extensions on/off for quick conflict isolation.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="World Snapshots, Full-Server Backups &amp; SAF Export in Minexa Create hot backups while players stay online, export archives via Android SAF, and understand Minexa&#x27;s safety workflow before restoring worlds. Minecraft Backup Android Minexa World Restore SAF Export Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-backup-restore-and-saf-export.html">World Snapshots, Full-Server Backups &amp; SAF Export in Minexa</a></h2>
+  <p>Create hot backups while players stay online, export archives via Android SAF, and understand Minexa&#x27;s safety workflow before restoring worlds.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="Keeping Your Server Alive in the Background: Minexa&#x27;s specialUse Service &amp; Status Overlay Learn how Minexa combines `specialUse` foreground services, on-demand wake locks, WorkManager checks, boot startup, and a draggable CPU/RAM overlay. Android Keep Alive Server Minexa Overlay specialUse Foreground Service Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-keepalive-foreground-service-and-overlay.html">Keeping Your Server Alive in the Background: Minexa&#x27;s specialUse Service &amp; Status Overlay</a></h2>
+  <p>Learn how Minexa combines `specialUse` foreground services, on-demand wake locks, WorkManager checks, boot startup, and a draggable CPU/RAM overlay.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="Fast, Reliable Downloads Everywhere: Inside Minexa&#x27;s Multi-Source Mirror &amp; Digest Engine How `MultiSourceDownload` prevents stalled progress bars with per-source hard timeouts, automatic mirror fallback, `.part` staging, and SHA-256 verification. MultiSourceDownload Minecraft Mirror Download Minexa Downloader Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-multisource-mirror-downloader.html">Fast, Reliable Downloads Everywhere: Inside Minexa&#x27;s Multi-Source Mirror &amp; Digest Engine</a></h2>
+  <p>How `MultiSourceDownload` prevents stalled progress bars with per-source hard timeouts, automatic mirror fallback, `.part` staging, and SHA-256 verification.</p>
+</article><article class="card deferred-card" data-category="en-features" data-lang="en" data-search="Customize Your Host UI: Creating `.mctheme` Skins With Overflow Art &amp; Glassmorphism Explore Minexa&#x27;s `.mctheme` v1 specification (`firefly-pearl`, `mist-neutral`) with 32 Material 3 tokens, 24 extended glass tokens, and `themetool.py`. Minexa Theme Pack mctheme Spec Android Glassmorphism UI Standout Features">
+  <div class="card-meta">
+    <span class="tag">Standout Features</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-theme-packs-and-custom-skins.html">Customize Your Host UI: Creating `.mctheme` Skins With Overflow Art &amp; Glassmorphism</a></h2>
+  <p>Explore Minexa&#x27;s `.mctheme` v1 specification (`firefly-pearl`, `mist-neutral`) with 32 Material 3 tokens, 24 extended glass tokens, and `themetool.py`.</p>
+</article><article class="card deferred-card" data-category="en-networking" data-lang="en" data-search="Multiplayer Networking in Minexa: Choosing Between LAN, FRP, STUN &amp; EasyTier A clear comparison of every networking lane inside Minexa so friends across town or across the world can join your phone-hosted Minecraft server. Minecraft Android Port Forwarding Minexa Networking FRP vs EasyTier Multiplayer &amp; Tunnels">
+  <div class="card-meta">
+    <span class="tag">Multiplayer &amp; Tunnels</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-networking-guide-lan-frp-stun-easytier.html">Multiplayer Networking in Minexa: Choosing Between LAN, FRP, STUN &amp; EasyTier</a></h2>
+  <p>A clear comparison of every networking lane inside Minexa so friends across town or across the world can join your phone-hosted Minecraft server.</p>
+</article><article class="card deferred-card" data-category="en-networking" data-lang="en" data-search="Setting Up Managed FRP Tunnels (SakuraFrp &amp; ME Frp) Directly Inside Minexa Connect managed FRP tunnels via official API tokens in Minexa, copy public addresses with one tap, and benefit from automatic port-source re-reading. SakuraFrp Minexa ME Frp Android FRP Minecraft Tunnel Multiplayer &amp; Tunnels">
+  <div class="card-meta">
+    <span class="tag">Multiplayer &amp; Tunnels</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-sakurafrp-and-mefrp-tunnels.html">Setting Up Managed FRP Tunnels (SakuraFrp &amp; ME Frp) Directly Inside Minexa</a></h2>
+  <p>Connect managed FRP tunnels via official API tokens in Minexa, copy public addresses with one tap, and benefit from automatic port-source re-reading.</p>
+</article><article class="card deferred-card" data-category="en-networking" data-lang="en" data-search="Self-Hosted frp With Minexa: Paste Any `frpc.toml` for High-Bandwidth Relay Already own a cheap VPS? Run `frps` on your VPS and paste a complete `frpc.toml` into Minexa&#x27;s self-hosted frp tab for uncapped private multiplayer. frpc.toml Android Self Hosted FRP Minexa frp Multiplayer &amp; Tunnels">
+  <div class="card-meta">
+    <span class="tag">Multiplayer &amp; Tunnels</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-self-hosted-frp-toml-config.html">Self-Hosted frp With Minexa: Paste Any `frpc.toml` for High-Bandwidth Relay</a></h2>
+  <p>Already own a cheap VPS? Run `frps` on your VPS and paste a complete `frpc.toml` into Minexa&#x27;s self-hosted frp tab for uncapped private multiplayer.</p>
+</article><article class="card deferred-card" data-category="en-networking" data-lang="en" data-search="Zero-Cost Direct P2P: When Minexa&#x27;s TCP NAT1 STUN Hole Punching Works (and When It Doesn&#x27;t) Honest engineering breakdown of Minexa&#x27;s 6-server STUN lane: full-cone NAT1 TCP speedups, `TIME_WAIT` port reuse fixes, and why UDP/symmetric NAT needs FRP or EasyTier. STUN Minecraft NAT1 Hole Punching Minexa STUN Multiplayer &amp; Tunnels">
+  <div class="card-meta">
+    <span class="tag">Multiplayer &amp; Tunnels</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-stun-hole-punching-explained.html">Zero-Cost Direct P2P: When Minexa&#x27;s TCP NAT1 STUN Hole Punching Works (and When It Doesn&#x27;t)</a></h2>
+  <p>Honest engineering breakdown of Minexa&#x27;s 6-server STUN lane: full-cone NAT1 TCP speedups, `TIME_WAIT` port reuse fixes, and why UDP/symmetric NAT needs FRP or EasyTier.</p>
+</article><article class="card deferred-card" data-category="en-networking" data-lang="en" data-search="Decentralized Mesh Multiplayer: EasyTier VPN Setup &amp; QR Invites in Minexa Bypass tricky symmetric NATs for both Java TCP and Bedrock UDP servers by spinning up an EasyTier mesh network with one-tap QR invites. EasyTier Android Mesh VPN Minecraft Minexa EasyTier Multiplayer &amp; Tunnels">
+  <div class="card-meta">
+    <span class="tag">Multiplayer &amp; Tunnels</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-easytier-mesh-vpn-and-qr-invite.html">Decentralized Mesh Multiplayer: EasyTier VPN Setup &amp; QR Invites in Minexa</a></h2>
+  <p>Bypass tricky symmetric NATs for both Java TCP and Bedrock UDP servers by spinning up an EasyTier mesh network with one-tap QR invites.</p>
+</article><article class="card deferred-card" data-category="en-networking" data-lang="en" data-search="Offline &amp; Hotspot Multiplayer: Hosting Local Minecraft Sessions Anywhere With Minexa Traveling or on restrictive campus Wi-Fi? Turn on your phone&#x27;s mobile hotspot and host zero-internet LAN Minecraft sessions straight from Minexa. Hotspot Minecraft Server Offline LAN Server Android Minexa LAN Multiplayer &amp; Tunnels">
+  <div class="card-meta">
+    <span class="tag">Multiplayer &amp; Tunnels</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-lan-hotspot-offline-play.html">Offline &amp; Hotspot Multiplayer: Hosting Local Minecraft Sessions Anywhere With Minexa</a></h2>
+  <p>Traveling or on restrictive campus Wi-Fi? Turn on your phone&#x27;s mobile hotspot and host zero-internet LAN Minecraft sessions straight from Minexa.</p>
+</article><article class="card deferred-card" data-category="en-networking" data-lang="en" data-search="Fixing Connection Refused &amp; Timed Out Errors When Friends Join Your Minexa Server Diagnose port mismatches, router AP isolation, CGNAT blocks, and Bedrock UDP vs. Java TCP tunnel mistakes in minutes. Minecraft Connection Timed Out Connection Refused Android Minexa Network Fix Multiplayer &amp; Tunnels">
+  <div class="card-meta">
+    <span class="tag">Multiplayer &amp; Tunnels</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-troubleshooting-connection-timeouts.html">Fixing Connection Refused &amp; Timed Out Errors When Friends Join Your Minexa Server</a></h2>
+  <p>Diagnose port mismatches, router AP isolation, CGNAT blocks, and Bedrock UDP vs. Java TCP tunnel mistakes in minutes.</p>
+</article><article class="card deferred-card" data-category="en-architecture" data-lang="en" data-search="Targeting Android 16 (API 36) &amp; 16 KB Memory Pages in a Rootless Server App How Minexa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside `nativeLibraryDir` and locking `.so` files to `0444`. Android 16 16KB Pages targetSdk 36 W^X nativeLibraryDir Minexa Architecture Deep Tech Architecture">
+  <div class="card-meta">
+    <span class="tag">Deep Tech Architecture</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-arch-android16-wx-and-16kb-pages.html">Targeting Android 16 (API 36) &amp; 16 KB Memory Pages in a Rootless Server App</a></h2>
+  <p>How Minexa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside `nativeLibraryDir` and locking `.so` files to `0444`.</p>
+</article><article class="card deferred-card" data-category="en-architecture" data-lang="en" data-search="Replacing a 50 MB Termux Bootstrap With a Pure-Kotlin APT &amp; .deb Extractor Inside `TermuxAptClient` and `DebArchiveExtractor`: parsing RFC822 `Packages`, resolving minimal JDK dependency closures, and stripping X11/audio bloat. TermuxAptClient Kotlin deb Extractor Minexa Native Runtime Deep Tech Architecture">
+  <div class="card-meta">
+    <span class="tag">Deep Tech Architecture</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-arch-pure-kotlin-apt-client.html">Replacing a 50 MB Termux Bootstrap With a Pure-Kotlin APT &amp; .deb Extractor</a></h2>
+  <p>Inside `TermuxAptClient` and `DebArchiveExtractor`: parsing RFC822 `Packages`, resolving minimal JDK dependency closures, and stripping X11/audio bloat.</p>
+</article><article class="card deferred-card" data-category="en-architecture" data-lang="en" data-search="Inside `libphploader.so`: A User-Space Static ELF Loader With SECCOMP `flock()` Translation How Minexa executes an aarch64 static PHP binary on strict Android FUSE storage without RW→RX violations or FUSE file-locking failures. libphploader.so User Space ELF Loader Android SECCOMP flock fcntl Deep Tech Architecture">
+  <div class="card-meta">
+    <span class="tag">Deep Tech Architecture</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-arch-libphploader-userspace-elf.html">Inside `libphploader.so`: A User-Space Static ELF Loader With SECCOMP `flock()` Translation</a></h2>
+  <p>How Minexa executes an aarch64 static PHP binary on strict Android FUSE storage without RW→RX violations or FUSE file-locking failures.</p>
+</article><article class="card deferred-card" data-category="en-architecture" data-lang="en" data-search="Why Minexa Bundles box64 &amp; Parses ELF64 `DT_NEEDED` for Historical BDS Builds Solving Android 14+ ART `sun.misc.Unsafe` zstd crashes and automatically resolving x86_64 `.so` dependency closures for 123 Bedrock Dedicated Server builds. BdsElfDeps DT_NEEDED Kotlin Android 14 zstd Unsafe box64 Android Deep Tech Architecture">
+  <div class="card-meta">
+    <span class="tag">Deep Tech Architecture</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-arch-bds-dt-needed-and-zstd-workaround.html">Why Minexa Bundles box64 &amp; Parses ELF64 `DT_NEEDED` for Historical BDS Builds</a></h2>
+  <p>Solving Android 14+ ART `sun.misc.Unsafe` zstd crashes and automatically resolving x86_64 `.so` dependency closures for 123 Bedrock Dedicated Server builds.</p>
+</article><article class="card deferred-card" data-category="en-architecture" data-lang="en" data-search="Fixing `trustAnchors parameter must be non-empty` on Android OpenJDK via JEP 330 A deep dive into Android Conscrypt BER PKCS12 incompatibilities with OpenJDK `DerInputStream`, and how Minexa uses JDK-built JKS stores for 100% TLS reliability. trustAnchors parameter must be non-empty Conscrypt PKCS12 JKS JEP 330 Android Deep Tech Architecture">
+  <div class="card-meta">
+    <span class="tag">Deep Tech Architecture</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-arch-cacerts-jep330-jks-fix.html">Fixing `trustAnchors parameter must be non-empty` on Android OpenJDK via JEP 330</a></h2>
+  <p>A deep dive into Android Conscrypt BER PKCS12 incompatibilities with OpenJDK `DerInputStream`, and how Minexa uses JDK-built JKS stores for 100% TLS reliability.</p>
+</article><article class="card deferred-card" data-category="en-architecture" data-lang="en" data-search="Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa How `ServerRepository` eliminates stale snapshot overwrites using `MutableStateFlow.updateAndGet`, `Channel.CONFLATED` 300 ms debounce, and decode-failure guards. Kotlin StateFlow Atomic DataStore Race Condition Minexa ServerRepository Deep Tech Architecture">
+  <div class="card-meta">
+    <span class="tag">Deep Tech Architecture</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-arch-stateflow-atomic-config.html">Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa</a></h2>
+  <p>How `ServerRepository` eliminates stale snapshot overwrites using `MutableStateFlow.updateAndGet`, `Channel.CONFLATED` 300 ms debounce, and decode-failure guards.</p>
+</article><article class="card deferred-card" data-category="en-usecases" data-lang="en" data-search="Repurposing a Retired Snapdragon Phone Into a Silent 24/7 Home Minecraft Node Practical thermal, charging, keep-alive, and scheduled-reboot tips for running a continuous family or friend SMP server on a spare Android handset. Old Phone Minecraft Server 24/7 Mobile Server Minexa Home Lab Use Cases &amp; Tuning">
+  <div class="card-meta">
+    <span class="tag">Use Cases &amp; Tuning</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-usecase-24-7-home-server-old-flagship.html">Repurposing a Retired Snapdragon Phone Into a Silent 24/7 Home Minecraft Node</a></h2>
+  <p>Practical thermal, charging, keep-alive, and scheduled-reboot tips for running a continuous family or friend SMP server on a spare Android handset.</p>
+</article><article class="card deferred-card" data-category="en-usecases" data-lang="en" data-search="Conversational DevOps: Managing Your Phone Minecraft Server With Claude via MCP Forward port 8931 over ADB or trusted LAN and let an AI coding assistant inspect logs, diagnose crashes, tune view-distance, and manage plugins. AI Minecraft Admin Claude MCP Minexa ADB MCP Server Use Cases &amp; Tuning">
+  <div class="card-meta">
+    <span class="tag">Use Cases &amp; Tuning</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-usecase-ai-devops-with-claude.html">Conversational DevOps: Managing Your Phone Minecraft Server With Claude via MCP</a></h2>
+  <p>Forward port 8931 over ADB or trusted LAN and let an AI coding assistant inspect logs, diagnose crashes, tune view-distance, and manage plugins.</p>
+</article><article class="card deferred-card" data-category="en-usecases" data-lang="en" data-search="A Portable Sandbox for Bukkit, Paper &amp; Fabric Developers on the Go Test JAR builds across Paper, Purpur, Leaves, and Spigot right from your pocket using Minexa&#x27;s FTP server, Raw PTY logs, and multi-core switching. Bukkit Plugin Testing Mobile Portable Minecraft Dev Minexa Sandbox Use Cases &amp; Tuning">
+  <div class="card-meta">
+    <span class="tag">Use Cases &amp; Tuning</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-usecase-plugin-dev-portable-testbed.html">A Portable Sandbox for Bukkit, Paper &amp; Fabric Developers on the Go</a></h2>
+  <p>Test JAR builds across Paper, Purpur, Leaves, and Spigot right from your pocket using Minexa&#x27;s FTP server, Raw PTY logs, and multi-core switching.</p>
+</article><article class="card deferred-card" data-category="en-usecases" data-lang="en" data-search="Mobile TPS &amp; Memory Tuning: Getting Smooth 20 TPS on 4 GB–12 GB Android Devices Avoid Android Low Memory Killer (LMK) crashes and lag spikes by sizing JVM heap under 60% RAM, trimming view-distance, and pruning unused chunks. Minecraft Android Lag Fix 20 TPS Mobile Server JVM Heap Android Use Cases &amp; Tuning">
+  <div class="card-meta">
+    <span class="tag">Use Cases &amp; Tuning</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-tuning-ram-tps-and-view-distance.html">Mobile TPS &amp; Memory Tuning: Getting Smooth 20 TPS on 4 GB–12 GB Android Devices</a></h2>
+  <p>Avoid Android Low Memory Killer (LMK) crashes and lag spikes by sizing JVM heap under 60% RAM, trimming view-distance, and pruning unused chunks.</p>
+</article><article class="card deferred-card" data-category="en-usecases" data-lang="en" data-search="Reading Crash Reports &amp; 11-Point Diagnostics in Minexa Like a Pro Use Minexa&#x27;s 11-layer diagnostics (`runtime`, `java`, `proot`, `commands`, `fonts`, `storage`, `port`) and Watchdog-preserving crash reports to resolve failures fast. Minexa Crash Report Watchdog Stack Trace Android Server Diagnostics Use Cases &amp; Tuning">
+  <div class="card-meta">
+    <span class="tag">Use Cases &amp; Tuning</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-diagnostics-and-crash-analysis-guide.html">Reading Crash Reports &amp; 11-Point Diagnostics in Minexa Like a Pro</a></h2>
+  <p>Use Minexa&#x27;s 11-layer diagnostics (`runtime`, `java`, `proot`, `commands`, `fonts`, `storage`, `port`) and Watchdog-preserving crash reports to resolve failures fast.</p>
+</article><article class="card deferred-card" data-category="en-usecases" data-lang="en" data-search="Solving First-Boot PRoot Timeouts, Java 8 Mismatches &amp; BDS Init Errors in Minexa Quick fixes for slow initial rootfs probes on budget devices, why Java 8 requires Ubuntu 20.04 (focal), and how to recover BDS gen=2 environments. Minexa PRoot Timeout BDS Init Error Java 8 Ubuntu Focal Use Cases &amp; Tuning">
+  <div class="card-meta">
+    <span class="tag">Use Cases &amp; Tuning</span>
+    <span>EN</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/en-minexa-troubleshooting-bds-and-proot-timeouts.html">Solving First-Boot PRoot Timeouts, Java 8 Mismatches &amp; BDS Init Errors in Minexa</a></h2>
+  <p>Quick fixes for slow initial rootfs probes on budget devices, why Java 8 requires Ubuntu 20.04 (focal), and how to recover BDS gen=2 environments.</p>
+</article>
+  </section>
+
+  <section style="margin-bottom:44px;">
+    <h2>全部分类目录 · Category Archive</h2>
+    <div class="filter-chips"><a class="chip" href="category-intro.html">项目介绍与对比</a><a class="chip" href="category-cores.html">18大核心实战</a><a class="chip" href="category-tutorials.html">安装部署与入门</a><a class="chip" href="category-features.html">特色功能深度游</a><a class="chip" href="category-network.html">公网联机与穿透</a><a class="chip" href="category-tech.html">底层技术解析</a><a class="chip" href="category-scenarios.html">创意应用场景</a><a class="chip" href="category-troubleshoot.html">避坑指南与排错</a><a class="chip" href="category-en-overview.html">Overview &amp; Comparisons</a><a class="chip" href="category-en-guides.html">Setup &amp; Core Guides</a><a class="chip" href="category-en-features.html">Standout Features</a><a class="chip" href="category-en-networking.html">Multiplayer &amp; Tunnels</a><a class="chip" href="category-en-architecture.html">Deep Tech Architecture</a><a class="chip" href="category-en-usecases.html">Use Cases &amp; Tuning</a></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="sitemap.xml">Sitemap</a> ·
+      <a href="feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

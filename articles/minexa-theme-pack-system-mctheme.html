@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南 | Minexa</title>
+  <meta name="description" content="Minexa 支持导入完整 `.mctheme` 主题包！了解「萤火 · 白蝶」内置主题是如何实现全屏背景、毛玻璃卡片与角色立绘溢出边框效果的。">
+  <meta name="keywords" content="Minexa主题包, mctheme制作, 萤火白蝶主题, 开服器换肤">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-theme-pack-system-mctheme.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南 | Minexa">
+  <meta property="og:description" content="Minexa 支持导入完整 `.mctheme` 主题包！了解「萤火 · 白蝶」内置主题是如何实现全屏背景、毛玻璃卡片与角色立绘溢出边框效果的。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-theme-pack-system-mctheme.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南 | Minexa">
+  <meta name="twitter:description" content="Minexa 支持导入完整 `.mctheme` 主题包！了解「萤火 · 白蝶」内置主题是如何实现全屏背景、毛玻璃卡片与角色立绘溢出边框效果的。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南", "description": "Minexa 支持导入完整 `.mctheme` 主题包！了解「萤火 · 白蝶」内置主题是如何实现全屏背景、毛玻璃卡片与角色立绘溢出边框效果的。", "keywords": "Minexa主题包, mctheme制作, 萤火白蝶主题, 开服器换肤", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-theme-pack-system-mctheme.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "特色功能深度游", "item": "https://lovehutaocute.github.io/minexa-articles/category-features.html"}, {"@type": "ListItem", "position": 3, "name": "给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-theme-pack-system-mctheme.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-features.html">特色功能深度游</a> /
+    <span>给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">特色功能深度游</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南</h1>
+      <p class="lead">Minexa 支持导入完整 <code>.mctheme</code> 主题包！了解「萤火 · 白蝶」内置主题是如何实现全屏背景、毛玻璃卡片与角色立绘溢出边框效果的。</p>
+      <div class="card-meta"><span class="tag">#Minexa主题包</span><span class="tag">#mctheme制作</span><span class="tag">#萤火白蝶主题</span><span class="tag">#开服器换肤</span></div>
+    </header>
+    <div class="article-body">
+      <h2>不止换个背景色：精细到 14 个槽位的组件皮肤</h2>
+<p>Minexa 不仅内置了程序化合成贴图的「萤火 · 白蝶（firefly-pearl）」和极简「雾白（mist-neutral）」主题，还在仓库中公开了完整的 <code>THEME-PACK.md</code> 规范与 <code>themetool.py</code> 打包校验工具。</p><h2>主题包核心能力</h2>
+<ul><li><strong>深浅色双套完整令牌</strong>：覆盖 32 个 Material 3 基础色与 24 个玻璃拟态扩展令牌（如 <code>glassTop</code>、<code>glassRim</code>、<code>heroBarStart</code>、<code>gold</code> 描边）。</li><li><strong>角色立绘溢出边界（<code>scale: overflow</code>）</strong>：概览页状态大卡（<code>hero</code>）与启动按钮（<code>accent</code>）支持人物或翅膀探出卡片圆角边框，视觉层次极强。</li><li><strong>安全语义锁定</strong>：停止/强制停止按钮始终保持高辨识珊瑚红，终端日志保持独立稳定配色，确保颜值与可用性兼得。</li></ul>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">特色功能深度游</span></div>
+  <h3><a href="minexa-standby-auto-wake-power-saving.html">黑科技：Minexa「低功耗待机自动唤醒」如何让手机关服省电、玩家一连即开？</a></h3>
+  <p>深度介绍 Minexa 的 StandbyPingManager：停服后释放 CPU/Wi-Fi 唤醒锁降低发热耗电，一旦玩家刷新服务器列表或发起连接即毫秒级唤醒服务端。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">特色功能深度游</span></div>
+  <h3><a href="minexa-chunk-optimizer-anvil-mca-pruner.html">存档动辄好几 GB？用 Minexa 内置 Anvil 区块优化器一键瘦身并压缩存储</a></h3>
+  <p>无需把存档拷回电脑跑 MCA Selector：Minexa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">特色功能深度游</span></div>
+  <h3><a href="minexa-mcp-server-57-tools-ai-ops.html">AI 接管手机开服！Minexa 内置 57 工具 MCP 服务器与 Claude/ZCode 联动实战</a></h3>
+  <p>Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 57 个工具，让 AI 助手直接帮你查崩溃、改配置、发指令与备份。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">特色功能深度游</span></div>
+  <h3><a href="minexa-interactive-pty-terminal-guide.html">真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解</a></h3>
+  <p>告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

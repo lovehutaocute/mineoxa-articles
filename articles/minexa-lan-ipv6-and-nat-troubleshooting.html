@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙） | Minexa</title>
+  <meta name="description" content="遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。">
+  <meta name="keywords" content="MC联机进不去, Connection refused, 无法连接到世界, Minexa网络排错">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙） | Minexa">
+  <meta property="og:description" content="遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙） | Minexa">
+  <meta name="twitter:description" content="遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）", "description": "遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。", "keywords": "MC联机进不去, Connection refused, 无法连接到世界, Minexa网络排错", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "公网联机与穿透", "item": "https://lovehutaocute.github.io/minexa-articles/category-network.html"}, {"@type": "ListItem", "position": 3, "name": "好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-network.html">公网联机与穿透</a> /
+    <span>好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">公网联机与穿透</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）</h1>
+      <p class="lead">遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。</p>
+      <div class="card-meta"><span class="tag">#MC联机进不去</span><span class="tag">#Connection refused</span><span class="tag">#无法连接到世界</span><span class="tag">#Minexa网络排错</span></div>
+    </header>
+    <div class="article-body">
+      <h2>按报错现象快速定位问题</h2>
+<ul><li><strong><code>Connection refused</code>（连接被拒绝）</strong>：说明网络通了但端口上没有服务端在监听。请检查 Minexa 概览页服务端是否显示运行中、Java 与基岩端口（<code>25565</code> TCP vs <code>19132</code> UDP）是否配反。</li><li><strong><code>Connection timed out</code>（超时）</strong>：局域网下通常是手机开了双 Wi-Fi 或路由器开启了「AP 隔离」；公网下则检查 FRP 隧道是否启动、公网地址是否复制完整。</li><li><strong>关于 IPv6 与运营商限制</strong>：Minexa 遵循 Android 沙盒网络限制，无法绕过运营商 CGNAT 与系统防火墙；若使用 Allay 等开启 IPv6 的核心，请注意 PRoot 来宾容器内不支持 bionic <code>libipv6fix</code>，应用已为你自动关闭 <code>enablev6</code> 防止启动闪退。</li></ul>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-network-overview-lan-frp-stun-easytier.html">怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型</a></h3>
+  <p>没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-sakurafrp-and-mefrp-step-by-step.html">SakuraFrp 与 ME Frp 保姆级配置：在 Minexa 里 3 分钟打通公网联机</a></h3>
+  <p>手把手演示如何在 Minexa 网络页使用 Token 直连 SakuraFrp 与 ME Frp 官方 API，以及端口变更自动重读防踩坑技巧。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-self-hosted-frp-toml-guide.html">拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透</a></h3>
+  <p>详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-stun-nat1-direct-hole-punching.html">不花一分钱也不限速：Minexa 内置 STUN 打洞直连的原理与使用门槛</a></h3>
+  <p>实话实说 STUN 直连的能力边界：内置 6 台 STUN 服务器实现 TCP NAT1 零中继直连，哪些宽带环境能成功，哪些情况应该转用 FRP。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

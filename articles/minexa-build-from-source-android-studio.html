@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK | Minexa</title>
+  <meta name="description" content="面向 Android 与 Kotlin 开发者的本地编译教程：环境要求、NDK CMake 构建配置、单元测试命令与统一调试签名说明。">
+  <meta name="keywords" content="Minexa源码编译, Kotlin Android项目, MCServerManager编译, assembleDebug">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-build-from-source-android-studio.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK | Minexa">
+  <meta property="og:description" content="面向 Android 与 Kotlin 开发者的本地编译教程：环境要求、NDK CMake 构建配置、单元测试命令与统一调试签名说明。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-build-from-source-android-studio.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK | Minexa">
+  <meta name="twitter:description" content="面向 Android 与 Kotlin 开发者的本地编译教程：环境要求、NDK CMake 构建配置、单元测试命令与统一调试签名说明。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK", "description": "面向 Android 与 Kotlin 开发者的本地编译教程：环境要求、NDK CMake 构建配置、单元测试命令与统一调试签名说明。", "keywords": "Minexa源码编译, Kotlin Android项目, MCServerManager编译, assembleDebug", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-build-from-source-android-studio.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "安装部署与入门", "item": "https://lovehutaocute.github.io/minexa-articles/category-tutorials.html"}, {"@type": "ListItem", "position": 3, "name": "开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-build-from-source-android-studio.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-tutorials.html">安装部署与入门</a> /
+    <span>开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">安装部署与入门</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK</h1>
+      <p class="lead">面向 Android 与 Kotlin 开发者的本地编译教程：环境要求、NDK CMake 构建配置、单元测试命令与统一调试签名说明。</p>
+      <div class="card-meta"><span class="tag">#Minexa源码编译</span><span class="tag">#Kotlin Android项目</span><span class="tag">#MCServerManager编译</span><span class="tag">#assembleDebug</span></div>
+    </header>
+    <div class="article-body">
+      <h2>拉取仓库与环境准备</h2>
+<p>Minexa 主工程位于 <code>MCServerManager/</code> 目录，采用 Gradle Kotlin DSL 与 Jetpack Compose，包含 C/CMake 原生层（<code>liblaunch.so</code>、<code>libphploader.so</code>、<code>libminexapty.so</code>、<code>libproot.so</code>、<code>libshell.so</code>）。本地需安装 JDK 17+、Android SDK (compileSdk 36) 与对应版本 NDK。</p>
+<pre><code>git clone https://github.com/lovehutaocute/Minexa.git
+cd Minexa
+.\gradlew.bat :app:compileDebugKotlin :app:testDebugUnitTest
+.\gradlew.bat :app:assembleDebug</code></pre><h2>覆盖安装与签名一致性说明</h2>
+<p>项目打包仅输出 <code>arm64-v8a</code> 架构 APK（位于 <code>app/build/outputs/apk/debug/</code>）。仓库使用固定的发布签名校验链路，自己编译调试版后建议不要与官方 Release 混装；若从源码持续自用，同一把本地密钥打出的 APK 可直接覆盖升级，原有世界存档不受影响。</p>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">安装部署与入门</span></div>
+  <h3><a href="minexa-5-minute-quickstart-guide.html">新手 5 分钟极速开服教程：用 Minexa 在安卓手机搭建第一个 Minecraft 服务器</a></h3>
+  <p>从下载 APK、授予所有文件访问权限、一键安装 Java 运行环境到下载 Paper 核心并局域网进服的保姆级教程。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">安装部署与入门</span></div>
+  <h3><a href="minexa-storage-permission-and-migration.html">Minexa 文件权限与存档路径详解：Android 11+ 所有文件访问授权与旧版数据迁移</a></h3>
+  <p>为什么新版 Minexa 要把服务器存放在公共目录？一文看懂权限要求、目录命名规则以及从 1.3.2 旧版安全迁移存档的全过程。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">安装部署与入门</span></div>
+  <h3><a href="minexa-java-runtime-selection-guide.html">Termux JDK、Pojav JRE 还是 PRoot 容器？Minexa 三种 Java 来源怎么选不踩坑</a></h3>
+  <p>彻底讲透 Minexa 中宿主 Termux JDK、Pojav/FCL JRE 与 PRoot Ubuntu 容器（focal/jammy）的适用版本与选择策略。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">安装部署与入门</span></div>
+  <h3><a href="minexa-import-mrpack-zip-jar-tutorial.html">已有整合包怎么导入手机？Minexa 导入 .mrpack、压缩包、文件夹与单 JAR 全指南</a></h3>
+  <p>详解 Minexa 的四大独立导入入口：支持 Modrinth .mrpack 自动下载校验模组、ZIP/7z/TAR.ZST 解包与自动核心识别。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

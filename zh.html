@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Minexa 中文宣传与实战专题库（70 篇原创指南）</title>
+  <meta name="description" content="围绕 Minexa 安卓免 Root Minecraft 开服器的 70 篇原创中文文章：功能评测、18 大核心开服教程、内网穿透、BDS 转译、区块清理与技术解析。">
+  <meta name="keywords" content="Minexa, MineServe Mobile, Android Minecraft Server, 手机开服, 安卓MC服务端, BDS box64, PaperMC Android, MCP Minecraft">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/zh.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Minexa 中文宣传与实战专题库（70 篇原创指南）">
+  <meta property="og:description" content="围绕 Minexa 安卓免 Root Minecraft 开服器的 70 篇原创中文文章：功能评测、18 大核心开服教程、内网穿透、BDS 转译、区块清理与技术解析。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/zh.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Minexa 中文宣传与实战专题库（70 篇原创指南）">
+  <meta name="twitter:description" content="围绕 Minexa 安卓免 Root Minecraft 开服器的 70 篇原创中文文章：功能评测、18 大核心开服教程、内网穿透、BDS 转译、区块清理与技术解析。">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Minexa", "alternateName": "MineServe Mobile", "operatingSystem": "Android 8.0+", "applicationCategory": "UtilitiesApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lovehutaocute/Minexa", "downloadUrl": "https://github.com/lovehutaocute/Minexa/releases", "softwareVersion": "1.5.8+", "description": "Run Minecraft Java and Bedrock servers directly on Android without root."}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html" class="">全部文章 (120)</a>
+      <a href="zh.html" class="active">中文专栏 (70)</a>
+      <a href="en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hero">
+    <h1>Minexa 中文宣传与实战专题库（70 篇原创指南）</h1>
+    <p>围绕 Minexa 安卓免 Root Minecraft 开服器的 70 篇原创中文文章：功能评测、18 大核心开服教程、内网穿透、BDS 转译、区块清理与技术解析。</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 Minexa APK</a>
+      <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub 源码</a>
+    </div>
+    <div class="stats-strip">
+      <div class="stat-box"><div class="stat-val">70</div><div class="stat-lbl">当前收录文章数</div></div>
+      <div class="stat-box"><div class="stat-val">18</div><div class="stat-lbl">支持 Minecraft 核心选项</div></div>
+      <div class="stat-box"><div class="stat-val">57</div><div class="stat-lbl">内置 MCP 远程管理工具</div></div>
+      <div class="stat-box"><div class="stat-val">0 Root</div><div class="stat-lbl">Android 8–16 原生免 Root</div></div>
+    </div>
+  </section>
+
+  <section class="toolbar" aria-label="Search and filter articles">
+    <input id="article-search" class="search-input" type="search" placeholder="搜索文章标题、核心（Paper/Fabric/BDS）、功能（MCP/穿透/待机唤醒）..." aria-label="Search articles">
+    <div class="stat-lbl">显示 <strong id="visible-count">70</strong> 篇</div>
+  </section>
+
+  <div class="filter-chips"><button class="chip active" data-filter="all">全部显示</button><button class="chip" data-filter="intro">项目介绍与对比 (8)</button><button class="chip" data-filter="cores">18大核心实战 (18)</button><button class="chip" data-filter="tutorials">安装部署与入门 (7)</button><button class="chip" data-filter="features">特色功能深度游 (15)</button><button class="chip" data-filter="network">公网联机与穿透 (6)</button><button class="chip" data-filter="tech">底层技术解析 (6)</button><button class="chip" data-filter="scenarios">创意应用场景 (5)</button><button class="chip" data-filter="troubleshoot">避坑指南与排错 (5)</button></div>
+
+  <section class="grid article-grid" style="margin-top:20px;">
+    <article class="card" data-category="intro" data-lang="zh" data-search="Minexa 全景评测：不用 Root、不用电脑，一台闲置安卓手机如何稳定运行 Minecraft 服务端？ 深度介绍开源安卓应用 Minexa（旧名 MineServe Mobile）：支持 Android 8.0–16、arm64-v8a 16 KB 页对齐，免 Root 直接运行 Java 版与基岩版 18 个核心选项。 Minexa 安卓开服 Minecraft手机服务端 免Root开服 MineServe Mobile 项目介绍与对比">
+  <div class="card-meta">
+    <span class="tag">项目介绍与对比</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-overview-rootless-android-mc-server.html">Minexa 全景评测：不用 Root、不用电脑，一台闲置安卓手机如何稳定运行 Minecraft 服务端？</a></h2>
+  <p>深度介绍开源安卓应用 Minexa（旧名 MineServe Mobile）：支持 Android 8.0–16、arm64-v8a 16 KB 页对齐，免 Root 直接运行 Java 版与基岩版 18 个核心选项。</p>
+</article><article class="card" data-category="intro" data-lang="zh" data-search="租云服务器还是用旧手机开服？Minexa 零成本私服方案算一笔经济账 从硬件成本、电费、单核性能、内存容量与存档自主权五个维度，对比 2026 年租用 MC 面板服与用 Minexa 盘活旧安卓手机的真实性价比。 MC开服成本 旧手机开服 Minexa Minecraft免费服务器 手机私服 项目介绍与对比">
+  <div class="card-meta">
+    <span class="tag">项目介绍与对比</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/why-choose-minexa-over-rented-vps.html">租云服务器还是用旧手机开服？Minexa 零成本私服方案算一笔经济账</a></h2>
+  <p>从硬件成本、电费、单核性能、内存容量与存档自主权五个维度，对比 2026 年租用 MC 面板服与用 Minexa 盘活旧安卓手机的真实性价比。</p>
+</article><article class="card" data-category="intro" data-lang="zh" data-search="Minexa 对比纯手搓 Termux 开服：为什么开发者愿意花一年重构原生运行时？ 解析从手工折腾 Termux 命令行到 Minexa 原生运行时的体验跃迁：告别 50MB bootstrap 压缩包、W^X 权限报错与黑框操作。 Termux开服对比 Minexa优势 Android W^X 手机MC开服工具 项目介绍与对比">
+  <div class="card-meta">
+    <span class="tag">项目介绍与对比</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-vs-termux-manual-hosting.html">Minexa 对比纯手搓 Termux 开服：为什么开发者愿意花一年重构原生运行时？</a></h2>
+  <p>解析从手工折腾 Termux 命令行到 Minexa 原生运行时的体验跃迁：告别 50MB bootstrap 压缩包、W^X 权限报错与黑框操作。</p>
+</article><article class="card" data-category="intro" data-lang="zh" data-search="领先一步适配 Android 16：Minexa 的 targetSdk 36 与 16 KB 内存页对齐改造全解析 当大量安卓开服工具还在卡在旧 SDK 或因 16 KB 页大小闪退时，Minexa 已全面升级至 compileSdk 36 / targetSdk 36。 Android 16开服 targetSdk 36 16KB页对齐 Minexa兼容性 项目介绍与对比">
+  <div class="card-meta">
+    <span class="tag">项目介绍与对比</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-android16-16kb-page-alignment-ready.html">领先一步适配 Android 16：Minexa 的 targetSdk 36 与 16 KB 内存页对齐改造全解析</a></h2>
+  <p>当大量安卓开服工具还在卡在旧 SDK 或因 16 KB 页大小闪退时，Minexa 已全面升级至 compileSdk 36 / targetSdk 36。</p>
+</article><article class="card" data-category="intro" data-lang="zh" data-search="Java 版与基岩版全都要：Minexa 如何在一款 App 里打通两大 MC 生态 无论你用电脑 Java 客户端还是手机/主机基岩版客户端，Minexa 都能在同一套多服架构下统一下载、配置、托管与穿透联机。 Minecraft基岩版开服 Java版开服 Minexa 手机双端开服 项目介绍与对比">
+  <div class="card-meta">
+    <span class="tag">项目介绍与对比</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-java-and-bedrock-unified-manager.html">Java 版与基岩版全都要：Minexa 如何在一款 App 里打通两大 MC 生态</a></h2>
+  <p>无论你用电脑 Java 客户端还是手机/主机基岩版客户端，Minexa 都能在同一套多服架构下统一下载、配置、托管与穿透联机。</p>
+</article><article class="card" data-category="intro" data-lang="zh" data-search="开源透明无暗箱：Minexa 基于 GPL v3.0 开源的安全与隐私设计拆解 深入解读 Minexa 的安全设计：无 Root 沙盒边界、本地崩溃分析不上报隐私、MCP 默认仅监听本地回环与 Origin 防护。 Minexa开源 GPLv3 MC开服器安全 MCP安全机制 项目介绍与对比">
+  <div class="card-meta">
+    <span class="tag">项目介绍与对比</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-open-source-transparency-and-security.html">开源透明无暗箱：Minexa 基于 GPL v3.0 开源的安全与隐私设计拆解</a></h2>
+  <p>深入解读 Minexa 的安全设计：无 Root 沙盒边界、本地崩溃分析不上报隐私、MCP 默认仅监听本地回环与 Origin 防护。</p>
+</article><article class="card" data-category="intro" data-lang="zh" data-search="不止于工具：聊聊 Minexa 的 Material 3 界面交互与桌面小组件体验 拆解 Minexa 的 6+1 底部导航结构、24 个二级功能页、4 种桌面小组件与可更换 `.mctheme` 主题包系统。 Minexa界面 Material 3 Minecraft桌面小组件 mctheme主题包 项目介绍与对比">
+  <div class="card-meta">
+    <span class="tag">项目介绍与对比</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-design-philosophy-material3-ui.html">不止于工具：聊聊 Minexa 的 Material 3 界面交互与桌面小组件体验</a></h2>
+  <p>拆解 Minexa 的 6+1 底部导航结构、24 个二级功能页、4 种桌面小组件与可更换 `.mctheme` 主题包系统。</p>
+</article><article class="card" data-category="intro" data-lang="zh" data-search="从零基础说明书到 120 篇专题库：Minexa 的文档体系与中文社区支持 介绍 Minexa 的官方 69 篇零基础中文说明书、QQ 交流群支持与版本更新机制，新手也能迅速找到答案。 Minexa说明书 Minexa官网 MC开服教程 Minexa QQ群 项目介绍与对比">
+  <div class="card-meta">
+    <span class="tag">项目介绍与对比</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-ecosystem-manual-and-community.html">从零基础说明书到 120 篇专题库：Minexa 的文档体系与中文社区支持</a></h2>
+  <p>介绍 Minexa 的官方 69 篇零基础中文说明书、QQ 交流群支持与版本更新机制，新手也能迅速找到答案。</p>
+</article><article class="card" data-category="tutorials" data-lang="zh" data-search="新手 5 分钟极速开服教程：用 Minexa 在安卓手机搭建第一个 Minecraft 服务器 从下载 APK、授予所有文件访问权限、一键安装 Java 运行环境到下载 Paper 核心并局域网进服的保姆级教程。 Minexa教程 手机5分钟开服 Paper开服教程 安卓MC开服步骤 安装部署与入门">
+  <div class="card-meta">
+    <span class="tag">安装部署与入门</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-5-minute-quickstart-guide.html">新手 5 分钟极速开服教程：用 Minexa 在安卓手机搭建第一个 Minecraft 服务器</a></h2>
+  <p>从下载 APK、授予所有文件访问权限、一键安装 Java 运行环境到下载 Paper 核心并局域网进服的保姆级教程。</p>
+</article><article class="card deferred-card" data-category="tutorials" data-lang="zh" data-search="Minexa 文件权限与存档路径详解：Android 11+ 所有文件访问授权与旧版数据迁移 为什么新版 Minexa 要把服务器存放在公共目录？一文看懂权限要求、目录命名规则以及从 1.3.2 旧版安全迁移存档的全过程。 Minexa存储路径 所有文件访问权限 MC存档迁移 Minexa公共目录 安装部署与入门">
+  <div class="card-meta">
+    <span class="tag">安装部署与入门</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-storage-permission-and-migration.html">Minexa 文件权限与存档路径详解：Android 11+ 所有文件访问授权与旧版数据迁移</a></h2>
+  <p>为什么新版 Minexa 要把服务器存放在公共目录？一文看懂权限要求、目录命名规则以及从 1.3.2 旧版安全迁移存档的全过程。</p>
+</article><article class="card deferred-card" data-category="tutorials" data-lang="zh" data-search="Termux JDK、Pojav JRE 还是 PRoot 容器？Minexa 三种 Java 来源怎么选不踩坑 彻底讲透 Minexa 中宿主 Termux JDK、Pojav/FCL JRE 与 PRoot Ubuntu 容器（focal/jammy）的适用版本与选择策略。 Minexa Java选择 PRoot Java8 Pojav JRE Termux JDK 安装部署与入门">
+  <div class="card-meta">
+    <span class="tag">安装部署与入门</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-java-runtime-selection-guide.html">Termux JDK、Pojav JRE 还是 PRoot 容器？Minexa 三种 Java 来源怎么选不踩坑</a></h2>
+  <p>彻底讲透 Minexa 中宿主 Termux JDK、Pojav/FCL JRE 与 PRoot Ubuntu 容器（focal/jammy）的适用版本与选择策略。</p>
+</article><article class="card deferred-card" data-category="tutorials" data-lang="zh" data-search="已有整合包怎么导入手机？Minexa 导入 .mrpack、压缩包、文件夹与单 JAR 全指南 详解 Minexa 的四大独立导入入口：支持 Modrinth .mrpack 自动下载校验模组、ZIP/7z/TAR.ZST 解包与自动核心识别。 mrpack手机开服 Minexa导入整合包 Modrinth整合包开服 导入服务器 安装部署与入门">
+  <div class="card-meta">
+    <span class="tag">安装部署与入门</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-import-mrpack-zip-jar-tutorial.html">已有整合包怎么导入手机？Minexa 导入 .mrpack、压缩包、文件夹与单 JAR 全指南</a></h2>
+  <p>详解 Minexa 的四大独立导入入口：支持 Modrinth .mrpack 自动下载校验模组、ZIP/7z/TAR.ZST 解包与自动核心识别。</p>
+</article><article class="card deferred-card" data-category="tutorials" data-lang="zh" data-search="不用手改配置文件：用 Minexa 可视化配置页调教 server.properties 与 pnx.yml 介绍 Minexa 的智能配置表单生成器：中文翻译键名、范围校验、单项还原、差量合并写回，避免手滑改坏配置文件。 server.properties中文配置 Minexa配置页 pnx.yml BDS配置 安装部署与入门">
+  <div class="card-meta">
+    <span class="tag">安装部署与入门</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-server-properties-visual-editor.html">不用手改配置文件：用 Minexa 可视化配置页调教 server.properties 与 pnx.yml</a></h2>
+  <p>介绍 Minexa 的智能配置表单生成器：中文翻译键名、范围校验、单项还原、差量合并写回，避免手滑改坏配置文件。</p>
+</article><article class="card deferred-card" data-category="tutorials" data-lang="zh" data-search="玩家管理实战：在 Minexa 里配置白名单、OP 权限等级与封禁名单 手把手教你在 Minexa 的服务器管理流程中管理在线玩家、设置不同 OP 权限等级、开启正版或白名单防熊孩子。 MC白名单设置 OP权限等级 Minexa玩家管理 防熊孩子 安装部署与入门">
+  <div class="card-meta">
+    <span class="tag">安装部署与入门</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-player-whitelist-op-management.html">玩家管理实战：在 Minexa 里配置白名单、OP 权限等级与封禁名单</a></h2>
+  <p>手把手教你在 Minexa 的服务器管理流程中管理在线玩家、设置不同 OP 权限等级、开启正版或白名单防熊孩子。</p>
+</article><article class="card deferred-card" data-category="tutorials" data-lang="zh" data-search="开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK 面向 Android 与 Kotlin 开发者的本地编译教程：环境要求、NDK CMake 构建配置、单元测试命令与统一调试签名说明。 Minexa源码编译 Kotlin Android项目 MCServerManager编译 assembleDebug 安装部署与入门">
+  <div class="card-meta">
+    <span class="tag">安装部署与入门</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-build-from-source-android-studio.html">开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK</a></h2>
+  <p>面向 Android 与 Kotlin 开发者的本地编译教程：环境要求、NDK CMake 构建配置、单元测试命令与统一调试签名说明。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="18 个核心选项怎么选？Minexa 全核心定位、插件模组兼容性与性能总表 一次性理清 Minexa 下载页提供的 18 个核心选项（17 个可下载 + 未知占位）：Java 插件服、模组服、代理端与基岩版核心如何对号入座。 Minexa核心选择 18个核心 Paper Fabric Forge BDS MC服务端核心对比 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-18-cores-overview-comparison.html">18 个核心选项怎么选？Minexa 全核心定位、插件模组兼容性与性能总表</a></h2>
+  <p>一次性理清 Minexa 下载页提供的 18 个核心选项（17 个可下载 + 未知占位）：Java 插件服、模组服、代理端与基岩版核心如何对号入座。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="手机开 Paper 高性能插件服：为什么 Paper 是 Minexa 新手的第一推荐 解析 Paper 核心在性能、异步区块加载与插件生态上的优势，并演示如何在 Minexa 中通过 PaperMC v3 API 秒级部署 Paper 服务端。 Paper开服 手机Paper服务端 Minexa Paper Minecraft插件服 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-paper-server-setup-guide.html">手机开 Paper 高性能插件服：为什么 Paper 是 Minexa 新手的第一推荐</a></h2>
+  <p>解析 Paper 核心在性能、异步区块加载与插件生态上的优势，并演示如何在 Minexa 中通过 PaperMC v3 API 秒级部署 Paper 服务端。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="比 Paper 更自由：用 Minexa 架设 Purpur 个性化娱乐生存服 Purpur 继承 Paper 与 Pufferfish 优化并内置上百个趣味可调项（骑乘生物、可改刷怪笼、自定义配方），适合打造特色好友私服。 Purpur开服 手机Purpur Minexa Purpur MC特色服务端 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-purpur-server-deep-guide.html">比 Paper 更自由：用 Minexa 架设 Purpur 个性化娱乐生存服</a></h2>
+  <p>Purpur 继承 Paper 与 Pufferfish 优化并内置上百个趣味可调项（骑乘生物、可改刷怪笼、自定义配方），适合打造特色好友私服。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="生电玩家看过来：Minexa 中的 Leaves 与 Leaf 核心有什么区别，该选谁？ 对比高版本生电修复核心 Leaves 与多分支融合优化核心 Leaf，帮助技术向生存服主在安卓端做出精准选择。 Leaves核心 Leaf核心 MC生电开服 Minexa Leaves 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-leaves-and-leaf-cores-comparison.html">生电玩家看过来：Minexa 中的 Leaves 与 Leaf 核心有什么区别，该选谁？</a></h2>
+  <p>对比高版本生电修复核心 Leaves 与多分支融合优化核心 Leaf，帮助技术向生存服主在安卓端做出精准选择。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="兼容老牌插件的基石：Minexa 对 Spigot 与 CraftBukkit 核心的支持说明 详解为什么经典插件服 Spigot 与 CraftBukkit 依然在 Minexa 中保有一席之地，以及它们没有官方动态接口时的获取策略。 Spigot手机开服 CraftBukkit Minexa 老插件服 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-spigot-craftbukkit-legacy-plugins.html">兼容老牌插件的基石：Minexa 对 Spigot 与 CraftBukkit 核心的支持说明</a></h2>
+  <p>详解为什么经典插件服 Spigot 与 CraftBukkit 依然在 Minexa 中保有一席之地，以及它们没有官方动态接口时的获取策略。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="手机也能开轻量化模组服：Minexa 部署 Fabric 服务端与 Modrinth 模组联动教程 以 Fabric 核心为例，展示如何在 Minexa 中搭配原版优化模组（Lithium/FerriteCore）与实用玩法 Mod，打造低内存占用的手机 Mod 服。 Fabric手机开服 Minexa Fabric 手机Mod服务器 Lithium优化 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-fabric-mod-server-android.html">手机也能开轻量化模组服：Minexa 部署 Fabric 服务端与 Modrinth 模组联动教程</a></h2>
+  <p>以 Fabric 核心为例，展示如何在 Minexa 中搭配原版优化模组（Lithium/FerriteCore）与实用玩法 Mod，打造低内存占用的手机 Mod 服。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="从 1.12.2 到新版本：Minexa 运行 Forge 模组服的 Java 匹配与 installer 自动部署 深入讲解 Forge 核心在新老版本跨越中的最大痛点（Java 8 vs Java 17/21 与 `unix_args.txt`），看 Minexa 如何优雅搞定。 Forge手机开服 Forge 1.12.2 Java8 unix_args.txt Minexa Forge 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-forge-legacy-java8-and-modern.html">从 1.12.2 到新版本：Minexa 运行 Forge 模组服的 Java 匹配与 installer 自动部署</a></h2>
+  <p>深入讲解 Forge 核心在新老版本跨越中的最大痛点（Java 8 vs Java 17/21 与 `unix_args.txt`），看 Minexa 如何优雅搞定。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="拥抱次世代模组生态：在 Minexa 上搭建 NeoForge 与 Quilt 服务端全攻略 1.20.2+ 模组界的新主角 NeoForge 与 Fabric 分支 Quilt 现已全面接入 Minexa 官方安装器流与 Modrinth 生态。 NeoForge开服 Quilt开服 Minexa模组 手机开新版本Mod服 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-neoforge-and-quilt-modern-modding.html">拥抱次世代模组生态：在 Minexa 上搭建 NeoForge 与 Quilt 服务端全攻略</a></h2>
+  <p>1.20.2+ 模组界的新主角 NeoForge 与 Fabric 分支 Quilt 现已全面接入 Minexa 官方安装器流与 Modrinth 生态。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="原汁原味无魔改：用 Minexa 一键开 Vanilla 官方原版纯生存服 给只想体验 Mojang 原生特性、没有任何插件与服务端修改的纯粹主义玩家：Minexa 如何从 Mojang 清单与 BMCLAPI 极速部署 Vanilla。 Minecraft原版开服 Vanilla服务端 Minexa原版 纯生存手机服 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-vanilla-pure-survival-server.html">原汁原味无魔改：用 Minexa 一键开 Vanilla 官方原版纯生存服</a></h2>
+  <p>给只想体验 Mojang 原生特性、没有任何插件与服务端修改的纯粹主义玩家：Minexa 如何从 Mojang 清单与 BMCLAPI 极速部署 Vanilla。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="手机也能搭跨服群组大厅？Minexa 运行 Velocity 与 BungeeCord 代理端指南 结合 Minexa 的多实例隔离与 Modrinth 代理插件加载器支持，在一台或多台设备上构建登录服 + 生存服跨服架构。 Velocity代理端 BungeeCord手机 MC跨服群组 Minexa群组服 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-velocity-bungeecord-proxy-network.html">手机也能搭跨服群组大厅？Minexa 运行 Velocity 与 BungeeCord 代理端指南</a></h2>
+  <p>结合 Minexa 的多实例隔离与 Modrinth 代理插件加载器支持，在一台或多台设备上构建登录服 + 生存服跨服架构。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="重大突破！Minexa 如何用 box64 在 ARM64 安卓手机上跑起官方基岩版 BDS 服务端 Mojang 从未发布 ARM64 版官方基岩服务端（BDS）。看 Minexa 如何将 28MB box64 与 7 个 x86_64 运行库内置 APK，零门槛跑通官方 BDS。 安卓运行BDS Minecraft官方基岩版服务端 box64开服 Minexa BDS 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-bds-box64-official-bedrock-server.html">重大突破！Minexa 如何用 box64 在 ARM64 安卓手机上跑起官方基岩版 BDS 服务端</a></h2>
+  <p>Mojang 从未发布 ARM64 版官方基岩服务端（BDS）。看 Minexa 如何将 28MB box64 与 7 个 x86_64 运行库内置 APK，零门槛跑通官方 BDS。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="官方 BDS 123 个历史版本随便切，升级还不丢存档！Minexa BDS 版本与三档校验详解 解析 Minexa 1.5.0 打造的 BDS 版本矩阵（支持稳定版、Preview 与 123 个历史版本）、三档 SHA-256 校验以及不毁存档的增量合并升级机制。 BDS历史版本 BDS安全升级 bedrock_server下载 Minexa BDS更新 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-bds-123-versions-and-safe-upgrade.html">官方 BDS 123 个历史版本随便切，升级还不丢存档！Minexa BDS 版本与三档校验详解</a></h2>
+  <p>解析 Minexa 1.5.0 打造的 BDS 版本矩阵（支持稳定版、Preview 与 123 个历史版本）、三档 SHA-256 校验以及不毁存档的增量合并升级机制。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="基岩版也想玩高并发插件？Minexa 部署 PowerNukkitX (PNX) 全流程 不想承受 BDS 转译性能折半，又希望在基岩版上使用丰富插件与红石指令？PowerNukkitX 跑在原生 JVM 上，速度更快。 PowerNukkitX开服 PNX手机开服 基岩版插件服 Minexa PNX 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-powernukkitx-bedrock-plugin-server.html">基岩版也想玩高并发插件？Minexa 部署 PowerNukkitX (PNX) 全流程</a></h2>
+  <p>不想承受 BDS 转译性能折半，又希望在基岩版上使用丰富插件与红石指令？PowerNukkitX 跑在原生 JVM 上，速度更快。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="不用 Java 也能开基岩服：Minexa 用用户态 ELF 加载器跑通 PocketMine-MP 揭秘 PocketMine-MP 在 Minexa 中的专属运行链路：10MB 原生 PHP 运行时与 `libphploader.so` 如何突破 Android 14+ W^X 限制。 PocketMine-MP手机开服 PMMP安卓 libphploader Minexa PHP 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-pocketmine-mp-php-elf-loader.html">不用 Java 也能开基岩服：Minexa 用用户态 ELF 加载器跑通 PocketMine-MP</a></h2>
+  <p>揭秘 PocketMine-MP 在 Minexa 中的专属运行链路：10MB 原生 PHP 运行时与 `libphploader.so` 如何突破 Android 14+ W^X 限制。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="尝鲜次世代基岩核心 Allay：Minexa 如何自动匹配 Java 21+ 与 IPv6 监听 Allay 是由社区打造的新一代多核基岩版服务端核心。了解它在 Minexa 中对 Java 21+ 与 IPv6 监听特性的底层适配逻辑。 Allay核心 新一代基岩版服务端 Minexa Allay Allay开服 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-allay-next-gen-bedrock-server.html">尝鲜次世代基岩核心 Allay：Minexa 如何自动匹配 Java 21+ 与 IPv6 监听</a></h2>
+  <p>Allay 是由社区打造的新一代多核基岩版服务端核心。了解它在 Minexa 中对 Java 21+ 与 IPv6 监听特性的底层适配逻辑。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="手机、电脑、主机一起玩！用 Minexa 搭建 Paper + Geyser + Floodgate 互通服 利用 Minexa 一站式下载 Paper 核心、Modrinth 搜索 Geyser 与 Floodgate 插件，实现 Java 版与基岩版好友跨平台同服联机。 Geyser互通服 手机电脑联机MC Paper Geyser教程 Minexa互通服 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-geyser-crossplay-java-and-bedrock.html">手机、电脑、主机一起玩！用 Minexa 搭建 Paper + Geyser + Floodgate 互通服</a></h2>
+  <p>利用 Minexa 一站式下载 Paper 核心、Modrinth 搜索 Geyser 与 Floodgate 插件，实现 Java 版与基岩版好友跨平台同服联机。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计 想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Minexa 如何保证多服配置与世界零冲突。 多服务器管理 Minexa多核心 MC多版本共存 服务端隔离 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-modpack-and-multi-server-isolation.html">同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计</a></h2>
+  <p>想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Minexa 如何保证多服配置与世界零冲突。</p>
+</article><article class="card deferred-card" data-category="cores" data-lang="zh" data-search="为什么下载页有 18 个核心选项却只有 17 个能下载？揭秘「未知」占位核心的作用 解读 Minexa `ServerCore` 枚举中第 18 项「未知（Unknown）」的工程用心：保护非标准三方魔改核心与失败还原存档的可访问性。 ServerCore Minexa未知核心 魔改核心导入 MC服务端识别 18大核心实战">
+  <div class="card-meta">
+    <span class="tag">18大核心实战</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-unknown-core-recovery-placeholder.html">为什么下载页有 18 个核心选项却只有 17 个能下载？揭秘「未知」占位核心的作用</a></h2>
+  <p>解读 Minexa `ServerCore` 枚举中第 18 项「未知（Unknown）」的工程用心：保护非标准三方魔改核心与失败还原存档的可访问性。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="黑科技：Minexa「低功耗待机自动唤醒」如何让手机关服省电、玩家一连即开？ 深度介绍 Minexa 的 StandbyPingManager：停服后释放 CPU/Wi-Fi 唤醒锁降低发热耗电，一旦玩家刷新服务器列表或发起连接即毫秒级唤醒服务端。 待机自动唤醒 StandbyPingManager 手机开服省电 Minexa休眠唤醒 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-standby-auto-wake-power-saving.html">黑科技：Minexa「低功耗待机自动唤醒」如何让手机关服省电、玩家一连即开？</a></h2>
+  <p>深度介绍 Minexa 的 StandbyPingManager：停服后释放 CPU/Wi-Fi 唤醒锁降低发热耗电，一旦玩家刷新服务器列表或发起连接即毫秒级唤醒服务端。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="存档动辄好几 GB？用 Minexa 内置 Anvil 区块优化器一键瘦身并压缩存储 无需把存档拷回电脑跑 MCA Selector：Minexa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。 Minecraft区块清理 Anvil mca优化 ChunkOptimizer Minexa世界瘦身 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-chunk-optimizer-anvil-mca-pruner.html">存档动辄好几 GB？用 Minexa 内置 Anvil 区块优化器一键瘦身并压缩存储</a></h2>
+  <p>无需把存档拷回电脑跑 MCA Selector：Minexa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="AI 接管手机开服！Minexa 内置 57 工具 MCP 服务器与 Claude/ZCode 联动实战 Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 57 个工具，让 AI 助手直接帮你查崩溃、改配置、发指令与备份。 Minecraft MCP AI管理MC服务器 Minexa MCP Streamable HTTP 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-mcp-server-57-tools-ai-ops.html">AI 接管手机开服！Minexa 内置 57 工具 MCP 服务器与 Claude/ZCode 联动实战</a></h2>
+  <p>Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 57 个工具，让 AI 助手直接帮你查崩溃、改配置、发指令与备份。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解 告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。 Minexa终端 libminexapty VT100伪终端 安卓PTY控制台 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-interactive-pty-terminal-guide.html">真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解</a></h2>
+  <p>告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="无人值守运维：用 Minexa 自动化任务实现每日定时开停服、周期公告与定时备份 支持间隔、每 N 天、每周指定日与标准 5 段 Cron 表达式，7 种自动动作帮你把手机服务器打造成自律运转的 24 小时节点。 MC定时重启 Minexa自动化 Cron定时备份 自动开停服 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-automation-cron-and-schedules.html">无人值守运维：用 Minexa 自动化任务实现每日定时开停服、周期公告与定时备份</a></h2>
+  <p>支持间隔、每 N 天、每周指定日与标准 5 段 Cron 表达式，7 种自动动作帮你把手机服务器打造成自律运转的 24 小时节点。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="电脑传大地图不用数据线：Minexa 内置 FTP 服务（2121 端口双栈）高效管理文件 把几百兆的世界存档或整合包从电脑高速传进手机？开启 Minexa 内置 Apache FTPServer，支持账号密码、只读/可写控制与 IPv6 双栈。 Minexa FTP 手机传MC存档 2121端口FTP 局域网传文件 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-ftp-server-dual-stack-transfer.html">电脑传大地图不用数据线：Minexa 内置 FTP 服务（2121 端口双栈）高效管理文件</a></h2>
+  <p>把几百兆的世界存档或整合包从电脑高速传进手机？开启 Minexa 内置 Apache FTPServer，支持账号密码、只读/可写控制与 IPv6 双栈。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="不仅内置全功能文件管理器，还能免 Root 用 MT 管理器直连：Minexa 文件生态解析 盘点 Minexa 内置文件管理器的排序、多选批量删除、文本编辑与 zip 导出能力，以及内置 DocumentsProvider 带来的跨应用文件互通。 Minexa文件管理器 MT管理器DocumentsProvider 安卓MC改配置 文件管理 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-file-manager-and-documents-provider.html">不仅内置全功能文件管理器，还能免 Root 用 MT 管理器直连：Minexa 文件生态解析</a></h2>
+  <p>盘点 Minexa 内置文件管理器的排序、多选批量删除、文本编辑与 zip 导出能力，以及内置 DocumentsProvider 带来的跨应用文件互通。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="告别网盘找假资源：在 Minexa 里直连 Modrinth 搜索下载正版插件与模组 内置插件/模组管理器不仅能扫描、一键启用/禁用、SAF 本地上传与 URL 下载，还深度对接 Modrinth 按游戏版本与加载器精确过滤。 Modrinth下载插件 Minexa插件管理 MC模组管理 安卓装Mod 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-modrinth-search-and-plugin-manager.html">告别网盘找假资源：在 Minexa 里直连 Modrinth 搜索下载正版插件与模组</a></h2>
+  <p>内置插件/模组管理器不仅能扫描、一键启用/禁用、SAF 本地上传与 URL 下载，还深度对接 Modrinth 按游戏版本与加载器精确过滤。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="防熊防崩防手滑：Minexa 的世界快照、整服备份与 SAF 导出安全策略 详细说明 Minexa 在线备份不停服机制、还原自动停服逻辑、以及为什么还原前必须手动先留一份额外备份。 MC服务器备份 Minexa存档备份 世界快照还原 SAF导出 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-backup-snapshot-and-saf-export.html">防熊防崩防手滑：Minexa 的世界快照、整服备份与 SAF 导出安全策略</a></h2>
+  <p>详细说明 Minexa 在线备份不停服机制、还原自动停服逻辑、以及为什么还原前必须手动先留一份额外备份。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="服务端崩溃不再一头雾水：Minexa 的 11 项运行诊断与本地智能崩溃归因 解析 CrashReportManager 如何保住 Paper Watchdog 长堆栈不被截断，以及诊断页对 runtime/java/proot/端口的 11 类分层体检。 MC服务器崩溃分析 Watchdog报错 Minexa运行诊断 开服闪退排查 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-crash-diagnostics-and-11-health-checks.html">服务端崩溃不再一头雾水：Minexa 的 11 项运行诊断与本地智能崩溃归因</a></h2>
+  <p>解析 CrashReportManager 如何保住 Paper Watchdog 长堆栈不被截断，以及诊断页对 runtime/java/proot/端口的 11 类分层体检。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="后台切出去不掉线：Minexa 前台保活服务、按需唤醒锁与悬浮状态条解析 了解 Minexa 如何通过 `specialUse` 前台服务、划卡 2 秒复活、WorkManager 巡检与可拖动悬浮条保障手机开服稳定性。 安卓后台保活 Minexa悬浮窗 手机开服防杀后台 specialUse前台服务 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-background-keepalive-and-status-overlay.html">后台切出去不掉线：Minexa 前台保活服务、按需唤醒锁与悬浮状态条解析</a></h2>
+  <p>了解 Minexa 如何通过 `specialUse` 前台服务、划卡 2 秒复活、WorkManager 巡检与可拖动悬浮条保障手机开服稳定性。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="把 MC 控制台搬到手机桌面：Minexa 四种桌面小组件玩法介绍 不用每次都打开 App：利用 Minexa 提供的概览、控制台、事件日志、模组/插件四种桌面小组件，主屏直查在线人数与一键启停。 Minexa桌面小组件 Android Widget开服 手机桌面MC监控 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-home-screen-widgets-4-types.html">把 MC 控制台搬到手机桌面：Minexa 四种桌面小组件玩法介绍</a></h2>
+  <p>不用每次都打开 App：利用 Minexa 提供的概览、控制台、事件日志、模组/插件四种桌面小组件，主屏直查在线人数与一键启停。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南 Minexa 支持导入完整 `.mctheme` 主题包！了解「萤火 · 白蝶」内置主题是如何实现全屏背景、毛玻璃卡片与角色立绘溢出边框效果的。 Minexa主题包 mctheme制作 萤火白蝶主题 开服器换肤 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-theme-pack-system-mctheme.html">给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南</a></h2>
+  <p>Minexa 支持导入完整 `.mctheme` 主题包！了解「萤火 · 白蝶」内置主题是如何实现全屏背景、毛玻璃卡片与角色立绘溢出边框效果的。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="下载核心不再慢如蜗牛或下出损坏包：Minexa 多源容错下载与校验体系 在「设置 → 下载与更新」里体验多源测速、多线程滑块、自动换源以及防止半截文件落盘的 `.part` 原子下载机制。 MC核心下载慢 BMCLAPI镜像 Minexa多线程下载 SHA256校验 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-multisource-downloader-speed-and-reliability.html">下载核心不再慢如蜗牛或下出损坏包：Minexa 多源容错下载与校验体系</a></h2>
+  <p>在「设置 → 下载与更新」里体验多源测速、多线程滑块、自动换源以及防止半截文件落盘的 `.part` 原子下载机制。</p>
+</article><article class="card deferred-card" data-category="features" data-lang="zh" data-search="从设置重组到开源赞助页：Minexa 面向全球玩家的多语言与透明支持设计 介绍 Minexa 重构后的三组式设置界面、多语言切换、三级事件通知策略，以及完全可选的开源支持与赞助页设计。 Minexa设置 Minexa赞助 多语言开服器 事件通知 特色功能深度游">
+  <div class="card-meta">
+    <span class="tag">特色功能深度游</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-multi-lang-and-donate-ecosystem.html">从设置重组到开源赞助页：Minexa 面向全球玩家的多语言与透明支持设计</a></h2>
+  <p>介绍 Minexa 重构后的三组式设置界面、多语言切换、三级事件通知策略，以及完全可选的开源支持与赞助页设计。</p>
+</article><article class="card deferred-card" data-category="network" data-lang="zh" data-search="怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型 没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。 手机开服联机 Minexa内网穿透 怎么让朋友进服 MC联机方式对比 公网联机与穿透">
+  <div class="card-meta">
+    <span class="tag">公网联机与穿透</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-network-overview-lan-frp-stun-easytier.html">怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型</a></h2>
+  <p>没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。</p>
+</article><article class="card deferred-card" data-category="network" data-lang="zh" data-search="SakuraFrp 与 ME Frp 保姆级配置：在 Minexa 里 3 分钟打通公网联机 手把手演示如何在 Minexa 网络页使用 Token 直连 SakuraFrp 与 ME Frp 官方 API，以及端口变更自动重读防踩坑技巧。 SakuraFrp手机开服 ME Frp教程 Minexa FRP配置 手机MC公网IP 公网联机与穿透">
+  <div class="card-meta">
+    <span class="tag">公网联机与穿透</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-sakurafrp-and-mefrp-step-by-step.html">SakuraFrp 与 ME Frp 保姆级配置：在 Minexa 里 3 分钟打通公网联机</a></h2>
+  <p>手把手演示如何在 Minexa 网络页使用 Token 直连 SakuraFrp 与 ME Frp 官方 API，以及端口变更自动重读防踩坑技巧。</p>
+</article><article class="card deferred-card" data-category="network" data-lang="zh" data-search="拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透 详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。 自建frp frpc.toml配置 Minexa自建穿透 MC高带宽联机 公网联机与穿透">
+  <div class="card-meta">
+    <span class="tag">公网联机与穿透</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-self-hosted-frp-toml-guide.html">拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透</a></h2>
+  <p>详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。</p>
+</article><article class="card deferred-card" data-category="network" data-lang="zh" data-search="不花一分钱也不限速：Minexa 内置 STUN 打洞直连的原理与使用门槛 实话实说 STUN 直连的能力边界：内置 6 台 STUN 服务器实现 TCP NAT1 零中继直连，哪些宽带环境能成功，哪些情况应该转用 FRP。 STUN内网穿透 NAT1 MC联机 Minexa STUN 免服务器联机 公网联机与穿透">
+  <div class="card-meta">
+    <span class="tag">公网联机与穿透</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-stun-nat1-direct-hole-punching.html">不花一分钱也不限速：Minexa 内置 STUN 打洞直连的原理与使用门槛</a></h2>
+  <p>实话实说 STUN 直连的能力边界：内置 6 台 STUN 服务器实现 TCP NAT1 零中继直连，哪些宽带环境能成功，哪些情况应该转用 FRP。</p>
+</article><article class="card deferred-card" data-category="network" data-lang="zh" data-search="基岩版与重度 Mod 服的联机福音：Minexa + EasyTier 异地组网与二维码邀请教程 当移动网络遇上对称型 NAT 或需要超大流量传输整合包材质时，用 Minexa 内置的 EasyTier 引擎构建加密虚拟局域网。 EasyTier联机 虚拟局域网开服 Minexa EasyTier 基岩版异地组网 公网联机与穿透">
+  <div class="card-meta">
+    <span class="tag">公网联机与穿透</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-easytier-mesh-vpn-gaming.html">基岩版与重度 Mod 服的联机福音：Minexa + EasyTier 异地组网与二维码邀请教程</a></h2>
+  <p>当移动网络遇上对称型 NAT 或需要超大流量传输整合包材质时，用 Minexa 内置的 EasyTier 引擎构建加密虚拟局域网。</p>
+</article><article class="card deferred-card" data-category="network" data-lang="zh" data-search="好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙） 遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。 MC联机进不去 Connection refused 无法连接到世界 Minexa网络排错 公网联机与穿透">
+  <div class="card-meta">
+    <span class="tag">公网联机与穿透</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-lan-ipv6-and-nat-troubleshooting.html">好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）</a></h2>
+  <p>遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。</p>
+</article><article class="card deferred-card" data-category="tech" data-lang="zh" data-search="技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so 硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。 TermuxAptClient DebArchiveExtractor 纯Kotlin APT Minexa架构 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-pure-kotlin-apt-and-deb-extractor.html">技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so</a></h2>
+  <p>硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。</p>
+</article><article class="card deferred-card" data-category="tech" data-lang="zh" data-search="四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘 深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。 liblaunch.so libphploader.so PRoot容器架构 Minexa技术原理 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-four-runtime-pipelines-explained.html">四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘</a></h2>
+  <p>深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。</p>
+</article><article class="card deferred-card" data-category="tech" data-lang="zh" data-search="并发修改配置从不互相覆盖：Minexa 的权威 StateFlow 原子读改写与容错落盘 探讨 Android 工程中极易忽略的并发竞态：Minexa 如何用 `MutableStateFlow.updateAndGet` + `Channel.CONFLATED` 消灭配置丢失 Bug。 Kotlin StateFlow并发 DataStore防覆盖 Minexa源码分析 applyRuntimeSelection 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-atomic-config-and-debounce-safety.html">并发修改配置从不互相覆盖：Minexa 的权威 StateFlow 原子读改写与容错落盘</a></h2>
+  <p>探讨 Android 工程中极易忽略的并发竞态：Minexa 如何用 `MutableStateFlow.updateAndGet` + `Channel.CONFLATED` 消灭配置丢失 Bug。</p>
+</article><article class="card deferred-card" data-category="tech" data-lang="zh" data-search="让 123 个历史版 BDS 在手机上自愈启动：Minexa 的 ELF64 DT_NEEDED 解析与兼容库闭包 揭秘 `BdsElfDeps` 与 `BdsCompatLibs`：如何在不依赖桌面包管理器的情况下，自动解析 x86_64 动态库依赖并补齐 `libnsl.so.1` 等老版本库。 BdsElfDeps DT_NEEDED解析 box64兼容库 Minexa BDS源码 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-bds-elf-dependency-self-healing.html">让 123 个历史版 BDS 在手机上自愈启动：Minexa 的 ELF64 DT_NEEDED 解析与兼容库闭包</a></h2>
+  <p>揭秘 `BdsElfDeps` 与 `BdsCompatLibs`：如何在不依赖桌面包管理器的情况下，自动解析 x86_64 动态库依赖并补齐 `libnsl.so.1` 等老版本库。</p>
+</article><article class="card deferred-card" data-category="tech" data-lang="zh" data-search="彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案 一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。 trustAnchors parameter must be non-empty Android Java证书库 JKS PKCS12 Minexa 1.5.7 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-cacerts-pkcs12-jks-self-repair.html">彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案</a></h2>
+  <p>一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。</p>
+</article><article class="card deferred-card" data-category="tech" data-lang="zh" data-search="PRoot 套娃进程怎么杀才不会误伤自己？Minexa 进程归属识别与孤儿清理详解 在 PRoot 容器内，被追踪的进程是 proot 追踪器本身，真实 Java 服务端是它的子进程且路径重写为 `/srv/mineserve`。看 Minexa 如何精确管好子进程。 PRoot进程管理 孤儿进程清理 OrphanProcessMatch Minexa架构 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-orphan-process-and-proot-lifecycle.html">PRoot 套娃进程怎么杀才不会误伤自己？Minexa 进程归属识别与孤儿清理详解</a></h2>
+  <p>在 PRoot 容器内，被追踪的进程是 proot 追踪器本身，真实 Java 服务端是它的子进程且路径重写为 `/srv/mineserve`。看 Minexa 如何精确管好子进程。</p>
+</article><article class="card deferred-card" data-category="scenarios" data-lang="zh" data-search="旧手机别卖废铁！用 Minexa 把闲置骁龙 865/870 改造成 24 小时 MC 家庭服务器 详细拆解旧安卓机变身 Minecraft 家庭服务器的完整硬件准备、散热建议、充电保护、开机自启与待机唤醒设置方案。 旧手机做服务器 闲置安卓改MC主机 Minexa家庭服务器 手机24小时开服 创意应用场景">
+  <div class="card-meta">
+    <span class="tag">创意应用场景</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-scenario-repurpose-old-flagship-phone.html">旧手机别卖废铁！用 Minexa 把闲置骁龙 865/870 改造成 24 小时 MC 家庭服务器</a></h2>
+  <p>详细拆解旧安卓机变身 Minecraft 家庭服务器的完整硬件准备、散热建议、充电保护、开机自启与待机唤醒设置方案。</p>
+</article><article class="card deferred-card" data-category="scenarios" data-lang="zh" data-search="断网也能开黑！宿舍 / 旅行途中用一台手机开热点带全寝室联机 Minecraft 没有校园网或室外露营信号差？直接打开手机个人热点 + Minexa，好友连入热点即可零流量、低延迟畅玩本地局域网服务器。 宿舍MC开黑 手机热点开服 Minexa局域网联机 离线开服 创意应用场景">
+  <div class="card-meta">
+    <span class="tag">创意应用场景</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-scenario-dormitory-wifi-party-server.html">断网也能开黑！宿舍 / 旅行途中用一台手机开热点带全寝室联机 Minecraft</a></h2>
+  <p>没有校园网或室外露营信号差？直接打开手机个人热点 + Minexa，好友连入热点即可零流量、低延迟畅玩本地局域网服务器。</p>
+</article><article class="card deferred-card" data-category="scenarios" data-lang="zh" data-search="用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享 演示如何通过 Minexa 的 `POST /mcp` 端点接入 AI 工具，实现自然语言查 TPS、分析崩溃根因、批量安装 Modrinth 插件与定时维护。 AI运维MC服务器 Minexa MCP教程 Claude管理Minecraft ZCode MCP 创意应用场景">
+  <div class="card-meta">
+    <span class="tag">创意应用场景</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-scenario-ai-agent-ops-workflow.html">用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享</a></h2>
+  <p>演示如何通过 Minexa 的 `POST /mcp` 端点接入 AI 工具，实现自然语言查 TPS、分析崩溃根因、批量安装 Modrinth 插件与定时维护。</p>
+</article><article class="card deferred-card" data-category="scenarios" data-lang="zh" data-search="学生社团/小型联机群低成本方案：零租费实现多存档轮换与透明权限分工 社团活动经费有限？一台备机 + Minexa 多核心隔离 + 4 级精细 OP + 定时备份导出，轻松支撑周目轮换与假期养老服。 社团MC服务器 低成本开服 Minexa多存档 周目备份导出 创意应用场景">
+  <div class="card-meta">
+    <span class="tag">创意应用场景</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-scenario-student-club-low-budget-server.html">学生社团/小型联机群低成本方案：零租费实现多存档轮换与透明权限分工</a></h2>
+  <p>社团活动经费有限？一台备机 + Minexa 多核心隔离 + 4 级精细 OP + 定时备份导出，轻松支撑周目轮换与假期养老服。</p>
+</article><article class="card deferred-card" data-category="scenarios" data-lang="zh" data-search="插件与数据包作者的随身沙盒：用 Minexa 在通勤路上调试代码、测试指令与验证核心 不仅能玩，还能用来开发测试！借助内置 FTP（2121）、PTY 终端、多核心共存与崩溃日志秒级定位，把手机变成随身 MC 测试机。 MC插件测试环境 随身开服调试 Minexa开发者 安卓测试服务端 创意应用场景">
+  <div class="card-meta">
+    <span class="tag">创意应用场景</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-scenario-redstone-and-mod-developer-sandbox.html">插件与数据包作者的随身沙盒：用 Minexa 在通勤路上调试代码、测试指令与验证核心</a></h2>
+  <p>不仅能玩，还能用来开发测试！借助内置 FTP（2121）、PTY 终端、多核心共存与崩溃日志秒级定位，把手机变成随身 MC 测试机。</p>
+</article><article class="card deferred-card" data-category="troubleshoot" data-lang="zh" data-search="开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法 遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Minexa 运行诊断、PRoot 自检与终端日志快速定位元凶。 MC开服闪退 手机开服卡住 Minexa启动失败 PRoot超时 避坑指南与排错">
+  <div class="card-meta">
+    <span class="tag">避坑指南与排错</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-troubleshoot-server-start-fail-and-crash.html">开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法</a></h2>
+  <p>遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Minexa 运行诊断、PRoot 自检与终端日志快速定位元凶。</p>
+</article><article class="card deferred-card" data-category="troubleshoot" data-lang="zh" data-search="手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略 从 JVM 内存设置黄金比例、视距与模拟距离裁剪、核心更换到定期区块清理，全面提升安卓端 Minecraft 服务端的流畅度。 手机开服卡顿 TPS优化 MC内存分配 视距优化 避坑指南与排错">
+  <div class="card-meta">
+    <span class="tag">避坑指南与排错</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-troubleshoot-oom-cpu-and-tps-tuning.html">手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略</a></h2>
+  <p>从 JVM 内存设置黄金比例、视距与模拟距离裁剪、核心更换到定期区块清理，全面提升安卓端 Minecraft 服务端的流畅度。</p>
+</article><article class="card deferred-card" data-category="troubleshoot" data-lang="zh" data-search="装完模组或插件服务器就起不来了？用 Minexa 启停开关与日志关键词秒抓元凶 面对动辄上百个文件的整合包冲突，教你在 Minexa 中看懂 `MissingMod`、`Mixin apply failed` 与 `ClassNotFoundException`，用二分法迅速救服。 MC模组冲突 插件报错排查 Mixin报错 Minexa排错 避坑指南与排错">
+  <div class="card-meta">
+    <span class="tag">避坑指南与排错</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-troubleshoot-mod-and-plugin-conflicts.html">装完模组或插件服务器就起不来了？用 Minexa 启停开关与日志关键词秒抓元凶</a></h2>
+  <p>面对动辄上百个文件的整合包冲突，教你在 Minexa 中看懂 `MissingMod`、`Mixin apply failed` 与 `ClassNotFoundException`，用二分法迅速救服。</p>
+</article><article class="card deferred-card" data-category="troubleshoot" data-lang="zh" data-search="小白看日志不求人：30 秒在 Minexa 终端与崩溃报告里读懂常见英文报错 总结 Minecraft 服务端日志中最常见的 8 个关键信号（EULA、端口占用、正版验证、Java 版本错配、Watchdog 卡死），看懂一行就能自己修好。 MC日志怎么看 Minecraft报错代码 Failed to bind to port UnsupportedClassVersionError 避坑指南与排错">
+  <div class="card-meta">
+    <span class="tag">避坑指南与排错</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-troubleshoot-read-logs-in-30-seconds.html">小白看日志不求人：30 秒在 Minexa 终端与崩溃报告里读懂常见英文报错</a></h2>
+  <p>总结 Minecraft 服务端日志中最常见的 8 个关键信号（EULA、端口占用、正版验证、Java 版本错配、Watchdog 卡死），看懂一行就能自己修好。</p>
+</article><article class="card deferred-card" data-category="troubleshoot" data-lang="zh" data-search="BDS 启动报错 exit=255 或提示缺 .so 库怎么办？Minexa BDS 环境排查指南 汇总运行官方基岩版 BDS 时的典型故障：忘记初始化环境、历史版本缺 x86_64 兼容库、存储空间不足或降级存档警告处理。 BDS启动报错 exit 255 Minexa BDS排错 bedrock_server缺失库 避坑指南与排错">
+  <div class="card-meta">
+    <span class="tag">避坑指南与排错</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-troubleshoot-bds-and-box64-errors.html">BDS 启动报错 exit=255 或提示缺 .so 库怎么办？Minexa BDS 环境排查指南</a></h2>
+  <p>汇总运行官方基岩版 BDS 时的典型故障：忘记初始化环境、历史版本缺 x86_64 兼容库、存储空间不足或降级存档警告处理。</p>
+</article>
+  </section>
+
+  <section style="margin-bottom:44px;">
+    <h2>全部分类目录 · Category Archive</h2>
+    <div class="filter-chips"><a class="chip" href="category-intro.html">项目介绍与对比</a><a class="chip" href="category-cores.html">18大核心实战</a><a class="chip" href="category-tutorials.html">安装部署与入门</a><a class="chip" href="category-features.html">特色功能深度游</a><a class="chip" href="category-network.html">公网联机与穿透</a><a class="chip" href="category-tech.html">底层技术解析</a><a class="chip" href="category-scenarios.html">创意应用场景</a><a class="chip" href="category-troubleshoot.html">避坑指南与排错</a><a class="chip" href="category-en-overview.html">Overview &amp; Comparisons</a><a class="chip" href="category-en-guides.html">Setup &amp; Core Guides</a><a class="chip" href="category-en-features.html">Standout Features</a><a class="chip" href="category-en-networking.html">Multiplayer &amp; Tunnels</a><a class="chip" href="category-en-architecture.html">Deep Tech Architecture</a><a class="chip" href="category-en-usecases.html">Use Cases &amp; Tuning</a></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="sitemap.xml">Sitemap</a> ·
+      <a href="feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享 | Minexa</title>
+  <meta name="description" content="演示如何通过 Minexa 的 `POST /mcp` 端点接入 AI 工具，实现自然语言查 TPS、分析崩溃根因、批量安装 Modrinth 插件与定时维护。">
+  <meta name="keywords" content="AI运维MC服务器, Minexa MCP教程, Claude管理Minecraft, ZCode MCP">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-scenario-ai-agent-ops-workflow.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享 | Minexa">
+  <meta property="og:description" content="演示如何通过 Minexa 的 `POST /mcp` 端点接入 AI 工具，实现自然语言查 TPS、分析崩溃根因、批量安装 Modrinth 插件与定时维护。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-scenario-ai-agent-ops-workflow.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享 | Minexa">
+  <meta name="twitter:description" content="演示如何通过 Minexa 的 `POST /mcp` 端点接入 AI 工具，实现自然语言查 TPS、分析崩溃根因、批量安装 Modrinth 插件与定时维护。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享", "description": "演示如何通过 Minexa 的 `POST /mcp` 端点接入 AI 工具，实现自然语言查 TPS、分析崩溃根因、批量安装 Modrinth 插件与定时维护。", "keywords": "AI运维MC服务器, Minexa MCP教程, Claude管理Minecraft, ZCode MCP", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-scenario-ai-agent-ops-workflow.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "创意应用场景", "item": "https://lovehutaocute.github.io/minexa-articles/category-scenarios.html"}, {"@type": "ListItem", "position": 3, "name": "用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-scenario-ai-agent-ops-workflow.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-scenarios.html">创意应用场景</a> /
+    <span>用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">创意应用场景</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享</h1>
+      <p class="lead">演示如何通过 Minexa 的 <code>POST /mcp</code> 端点接入 AI 工具，实现自然语言查 TPS、分析崩溃根因、批量安装 Modrinth 插件与定时维护。</p>
+      <div class="card-meta"><span class="tag">#AI运维MC服务器</span><span class="tag">#Minexa MCP教程</span><span class="tag">#Claude管理Minecraft</span><span class="tag">#ZCode MCP</span></div>
+    </header>
+    <div class="article-body">
+      <h2>从「手动点点点」进化到「对话式运维」</h2>
+<p>Minexa 内嵌了完整实现 Streamable HTTP 的 MCP 服务器，提供多达 <strong>57 个标准工具</strong>。只要在同机或局域网信任设备（如开发电脑通过 ADB 端口转发 <code>adb forward tcp:8931 tcp:8931</code> 连接手机上的 <code>127.0.0.1:8931</code>），就能让 Claude Desktop 或 ZCode 成为你的专职服主助理。</p><h2>高频实用的 AI 指令示例</h2>
+<ul><li><strong>日常巡检</strong>：「调用 <code>get_server_status</code> 和 <code>get_console_logs</code> 检查目前在线人数、TPS 以及最近 100 行有没有警告。」</li><li><strong>故障急救</strong>：「运行 <code>get_crash_insight</code> 读取最新崩溃报告，给出根因和修改建议。」</li><li><strong>自动改配与重启</strong>：「把 <code>server.properties</code> 的 <code>view-distance</code> 改成 8，发送全服 10 秒倒计时公告后重启服务器。」</li></ul>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">创意应用场景</span></div>
+  <h3><a href="minexa-scenario-repurpose-old-flagship-phone.html">旧手机别卖废铁！用 Minexa 把闲置骁龙 865/870 改造成 24 小时 MC 家庭服务器</a></h3>
+  <p>详细拆解旧安卓机变身 Minecraft 家庭服务器的完整硬件准备、散热建议、充电保护、开机自启与待机唤醒设置方案。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">创意应用场景</span></div>
+  <h3><a href="minexa-scenario-dormitory-wifi-party-server.html">断网也能开黑！宿舍 / 旅行途中用一台手机开热点带全寝室联机 Minecraft</a></h3>
+  <p>没有校园网或室外露营信号差？直接打开手机个人热点 + Minexa，好友连入热点即可零流量、低延迟畅玩本地局域网服务器。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">创意应用场景</span></div>
+  <h3><a href="minexa-scenario-student-club-low-budget-server.html">学生社团/小型联机群低成本方案：零租费实现多存档轮换与透明权限分工</a></h3>
+  <p>社团活动经费有限？一台备机 + Minexa 多核心隔离 + 4 级精细 OP + 定时备份导出，轻松支撑周目轮换与假期养老服。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">创意应用场景</span></div>
+  <h3><a href="minexa-scenario-redstone-and-mod-developer-sandbox.html">插件与数据包作者的随身沙盒：用 Minexa 在通勤路上调试代码、测试指令与验证核心</a></h3>
+  <p>不仅能玩，还能用来开发测试！借助内置 FTP（2121）、PTY 终端、多核心共存与崩溃日志秒级定位，把手机变成随身 MC 测试机。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

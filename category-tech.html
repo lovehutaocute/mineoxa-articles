@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>底层技术解析 - Minexa 专题文章库</title>
+  <meta name="description" content="targetSdk 36 16KB 页对齐、liblaunch.so、libphploader.so、box64 与纯 Kotlin APT">
+  <meta name="keywords" content="Minexa, MineServe Mobile, Android Minecraft Server, 手机开服, 安卓MC服务端, BDS box64, PaperMC Android, MCP Minecraft">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/category-tech.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="底层技术解析 - Minexa 专题文章库">
+  <meta property="og:description" content="targetSdk 36 16KB 页对齐、liblaunch.so、libphploader.so、box64 与纯 Kotlin APT">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/category-tech.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="底层技术解析 - Minexa 专题文章库">
+  <meta name="twitter:description" content="targetSdk 36 16KB 页对齐、liblaunch.so、libphploader.so、box64 与纯 Kotlin APT">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Minexa", "alternateName": "MineServe Mobile", "operatingSystem": "Android 8.0+", "applicationCategory": "UtilitiesApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lovehutaocute/Minexa", "downloadUrl": "https://github.com/lovehutaocute/Minexa/releases", "softwareVersion": "1.5.8+", "description": "Run Minecraft Java and Bedrock servers directly on Android without root."}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html" class="">全部文章 (120)</a>
+      <a href="zh.html" class="active">中文专栏 (70)</a>
+      <a href="en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hero">
+    <h1>底层技术解析 - Minexa 专题文章库</h1>
+    <p>targetSdk 36 16KB 页对齐、liblaunch.so、libphploader.so、box64 与纯 Kotlin APT</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 Minexa APK</a>
+      <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub 源码</a>
+    </div>
+    <div class="stats-strip">
+      <div class="stat-box"><div class="stat-val">6</div><div class="stat-lbl">当前收录文章数</div></div>
+      <div class="stat-box"><div class="stat-val">18</div><div class="stat-lbl">支持 Minecraft 核心选项</div></div>
+      <div class="stat-box"><div class="stat-val">57</div><div class="stat-lbl">内置 MCP 远程管理工具</div></div>
+      <div class="stat-box"><div class="stat-val">0 Root</div><div class="stat-lbl">Android 8–16 原生免 Root</div></div>
+    </div>
+  </section>
+
+  <section class="toolbar" aria-label="Search and filter articles">
+    <input id="article-search" class="search-input" type="search" placeholder="搜索文章标题、核心（Paper/Fabric/BDS）、功能（MCP/穿透/待机唤醒）..." aria-label="Search articles">
+    <div class="stat-lbl">显示 <strong id="visible-count">6</strong> 篇</div>
+  </section>
+
+  <div class="filter-chips"><button class="chip active" data-filter="all">全部显示</button></div>
+
+  <section class="grid article-grid" style="margin-top:20px;">
+    <article class="card" data-category="tech" data-lang="zh" data-search="技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so 硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。 TermuxAptClient DebArchiveExtractor 纯Kotlin APT Minexa架构 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-pure-kotlin-apt-and-deb-extractor.html">技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so</a></h2>
+  <p>硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。</p>
+</article><article class="card" data-category="tech" data-lang="zh" data-search="四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘 深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。 liblaunch.so libphploader.so PRoot容器架构 Minexa技术原理 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-four-runtime-pipelines-explained.html">四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘</a></h2>
+  <p>深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。</p>
+</article><article class="card" data-category="tech" data-lang="zh" data-search="并发修改配置从不互相覆盖：Minexa 的权威 StateFlow 原子读改写与容错落盘 探讨 Android 工程中极易忽略的并发竞态：Minexa 如何用 `MutableStateFlow.updateAndGet` + `Channel.CONFLATED` 消灭配置丢失 Bug。 Kotlin StateFlow并发 DataStore防覆盖 Minexa源码分析 applyRuntimeSelection 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-atomic-config-and-debounce-safety.html">并发修改配置从不互相覆盖：Minexa 的权威 StateFlow 原子读改写与容错落盘</a></h2>
+  <p>探讨 Android 工程中极易忽略的并发竞态：Minexa 如何用 `MutableStateFlow.updateAndGet` + `Channel.CONFLATED` 消灭配置丢失 Bug。</p>
+</article><article class="card" data-category="tech" data-lang="zh" data-search="让 123 个历史版 BDS 在手机上自愈启动：Minexa 的 ELF64 DT_NEEDED 解析与兼容库闭包 揭秘 `BdsElfDeps` 与 `BdsCompatLibs`：如何在不依赖桌面包管理器的情况下，自动解析 x86_64 动态库依赖并补齐 `libnsl.so.1` 等老版本库。 BdsElfDeps DT_NEEDED解析 box64兼容库 Minexa BDS源码 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-bds-elf-dependency-self-healing.html">让 123 个历史版 BDS 在手机上自愈启动：Minexa 的 ELF64 DT_NEEDED 解析与兼容库闭包</a></h2>
+  <p>揭秘 `BdsElfDeps` 与 `BdsCompatLibs`：如何在不依赖桌面包管理器的情况下，自动解析 x86_64 动态库依赖并补齐 `libnsl.so.1` 等老版本库。</p>
+</article><article class="card" data-category="tech" data-lang="zh" data-search="彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案 一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。 trustAnchors parameter must be non-empty Android Java证书库 JKS PKCS12 Minexa 1.5.7 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-cacerts-pkcs12-jks-self-repair.html">彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案</a></h2>
+  <p>一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。</p>
+</article><article class="card" data-category="tech" data-lang="zh" data-search="PRoot 套娃进程怎么杀才不会误伤自己？Minexa 进程归属识别与孤儿清理详解 在 PRoot 容器内，被追踪的进程是 proot 追踪器本身，真实 Java 服务端是它的子进程且路径重写为 `/srv/mineserve`。看 Minexa 如何精确管好子进程。 PRoot进程管理 孤儿进程清理 OrphanProcessMatch Minexa架构 底层技术解析">
+  <div class="card-meta">
+    <span class="tag">底层技术解析</span>
+    <span>中文</span>
+    <span>· 3 min</span>
+  </div>
+  <h2><a href="articles/minexa-arch-orphan-process-and-proot-lifecycle.html">PRoot 套娃进程怎么杀才不会误伤自己？Minexa 进程归属识别与孤儿清理详解</a></h2>
+  <p>在 PRoot 容器内，被追踪的进程是 proot 追踪器本身，真实 Java 服务端是它的子进程且路径重写为 `/srv/mineserve`。看 Minexa 如何精确管好子进程。</p>
+</article>
+  </section>
+
+  <section style="margin-bottom:44px;">
+    <h2>全部分类目录 · Category Archive</h2>
+    <div class="filter-chips"><a class="chip" href="category-intro.html">项目介绍与对比</a><a class="chip" href="category-cores.html">18大核心实战</a><a class="chip" href="category-tutorials.html">安装部署与入门</a><a class="chip" href="category-features.html">特色功能深度游</a><a class="chip" href="category-network.html">公网联机与穿透</a><a class="chip" href="category-tech.html">底层技术解析</a><a class="chip" href="category-scenarios.html">创意应用场景</a><a class="chip" href="category-troubleshoot.html">避坑指南与排错</a><a class="chip" href="category-en-overview.html">Overview &amp; Comparisons</a><a class="chip" href="category-en-guides.html">Setup &amp; Core Guides</a><a class="chip" href="category-en-features.html">Standout Features</a><a class="chip" href="category-en-networking.html">Multiplayer &amp; Tunnels</a><a class="chip" href="category-en-architecture.html">Deep Tech Architecture</a><a class="chip" href="category-en-usecases.html">Use Cases &amp; Tuning</a></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="sitemap.xml">Sitemap</a> ·
+      <a href="feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

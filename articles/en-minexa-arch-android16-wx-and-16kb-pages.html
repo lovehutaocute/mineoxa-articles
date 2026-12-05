@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Targeting Android 16 (API 36) &amp; 16 KB Memory Pages in a Rootless Server App | Minexa</title>
+  <meta name="description" content="How Minexa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside `nativeLibraryDir` and locking `.so` files to `0444`.">
+  <meta name="keywords" content="Android 16 16KB Pages, targetSdk 36 W^X, nativeLibraryDir, Minexa Architecture">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-android16-wx-and-16kb-pages.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Targeting Android 16 (API 36) &amp; 16 KB Memory Pages in a Rootless Server App | Minexa">
+  <meta property="og:description" content="How Minexa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside `nativeLibraryDir` and locking `.so` files to `0444`.">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-android16-wx-and-16kb-pages.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Targeting Android 16 (API 36) &amp; 16 KB Memory Pages in a Rootless Server App | Minexa">
+  <meta name="twitter:description" content="How Minexa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside `nativeLibraryDir` and locking `.so` files to `0444`.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Targeting Android 16 (API 36) & 16 KB Memory Pages in a Rootless Server App", "description": "How Minexa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside `nativeLibraryDir` and locking `.so` files to `0444`.", "keywords": "Android 16 16KB Pages, targetSdk 36 W^X, nativeLibraryDir, Minexa Architecture", "inLanguage": "en", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-android16-wx-and-16kb-pages.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Deep Tech Architecture", "item": "https://lovehutaocute.github.io/minexa-articles/category-en-architecture.html"}, {"@type": "ListItem", "position": 3, "name": "Targeting Android 16 (API 36) & 16 KB Memory Pages in a Rootless Server App", "item": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-android16-wx-and-16kb-pages.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="">中文专栏 (70)</a>
+      <a href="../en.html" class="active">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a> /
+    <a href="../category-en-architecture.html">Deep Tech Architecture</a> /
+    <span>Targeting Android 16 (API 36) &amp; 16 KB Memory Pages in a Rootless Server App</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">Deep Tech Architecture</span>
+        <span>English</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>3 min read</span>
+      </div>
+      <h1>Targeting Android 16 (API 36) &amp; 16 KB Memory Pages in a Rootless Server App</h1>
+      <p class="lead">How Minexa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside <code>nativeLibraryDir</code> and locking <code>.so</code> files to <code>0444</code>.</p>
+      <div class="card-meta"><span class="tag">#Android 16 16KB Pages</span><span class="tag">#targetSdk 36 W^X</span><span class="tag">#nativeLibraryDir</span><span class="tag">#Minexa Architecture</span></div>
+    </header>
+    <div class="article-body">
+      <h2>Engineering Beyond Legacy `targetSdk` Hacks</h2>
+<p>Rather than freezing <code>targetSdk</code> at an older API level, Minexa targets <strong>Android 16 (API 36)</strong> directly. Every NDK binary (<code>liblaunch.so</code>, <code>libshell.so</code>, <code>libproot.so</code>, <code>libphploader.so</code>, <code>libminexapty.so</code>) is linked with <code>-Wl,-z,max-page-size=16384</code> and extracted into <code>nativeLibraryDir</code> via <code>useLegacyPackaging = true</code>, while APT-unpacked shared libraries are <code>chmod 0444</code> read-only.</p>
+      <div class="callout">
+  <strong>🚀 Try Minexa — Rootless Minecraft Server Manager for Android</strong>
+  <p>Supports Android 8.0–16 (arm64-v8a), 18 core options including Paper, Purpur, Fabric, Forge, NeoForge, PowerNukkitX, PocketMine-MP, Allay, and official BDS via box64.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Download Latest APK on GitHub</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">View Source Code (GPL v3.0)</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Manual</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>Related Guides &amp; Technical Articles</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">Deep Tech Architecture</span></div>
+  <h3><a href="en-minexa-arch-pure-kotlin-apt-client.html">Replacing a 50 MB Termux Bootstrap With a Pure-Kotlin APT &amp; .deb Extractor</a></h3>
+  <p>Inside `TermuxAptClient` and `DebArchiveExtractor`: parsing RFC822 `Packages`, resolving minimal JDK dependency closures, and stripping X11/audio bloat.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Deep Tech Architecture</span></div>
+  <h3><a href="en-minexa-arch-libphploader-userspace-elf.html">Inside `libphploader.so`: A User-Space Static ELF Loader With SECCOMP `flock()` Translation</a></h3>
+  <p>How Minexa executes an aarch64 static PHP binary on strict Android FUSE storage without RW→RX violations or FUSE file-locking failures.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Deep Tech Architecture</span></div>
+  <h3><a href="en-minexa-arch-bds-dt-needed-and-zstd-workaround.html">Why Minexa Bundles box64 &amp; Parses ELF64 `DT_NEEDED` for Historical BDS Builds</a></h3>
+  <p>Solving Android 14+ ART `sun.misc.Unsafe` zstd crashes and automatically resolving x86_64 `.so` dependency closures for 123 Bedrock Dedicated Server builds.</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">Deep Tech Architecture</span></div>
+  <h3><a href="en-minexa-arch-cacerts-jep330-jks-fix.html">Fixing `trustAnchors parameter must be non-empty` on Android OpenJDK via JEP 330</a></h3>
+  <p>A deep dive into Android Conscrypt BER PKCS12 incompatibilities with OpenJDK `DerInputStream`, and how Minexa uses JDK-built JKS stores for 100% TLS reliability.</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

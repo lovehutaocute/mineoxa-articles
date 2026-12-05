@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so | Minexa</title>
+  <meta name="description" content="硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。">
+  <meta name="keywords" content="TermuxAptClient, DebArchiveExtractor, 纯Kotlin APT, Minexa架构">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-pure-kotlin-apt-and-deb-extractor.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so | Minexa">
+  <meta property="og:description" content="硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-pure-kotlin-apt-and-deb-extractor.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so | Minexa">
+  <meta name="twitter:description" content="硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so", "description": "硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。", "keywords": "TermuxAptClient, DebArchiveExtractor, 纯Kotlin APT, Minexa架构", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-pure-kotlin-apt-and-deb-extractor.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "底层技术解析", "item": "https://lovehutaocute.github.io/minexa-articles/category-tech.html"}, {"@type": "ListItem", "position": 3, "name": "技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-pure-kotlin-apt-and-deb-extractor.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-tech.html">底层技术解析</a> /
+    <span>技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">底层技术解析</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so</h1>
+      <p class="lead">硬核架构解析：<code>TermuxAptClient</code> 与 <code>DebArchiveExtractor</code> 如何直接解析 RFC822 <code>Packages</code>、计算依赖闭包、剔除 X11 冗余并合规落盘。</p>
+      <div class="card-meta"><span class="tag">#TermuxAptClient</span><span class="tag">#DebArchiveExtractor</span><span class="tag">#纯Kotlin APT</span><span class="tag">#Minexa架构</span></div>
+    </header>
+    <div class="article-body">
+      <h2>为什么要重写一套纯 Kotlin APT 客户端</h2>
+<p>传统套壳项目会把完整 50MB+ 的 Termux bootstrap 压缩包塞进 APK 或首次强制下载，里面捆绑了 <code>apt-get</code>、<code>dpkg</code>、<code>perl</code>、<code>gpgv</code> 以及服务端根本用不上的 X11/音频图形库，不仅下载慢，而且在 Android 14+ W^X 规则下动辄触发可执行权限问题。</p><h2>Minexa 原生运行时的精妙流水线</h2>
+<ul><li><strong>索引解析与缓存</strong>：<code>TermuxAptClient</code> 直接请求与解析 RFC822 格式的 <code>Packages</code>（支持 <code>.gz</code> 与 <code>.xz</code>，6 小时本地缓存），只拉取目标 JDK 及其核心运行闭包（显式保留 <code>libc++</code>、<code>libandroid-support</code>、<code>zlib</code> 等 <code>ESSENTIAL_RUNTIME_LIBS</code>），自动剔除桌面图形冗余包。</li><li><strong>安全校验与只读解包</strong>：<code>DebArchiveExtractor</code> 校验 SHA-256 哈希后流式提取 <code>.deb</code> 中的 <code>data.tar.*</code>，将所有共享库写入 <code>native-runtime/lib/</code> 并统一设为 <code>0444</code> 只读，完美符合 Android W^X 安全基线。</li><li><strong>命令行与终端彻底解耦</strong>：<code>CommandExecutor</code> 优先调起 <code>nativeLibraryDir</code> 内的原生可执行体或 NDK 编译的 <code>libshell.so</code>（<code>mksh</code>），而完整的 Termux 终端环境则拆分为按需加载的可选模块（<code>TermuxBootstrapInstaller</code>）。</li></ul>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-four-runtime-pipelines-explained.html">四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘</a></h3>
+  <p>深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-atomic-config-and-debounce-safety.html">并发修改配置从不互相覆盖：Minexa 的权威 StateFlow 原子读改写与容错落盘</a></h3>
+  <p>探讨 Android 工程中极易忽略的并发竞态：Minexa 如何用 `MutableStateFlow.updateAndGet` + `Channel.CONFLATED` 消灭配置丢失 Bug。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-bds-elf-dependency-self-healing.html">让 123 个历史版 BDS 在手机上自愈启动：Minexa 的 ELF64 DT_NEEDED 解析与兼容库闭包</a></h3>
+  <p>揭秘 `BdsElfDeps` 与 `BdsCompatLibs`：如何在不依赖桌面包管理器的情况下，自动解析 x86_64 动态库依赖并补齐 `libnsl.so.1` 等老版本库。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-cacerts-pkcs12-jks-self-repair.html">彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案</a></h3>
+  <p>一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

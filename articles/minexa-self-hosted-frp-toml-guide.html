@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透 | Minexa</title>
+  <meta name="description" content="详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。">
+  <meta name="keywords" content="自建frp, frpc.toml配置, Minexa自建穿透, MC高带宽联机">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-self-hosted-frp-toml-guide.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透 | Minexa">
+  <meta property="og:description" content="详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-self-hosted-frp-toml-guide.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透 | Minexa">
+  <meta name="twitter:description" content="详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透", "description": "详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。", "keywords": "自建frp, frpc.toml配置, Minexa自建穿透, MC高带宽联机", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-self-hosted-frp-toml-guide.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "公网联机与穿透", "item": "https://lovehutaocute.github.io/minexa-articles/category-network.html"}, {"@type": "ListItem", "position": 3, "name": "拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-self-hosted-frp-toml-guide.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-network.html">公网联机与穿透</a> /
+    <span>拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">公网联机与穿透</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透</h1>
+      <p class="lead">详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 <code>frpc.toml</code>（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。</p>
+      <div class="card-meta"><span class="tag">#自建frp</span><span class="tag">#frpc.toml配置</span><span class="tag">#Minexa自建穿透</span><span class="tag">#MC高带宽联机</span></div>
+    </header>
+    <div class="article-body">
+      <h2>自建模式认整段 TOML，不局限单字段表单</h2>
+<p>许多服主会买一台几十元一年的廉价轻量云专做中转节点（服务端跑 <code>frps</code>），手机则作为真正运行 Minecraft 的算力主机。在 Minexa 中选择「自建 frp」时，编辑框只需要填写名称、类型以及一段完整的 <code>frpc.toml</code> 文本（无论你自己写还是从托管面板直接复制的成品 TOML 都可以直接用）。</p>
+<pre><code>serverAddr = &quot;your.vps.ip&quot;
+serverPort = 7000
+auth.method = &quot;token&quot;
+auth.token = &quot;your-secret-token&quot;
+
+[[proxies]]
+name = &quot;mc-java&quot;
+type = &quot;tcp&quot;
+localIP = &quot;127.0.0.1&quot;
+localPort = 25565
+remotePort = 25565</code></pre><h2>使用提示</h2>
+<p>同一时间系统只允许运行一条 FRP 隧道，但可以与 STUN 直连或 EasyTier 组网并行工作，互不抢占。务必检查云服务器的防火墙与安全组是否已放行 <code>7000</code> 和 <code>25565</code>（基岩服则是 <code>19132/udp</code>）。</p>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-network-overview-lan-frp-stun-easytier.html">怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型</a></h3>
+  <p>没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-sakurafrp-and-mefrp-step-by-step.html">SakuraFrp 与 ME Frp 保姆级配置：在 Minexa 里 3 分钟打通公网联机</a></h3>
+  <p>手把手演示如何在 Minexa 网络页使用 Token 直连 SakuraFrp 与 ME Frp 官方 API，以及端口变更自动重读防踩坑技巧。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-stun-nat1-direct-hole-punching.html">不花一分钱也不限速：Minexa 内置 STUN 打洞直连的原理与使用门槛</a></h3>
+  <p>实话实说 STUN 直连的能力边界：内置 6 台 STUN 服务器实现 TCP NAT1 零中继直连，哪些宽带环境能成功，哪些情况应该转用 FRP。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">公网联机与穿透</span></div>
+  <h3><a href="minexa-easytier-mesh-vpn-gaming.html">基岩版与重度 Mod 服的联机福音：Minexa + EasyTier 异地组网与二维码邀请教程</a></h3>
+  <p>当移动网络遇上对称型 NAT 或需要超大流量传输整合包材质时，用 Minexa 内置的 EasyTier 引擎构建加密虚拟局域网。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

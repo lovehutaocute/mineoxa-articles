@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法 | Minexa</title>
+  <meta name="description" content="遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Minexa 运行诊断、PRoot 自检与终端日志快速定位元凶。">
+  <meta name="keywords" content="MC开服闪退, 手机开服卡住, Minexa启动失败, PRoot超时">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-server-start-fail-and-crash.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法 | Minexa">
+  <meta property="og:description" content="遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Minexa 运行诊断、PRoot 自检与终端日志快速定位元凶。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-server-start-fail-and-crash.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法 | Minexa">
+  <meta name="twitter:description" content="遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Minexa 运行诊断、PRoot 自检与终端日志快速定位元凶。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法", "description": "遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Minexa 运行诊断、PRoot 自检与终端日志快速定位元凶。", "keywords": "MC开服闪退, 手机开服卡住, Minexa启动失败, PRoot超时", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-server-start-fail-and-crash.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "避坑指南与排错", "item": "https://lovehutaocute.github.io/minexa-articles/category-troubleshoot.html"}, {"@type": "ListItem", "position": 3, "name": "开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-server-start-fail-and-crash.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-troubleshoot.html">避坑指南与排错</a> /
+    <span>开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">避坑指南与排错</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法</h1>
+      <p class="lead">遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Minexa 运行诊断、PRoot 自检与终端日志快速定位元凶。</p>
+      <div class="card-meta"><span class="tag">#MC开服闪退</span><span class="tag">#手机开服卡住</span><span class="tag">#Minexa启动失败</span><span class="tag">#PRoot超时</span></div>
+    </header>
+    <div class="article-body">
+      <h2>五步精准定位启动失败</h2>
+<ul><li><strong>第一步：看「运行诊断」的 11 项体检</strong>。确认存储权限、所选 Java/PHP/BDS 环境均处于绿色可用状态；若 PRoot 解压不完整，点击一键修复。</li><li><strong>第二步：核对 Java 版本与核心匹配度</strong>。老 Forge 1.16.5 以下必须选 PRoot Ubuntu 20.04 + Java 8；1.20.5+ 与 Allay 需要 Java 21；最新快照或 26.x 可能需要 Java 25（只能用 Termux JDK 或 Pojav JRE）。</li><li><strong>第三步：检查内存分配是否爆表</strong>。如果在 4GB 内存手机上给 <code>-Xmx</code> 填了 3500MB，Android LMK 会直接杀掉进程，建议调回 <code>1024–2048 MB</code>。</li><li><strong>第四步：留意 PRoot 首次自检耗时</strong>。低端机首次进入包含上万小文件的 Ubuntu rootfs 自检可能需要 1–3 分钟（已设 180s 宽限超时），切勿在首次部署时反复强杀。</li><li><strong>第五步：打开「崩溃报告」查看关键字</strong>。重点看 <code>UnsupportedClassVersionError</code>（Java 版本低了）、<code>OutOfMemoryError</code>（内存不足）或 <code>MissingModException</code>（缺前置模组）。</li></ul>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">避坑指南与排错</span></div>
+  <h3><a href="minexa-troubleshoot-oom-cpu-and-tps-tuning.html">手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略</a></h3>
+  <p>从 JVM 内存设置黄金比例、视距与模拟距离裁剪、核心更换到定期区块清理，全面提升安卓端 Minecraft 服务端的流畅度。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">避坑指南与排错</span></div>
+  <h3><a href="minexa-troubleshoot-mod-and-plugin-conflicts.html">装完模组或插件服务器就起不来了？用 Minexa 启停开关与日志关键词秒抓元凶</a></h3>
+  <p>面对动辄上百个文件的整合包冲突，教你在 Minexa 中看懂 `MissingMod`、`Mixin apply failed` 与 `ClassNotFoundException`，用二分法迅速救服。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">避坑指南与排错</span></div>
+  <h3><a href="minexa-troubleshoot-read-logs-in-30-seconds.html">小白看日志不求人：30 秒在 Minexa 终端与崩溃报告里读懂常见英文报错</a></h3>
+  <p>总结 Minecraft 服务端日志中最常见的 8 个关键信号（EULA、端口占用、正版验证、Java 版本错配、Watchdog 卡死），看懂一行就能自己修好。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">避坑指南与排错</span></div>
+  <h3><a href="minexa-troubleshoot-bds-and-box64-errors.html">BDS 启动报错 exit=255 或提示缺 .so 库怎么办？Minexa BDS 环境排查指南</a></h3>
+  <p>汇总运行官方基岩版 BDS 时的典型故障：忘记初始化环境、历史版本缺 x86_64 兼容库、存储空间不足或降级存档警告处理。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>

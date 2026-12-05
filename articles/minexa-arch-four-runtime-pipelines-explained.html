@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘 | Minexa</title>
+  <meta name="description" content="深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。">
+  <meta name="keywords" content="liblaunch.so, libphploader.so, PRoot容器架构, Minexa技术原理">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-four-runtime-pipelines-explained.html">
+  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘 | Minexa">
+  <meta property="og:description" content="深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-four-runtime-pipelines-explained.html">
+  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘 | Minexa">
+  <meta name="twitter:description" content="深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘", "description": "深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。", "keywords": "liblaunch.so, libphploader.so, PRoot容器架构, Minexa技术原理", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-four-runtime-pipelines-explained.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "底层技术解析", "item": "https://lovehutaocute.github.io/minexa-articles/category-tech.html"}, {"@type": "ListItem", "position": 3, "name": "四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-four-runtime-pipelines-explained.html"}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="../index.html">
+      <span class="logo-badge">M</span>
+      <span>Minexa 专题百科 · Article Hub</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="../index.html" class="">全部文章 (120)</a>
+      <a href="../zh.html" class="active">中文专栏 (70)</a>
+      <a href="../en.html" class="">English Guides (50)</a>
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">首页</a> /
+    <a href="../category-tech.html">底层技术解析</a> /
+    <span>四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘</span>
+  </nav>
+  <article>
+    <header class="article-header">
+      <div class="card-meta">
+        <span class="tag">底层技术解析</span>
+        <span>中文</span>
+        <span>·</span>
+        <span>2026-12-05</span>
+        <span>·</span>
+        <span>约 3 分钟阅读</span>
+      </div>
+      <h1>四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘</h1>
+      <p class="lead">深入 Minexa 的进程启动器：<code>liblaunch.so</code> 如何 <code>dlopen</code> <code>libjli.so</code>、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 <code>libphploader.so</code>。</p>
+      <div class="card-meta"><span class="tag">#liblaunch.so</span><span class="tag">#libphploader.so</span><span class="tag">#PRoot容器架构</span><span class="tag">#Minexa技术原理</span></div>
+    </header>
+    <div class="article-body">
+      <h2>为什么需要四条并行启动链路</h2>
+<p>Minecraft 服务端世界横跨 Java 8 到 Java 25、bionic 与 glibc、甚至 PHP 与 x86_64 C++ 二进制。Minexa 将全部启动收敛到 <code>ServerProcessRunner</code> 与 <code>PtyProcess</code>，背后分派四条清晰链路：</p>
+<ul><li><strong>链路 A（宿主原生 JDK）</strong>：<code>liblaunch.so</code> 直接 <code>dlopen(libjli.so)</code>，由 <code>JvmArgfileExpander</code> 展开 <code>@argfile</code> 启动 Java 11/17/21/25。</li><li><strong>链路 B（PRoot 来宾 JVM / BDS）</strong>：<code>libproot.so</code> + <code>libproot-loader.so</code> 通过 ptrace 重写路径，将宿主服务器目录精准绑定为容器内的 <code>/srv/mineserve</code>，服务于 Java 8 与标准 glibc 环境。</li><li><strong>链路 C（Pojav/FCL 原生 JRE）</strong>：通过 <code>FclLaunchSpecBuilder</code> 注入 <code>launchMechanism=FORK</code> 等参数走 <code>liblaunch.so</code>。</li><li><strong>链路 D（PocketMine PHP）</strong>：<code>libphploader.so</code> 在用户态把静态 <code>ET_EXEC</code> ELF 映射至 <code>0x400000</code> 并严格按 <code>PF_*</code> 段 <code>mprotect</code>（避开 <code>RW→RX</code> 违规），更安装 <code>SECCOMP_RET_TRAP</code> <code>SIGSYS</code> 处理器把 FUSE 不兼容的 <code>flock()</code> 透明转成 <code>fcntl()</code>。</li></ul>
+      <div class="callout">
+  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+  </div>
+</div>
+    </div>
+  </article>
+  <section class="related-box">
+    <h2>延伸阅读与相关专题</h2>
+    <div class="grid"><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-pure-kotlin-apt-and-deb-extractor.html">技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so</a></h3>
+  <p>硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-atomic-config-and-debounce-safety.html">并发修改配置从不互相覆盖：Minexa 的权威 StateFlow 原子读改写与容错落盘</a></h3>
+  <p>探讨 Android 工程中极易忽略的并发竞态：Minexa 如何用 `MutableStateFlow.updateAndGet` + `Channel.CONFLATED` 消灭配置丢失 Bug。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-bds-elf-dependency-self-healing.html">让 123 个历史版 BDS 在手机上自愈启动：Minexa 的 ELF64 DT_NEEDED 解析与兼容库闭包</a></h3>
+  <p>揭秘 `BdsElfDeps` 与 `BdsCompatLibs`：如何在不依赖桌面包管理器的情况下，自动解析 x86_64 动态库依赖并补齐 `libnsl.so.1` 等老版本库。</p>
+</article><article class="card">
+  <div class="card-meta"><span class="tag">底层技术解析</span></div>
+  <h3><a href="minexa-arch-cacerts-pkcs12-jks-self-repair.html">彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案</a></h3>
+  <p>一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。</p>
+</article></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p>
+      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="../sitemap.xml">Sitemap</a> ·
+      <a href="../feed.xml">RSS Feed</a> ·
+      QQ Group: 593682033 · Email: 167245484@qq.com
+    </p>
+  </div>
+</footer>
+</body>
+</html>
