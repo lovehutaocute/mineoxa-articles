@@ -19,7 +19,7 @@
   <meta name="twitter:title" content="服务端崩溃不再一头雾水：Minexa 的 11 项运行诊断与本地智能崩溃归因 | Minexa">
   <meta name="twitter:description" content="解析 CrashReportManager 如何保住 Paper Watchdog 长堆栈不被截断，以及诊断页对 runtime/java/proot/端口的 11 类分层体检。">
   <link rel="stylesheet" href="../assets/styles.css">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "服务端崩溃不再一头雾水：Minexa 的 11 项运行诊断与本地智能崩溃归因", "description": "解析 CrashReportManager 如何保住 Paper Watchdog 长堆栈不被截断，以及诊断页对 runtime/java/proot/端口的 11 类分层体检。", "keywords": "MC服务器崩溃分析, Watchdog报错, Minexa运行诊断, 开服闪退排查", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-crash-diagnostics-and-11-health-checks.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "特色功能深度游", "item": "https://lovehutaocute.github.io/minexa-articles/category-features.html"}, {"@type": "ListItem", "position": 3, "name": "服务端崩溃不再一头雾水：Minexa 的 11 项运行诊断与本地智能崩溃归因", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-crash-diagnostics-and-11-health-checks.html"}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "服务端崩溃不再一头雾水：Minexa 的 11 项运行诊断与本地智能崩溃归因", "description": "解析 CrashReportManager 如何保住 Paper Watchdog 长堆栈不被截断，以及诊断页对 runtime/java/proot/端口的 11 类分层体检。", "keywords": "MC服务器崩溃分析, Watchdog报错, Minexa运行诊断, 开服闪退排查", "inLanguage": "zh-CN", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-crash-diagnostics-and-11-health-checks.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "特色功能深度游", "item": "https://lovehutaocute.github.io/minexa-articles/category-features.html"}, {"@type": "ListItem", "position": 3, "name": "服务端崩溃不再一头雾水：Minexa 的 11 项运行诊断与本地智能崩溃归因", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-crash-diagnostics-and-11-health-checks.html"}]}]</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,8 @@
       <a href="../index.html" class="">全部文章 (120)</a>
       <a href="../zh.html" class="active">中文专栏 (70)</a>
       <a href="../en.html" class="">English Guides (50)</a>
-      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
+      <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">官方说明书</a>
       <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
       <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
@@ -50,7 +51,7 @@
         <span class="tag">特色功能深度游</span>
         <span>中文</span>
         <span>·</span>
-        <span>2026-12-05</span>
+        <span>2026-12-19</span>
         <span>·</span>
         <span>约 3 分钟阅读</span>
       </div>
@@ -67,7 +68,7 @@
   <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
   <div class="cta-row">
     <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
-    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
     <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
   </div>
 </div>
@@ -85,8 +86,8 @@
   <p>无需把存档拷回电脑跑 MCA Selector：Minexa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">特色功能深度游</span></div>
-  <h3><a href="minexa-mcp-server-57-tools-ai-ops.html">AI 接管手机开服！Minexa 内置 57 工具 MCP 服务器与 Claude/ZCode 联动实战</a></h3>
-  <p>Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 57 个工具，让 AI 助手直接帮你查崩溃、改配置、发指令与备份。</p>
+  <h3><a href="minexa-mcp-server-57-tools-ai-ops.html">AI 接管手机开服！Minexa 内置 95 工具 MCP 服务器与 Claude/ZCode 联动实战</a></h3>
+  <p>Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 95 个工具（1.6.1 口径），让 AI 助手直接帮你查崩溃、搜装插件、改配置、发指令与备份。</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">特色功能深度游</span></div>
   <h3><a href="minexa-interactive-pty-terminal-guide.html">真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解</a></h3>
@@ -100,7 +101,8 @@
     <p>
       <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
       <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
-      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
+      <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
       <a href="../sitemap.xml">Sitemap</a> ·
       <a href="../feed.xml">RSS Feed</a> ·
       QQ Group: 593682033 · Email: 167245484@qq.com

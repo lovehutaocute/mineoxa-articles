@@ -493,10 +493,10 @@
   },
   {
     "slug": "minexa-mcp-server-57-tools-ai-ops",
-    "title": "AI 接管手机开服！Minexa 内置 57 工具 MCP 服务器与 Claude/ZCode 联动实战",
+    "title": "AI 接管手机开服！Minexa 内置 95 工具 MCP 服务器与 Claude/ZCode 联动实战",
     "lang": "zh",
     "category": "features",
-    "summary": "Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 57 个工具，让 AI 助手直接帮你查崩溃、改配置、发指令与备份。",
+    "summary": "Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 95 个工具（1.6.1 口径），让 AI 助手直接帮你查崩溃、搜装插件、改配置、发指令与备份。",
     "keywords": [
       "Minecraft MCP",
       "AI管理MC服务器",
@@ -985,7 +985,7 @@
     "title": "Minexa: Run Full Minecraft Java & Bedrock Servers on Android Without Root",
     "lang": "en",
     "category": "en-overview",
-    "summary": "Meet Minexa (formerly MineServe Mobile), an open-source GPLv3 Android app supporting Android 8.0–16 (targetSdk 36, 16 KB page-aligned) with 18 core options, box64 BDS, and 57 MCP tools.",
+    "summary": "Meet Minexa v1.6.1 (formerly MineServe Mobile), an open-source GPLv3 Android app supporting Android 8.0–16 (targetSdk 36, 16 KB page-aligned) with 18 core options, AI Agent v1.4.9, box64 BDS, 95 MCP tools, and 5 locales.",
     "keywords": [
       "Minexa",
       "Android Minecraft Server",
@@ -1125,7 +1125,7 @@
     "title": "Running Mojang's Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa",
     "lang": "en",
     "category": "en-guides",
-    "summary": "How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.",
+    "summary": "How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using on-demand box64 (externalized since 1.6.0), a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.",
     "keywords": [
       "Android BDS Server",
       "box64 Bedrock Server",
@@ -1284,14 +1284,14 @@
   },
   {
     "slug": "en-minexa-mcp-server-57-tools-guide",
-    "title": "AI-Assisted Server Ops: Controlling Minexa Through Its 57-Tool Embedded MCP Server",
+    "title": "AI-Assisted Server Ops: Controlling Minexa Through Its 95-Tool Embedded MCP Server",
     "lang": "en",
     "category": "en-features",
     "summary": "Connect Claude or ZCode to Minexa's Streamable HTTP `POST /mcp` server to inspect TPS, diagnose crashes, edit configs, install mods, and trigger backups via natural language.",
     "keywords": [
       "Minecraft MCP Server",
       "Claude Minecraft Ops",
-      "Minexa 57 Tools",
+      "Minexa 95 Tools",
       "Streamable HTTP"
     ],
     "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-mcp-server-57-tools-guide.html"

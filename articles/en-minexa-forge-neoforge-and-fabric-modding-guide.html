@@ -19,7 +19,7 @@
   <meta name="twitter:title" content="Modded Minecraft on Mobile: Running Fabric, Forge &amp; NeoForge Servers in Minexa | Minexa">
   <meta name="twitter:description" content="Tips for smooth modded multiplayer on Android: automated installer execution, Java 8 PRoot setup for 1.12.2 Forge, and Modrinth server-side filtering.">
   <link rel="stylesheet" href="../assets/styles.css">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Modded Minecraft on Mobile: Running Fabric, Forge & NeoForge Servers in Minexa", "description": "Tips for smooth modded multiplayer on Android: automated installer execution, Java 8 PRoot setup for 1.12.2 Forge, and Modrinth server-side filtering.", "keywords": "Android Modded Server, Fabric Mobile Server, Forge 1.12.2 Android, NeoForge Minexa", "inLanguage": "en", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-forge-neoforge-and-fabric-modding-guide.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Setup & Core Guides", "item": "https://lovehutaocute.github.io/minexa-articles/category-en-guides.html"}, {"@type": "ListItem", "position": 3, "name": "Modded Minecraft on Mobile: Running Fabric, Forge & NeoForge Servers in Minexa", "item": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-forge-neoforge-and-fabric-modding-guide.html"}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Modded Minecraft on Mobile: Running Fabric, Forge & NeoForge Servers in Minexa", "description": "Tips for smooth modded multiplayer on Android: automated installer execution, Java 8 PRoot setup for 1.12.2 Forge, and Modrinth server-side filtering.", "keywords": "Android Modded Server, Fabric Mobile Server, Forge 1.12.2 Android, NeoForge Minexa", "inLanguage": "en", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-forge-neoforge-and-fabric-modding-guide.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Setup & Core Guides", "item": "https://lovehutaocute.github.io/minexa-articles/category-en-guides.html"}, {"@type": "ListItem", "position": 3, "name": "Modded Minecraft on Mobile: Running Fabric, Forge & NeoForge Servers in Minexa", "item": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-forge-neoforge-and-fabric-modding-guide.html"}]}]</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,8 @@
       <a href="../index.html" class="">全部文章 (120)</a>
       <a href="../zh.html" class="">中文专栏 (70)</a>
       <a href="../en.html" class="active">English Guides (50)</a>
-      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
+      <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">官方说明书</a>
       <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
       <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
@@ -50,7 +51,7 @@
         <span class="tag">Setup &amp; Core Guides</span>
         <span>English</span>
         <span>·</span>
-        <span>2026-12-05</span>
+        <span>2026-12-19</span>
         <span>·</span>
         <span>3 min read</span>
       </div>
@@ -67,7 +68,7 @@
   <div class="cta-row">
     <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Download Latest APK on GitHub</a>
     <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">View Source Code (GPL v3.0)</a>
-    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Manual</a>
+    <a class="btn" href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Manual</a>
   </div>
 </div>
     </div>
@@ -89,7 +90,7 @@
 </article><article class="card">
   <div class="card-meta"><span class="tag">Setup &amp; Core Guides</span></div>
   <h3><a href="en-minexa-official-bedrock-bds-box64-guide.html">Running Mojang&#x27;s Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa</a></h3>
-  <p>How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.</p>
+  <p>How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using on-demand box64 (externalized since 1.6.0), a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.</p>
 </article></div>
   </section>
 </main>
@@ -99,7 +100,8 @@
     <p>
       <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
       <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
-      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
+      <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
       <a href="../sitemap.xml">Sitemap</a> ·
       <a href="../feed.xml">RSS Feed</a> ·
       QQ Group: 593682033 · Email: 167245484@qq.com

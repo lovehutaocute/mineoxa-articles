@@ -19,7 +19,7 @@
   <meta name="twitter:title" content="好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙） | Minexa">
   <meta name="twitter:description" content="遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。">
   <link rel="stylesheet" href="../assets/styles.css">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）", "description": "遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。", "keywords": "MC联机进不去, Connection refused, 无法连接到世界, Minexa网络排错", "inLanguage": "zh-CN", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "公网联机与穿透", "item": "https://lovehutaocute.github.io/minexa-articles/category-network.html"}, {"@type": "ListItem", "position": 3, "name": "好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html"}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）", "description": "遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。", "keywords": "MC联机进不去, Connection refused, 无法连接到世界, Minexa网络排错", "inLanguage": "zh-CN", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "公网联机与穿透", "item": "https://lovehutaocute.github.io/minexa-articles/category-network.html"}, {"@type": "ListItem", "position": 3, "name": "好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html"}]}]</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,8 @@
       <a href="../index.html" class="">全部文章 (120)</a>
       <a href="../zh.html" class="active">中文专栏 (70)</a>
       <a href="../en.html" class="">English Guides (50)</a>
-      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
+      <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">官方说明书</a>
       <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
       <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
@@ -50,7 +51,7 @@
         <span class="tag">公网联机与穿透</span>
         <span>中文</span>
         <span>·</span>
-        <span>2026-12-05</span>
+        <span>2026-12-19</span>
         <span>·</span>
         <span>约 3 分钟阅读</span>
       </div>
@@ -66,7 +67,7 @@
   <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
   <div class="cta-row">
     <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
-    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
+    <a class="btn" href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
     <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
   </div>
 </div>
@@ -99,7 +100,8 @@
     <p>
       <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
       <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
-      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
+      <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
       <a href="../sitemap.xml">Sitemap</a> ·
       <a href="../feed.xml">RSS Feed</a> ·
       QQ Group: 593682033 · Email: 167245484@qq.com

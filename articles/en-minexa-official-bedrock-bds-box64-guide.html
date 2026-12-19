@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <title>Running Mojang&#x27;s Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa | Minexa</title>
-  <meta name="description" content="How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.">
+  <meta name="description" content="How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using on-demand box64 (externalized since 1.6.0), a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.">
   <meta name="keywords" content="Android BDS Server, box64 Bedrock Server, Minexa BDS, bedrock_server arm64">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-official-bedrock-bds-box64-guide.html">
   <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Running Mojang&#x27;s Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa | Minexa">
-  <meta property="og:description" content="How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.">
+  <meta property="og:description" content="How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using on-demand box64 (externalized since 1.6.0), a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.">
   <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-official-bedrock-bds-box64-guide.html">
   <meta property="og:site_name" content="Minexa Article Hub">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Running Mojang&#x27;s Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa | Minexa">
-  <meta name="twitter:description" content="How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.">
+  <meta name="twitter:description" content="How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using on-demand box64 (externalized since 1.6.0), a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.">
   <link rel="stylesheet" href="../assets/styles.css">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Running Mojang's Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa", "description": "How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.", "keywords": "Android BDS Server, box64 Bedrock Server, Minexa BDS, bedrock_server arm64", "inLanguage": "en", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-official-bedrock-bds-box64-guide.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Setup & Core Guides", "item": "https://lovehutaocute.github.io/minexa-articles/category-en-guides.html"}, {"@type": "ListItem", "position": 3, "name": "Running Mojang's Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa", "item": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-official-bedrock-bds-box64-guide.html"}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Running Mojang's Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa", "description": "How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using on-demand box64 (externalized since 1.6.0), a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.", "keywords": "Android BDS Server, box64 Bedrock Server, Minexa BDS, bedrock_server arm64", "inLanguage": "en", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-official-bedrock-bds-box64-guide.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Setup & Core Guides", "item": "https://lovehutaocute.github.io/minexa-articles/category-en-guides.html"}, {"@type": "ListItem", "position": 3, "name": "Running Mojang's Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa", "item": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-official-bedrock-bds-box64-guide.html"}]}]</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,8 @@
       <a href="../index.html" class="">全部文章 (120)</a>
       <a href="../zh.html" class="">中文专栏 (70)</a>
       <a href="../en.html" class="active">English Guides (50)</a>
-      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">官方说明书</a>
+      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
+      <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">官方说明书</a>
       <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
       <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
@@ -50,12 +51,12 @@
         <span class="tag">Setup &amp; Core Guides</span>
         <span>English</span>
         <span>·</span>
-        <span>2026-12-05</span>
+        <span>2026-12-19</span>
         <span>·</span>
         <span>3 min read</span>
       </div>
       <h1>Running Mojang&#x27;s Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa</h1>
-      <p class="lead">How Minexa runs x86_64 <code>bedrock_server</code> on arm64-v8a phones using bundled box64, a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.</p>
+      <p class="lead">How Minexa runs x86_64 <code>bedrock_server</code> on arm64-v8a phones using on-demand box64 (externalized since 1.6.0), a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.</p>
       <div class="card-meta"><span class="tag">#Android BDS Server</span><span class="tag">#box64 Bedrock Server</span><span class="tag">#Minexa BDS</span><span class="tag">#bedrock_server arm64</span></div>
     </header>
     <div class="article-body">
@@ -68,7 +69,7 @@
   <div class="cta-row">
     <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Download Latest APK on GitHub</a>
     <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">View Source Code (GPL v3.0)</a>
-    <a class="btn" href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Manual</a>
+    <a class="btn" href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Manual</a>
   </div>
 </div>
     </div>
@@ -100,7 +101,8 @@
     <p>
       <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
       <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
-      <a href="https://minexa-manual.pages.dev" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
+      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
+      <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
       <a href="../sitemap.xml">Sitemap</a> ·
       <a href="../feed.xml">RSS Feed</a> ·
       QQ Group: 593682033 · Email: 167245484@qq.com
