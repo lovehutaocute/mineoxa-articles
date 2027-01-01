@@ -4,38 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计 | Minexa</title>
-  <meta name="description" content="想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Minexa 如何保证多服配置与世界零冲突。">
-  <meta name="keywords" content="多服务器管理, Minexa多核心, MC多版本共存, 服务端隔离">
+  <title>同时养 5 个不同版本的服务端不串档：Mineoxa 的多核心沙盒隔离设计 | Mineoxa</title>
+  <meta name="description" content="想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Mineoxa 如何保证多服配置与世界零冲突。">
+  <meta name="keywords" content="多服务器管理, Mineoxa多核心, MC多版本共存, 服务端隔离">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-modpack-and-multi-server-isolation.html">
-  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <link rel="canonical" href="https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-modpack-and-multi-server-isolation.html">
+  <link rel="alternate" type="application/rss+xml" title="Mineoxa Articles RSS" href="../feed.xml">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计 | Minexa">
-  <meta property="og:description" content="想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Minexa 如何保证多服配置与世界零冲突。">
-  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-modpack-and-multi-server-isolation.html">
-  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta property="og:title" content="同时养 5 个不同版本的服务端不串档：Mineoxa 的多核心沙盒隔离设计 | Mineoxa">
+  <meta property="og:description" content="想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Mineoxa 如何保证多服配置与世界零冲突。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-modpack-and-multi-server-isolation.html">
+  <meta property="og:site_name" content="Mineoxa Article Hub">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计 | Minexa">
-  <meta name="twitter:description" content="想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Minexa 如何保证多服配置与世界零冲突。">
+  <meta name="twitter:title" content="同时养 5 个不同版本的服务端不串档：Mineoxa 的多核心沙盒隔离设计 | Mineoxa">
+  <meta name="twitter:description" content="想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Mineoxa 如何保证多服配置与世界零冲突。">
   <link rel="stylesheet" href="../assets/styles.css">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计", "description": "想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Minexa 如何保证多服配置与世界零冲突。", "keywords": "多服务器管理, Minexa多核心, MC多版本共存, 服务端隔离", "inLanguage": "zh-CN", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-modpack-and-multi-server-isolation.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "18大核心实战", "item": "https://lovehutaocute.github.io/minexa-articles/category-cores.html"}, {"@type": "ListItem", "position": 3, "name": "同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-modpack-and-multi-server-isolation.html"}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "同时养 5 个不同版本的服务端不串档：Mineoxa 的多核心沙盒隔离设计", "description": "想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Mineoxa 如何保证多服配置与世界零冲突。", "keywords": "多服务器管理, Mineoxa多核心, MC多版本共存, 服务端隔离", "inLanguage": "zh-CN", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Mineoxa Project"}, "publisher": {"@type": "Organization", "name": "Mineoxa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-modpack-and-multi-server-isolation.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/mineoxa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "18大核心实战", "item": "https://lovehutaocute.github.io/mineoxa-articles/category-cores.html"}, {"@type": "ListItem", "position": 3, "name": "同时养 5 个不同版本的服务端不串档：Mineoxa 的多核心沙盒隔离设计", "item": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-modpack-and-multi-server-isolation.html"}]}]</script>
 </head>
 <body>
 <header class="site-header">
   <div class="container nav-bar">
     <a class="logo" href="../index.html">
       <span class="logo-badge">M</span>
-      <span>Minexa 专题百科 · Article Hub</span>
+      <span>Mineoxa 专题百科 · Article Hub</span>
     </a>
     <nav class="nav-links" aria-label="Primary navigation">
       <a href="../index.html" class="">全部文章 (120)</a>
       <a href="../zh.html" class="active">中文专栏 (70)</a>
       <a href="../en.html" class="">English Guides (50)</a>
-      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
+      <a href="https://mineoxa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
       <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">官方说明书</a>
-      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
-      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://github.com/lovehutaocute/Mineoxa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Mineoxa" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
   </div>
 </header>
@@ -43,7 +43,7 @@
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="../index.html">首页</a> /
     <a href="../category-cores.html">18大核心实战</a> /
-    <span>同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计</span>
+    <span>同时养 5 个不同版本的服务端不串档：Mineoxa 的多核心沙盒隔离设计</span>
   </nav>
   <article>
     <header class="article-header">
@@ -55,21 +55,21 @@
         <span>·</span>
         <span>约 3 分钟阅读</span>
       </div>
-      <h1>同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计</h1>
-      <p class="lead">想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Minexa 如何保证多服配置与世界零冲突。</p>
-      <div class="card-meta"><span class="tag">#多服务器管理</span><span class="tag">#Minexa多核心</span><span class="tag">#MC多版本共存</span><span class="tag">#服务端隔离</span></div>
+      <h1>同时养 5 个不同版本的服务端不串档：Mineoxa 的多核心沙盒隔离设计</h1>
+      <p class="lead">想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Mineoxa 如何保证多服配置与世界零冲突。</p>
+      <div class="card-meta"><span class="tag">#多服务器管理</span><span class="tag">#Mineoxa多核心</span><span class="tag">#MC多版本共存</span><span class="tag">#服务端隔离</span></div>
     </header>
     <div class="article-body">
       <h2>独立目录、独立配置、独立运行环境</h2>
-<p>在 Minexa 中，每一个创建或导入的服务器都在 <code>/storage/emulated/0/Minexa/Minecraftserver/</code> 下拥有自己独立的文件夹，包含专属的 <code>server.jar</code>（或 <code>bedrock_server</code>）、<code>worlds/</code>、<code>plugins/</code>/<code>mods/</code> 与配置文件；而耗时且体积较大的 JDK、PHP、PRoot rootfs 与 box64 运行时则按版本共享，既隔离存档又节省手机空间。</p><h2>重名拦截与单活动实例切换</h2>
+<p>在 Mineoxa 中，每一个创建或导入的服务器都在 <code>/storage/emulated/0/Minexa/Minecraftserver/</code> 下拥有自己独立的文件夹，包含专属的 <code>server.jar</code>（或 <code>bedrock_server</code>）、<code>worlds/</code>、<code>plugins/</code>/<code>mods/</code> 与配置文件；而耗时且体积较大的 JDK、PHP、PRoot rootfs 与 box64 运行时则按版本共享，既隔离存档又节省手机空间。</p><h2>重名拦截与单活动实例切换</h2>
 <ul><li>下载或导入前自动校验核心名称是否重名，防止误覆盖已有存档。</li><li>每个服务器各自记住自己的「运行环境、Java 版本、JVM 内存上限与自动崩溃重启策略」，切换活动服务器无需重新调参。</li></ul>
       <div class="callout">
-  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <strong>🚀 立即体验 Mineoxa（免 Root 安卓 Minecraft 开服器）</strong>
   <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
   <div class="cta-row">
-    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Mineoxa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
     <a class="btn" href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
-    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Mineoxa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
   </div>
 </div>
     </div>
@@ -78,30 +78,30 @@
     <h2>延伸阅读与相关专题</h2>
     <div class="grid"><article class="card">
   <div class="card-meta"><span class="tag">18大核心实战</span></div>
-  <h3><a href="minexa-18-cores-overview-comparison.html">18 个核心选项怎么选？Minexa 全核心定位、插件模组兼容性与性能总表</a></h3>
-  <p>一次性理清 Minexa 下载页提供的 18 个核心选项（17 个可下载 + 未知占位）：Java 插件服、模组服、代理端与基岩版核心如何对号入座。</p>
+  <h3><a href="minexa-18-cores-overview-comparison.html">18 个核心选项怎么选？Mineoxa 全核心定位、插件模组兼容性与性能总表</a></h3>
+  <p>一次性理清 Mineoxa 下载页提供的 18 个核心选项（17 个可下载 + 未知占位）：Java 插件服、模组服、代理端与基岩版核心如何对号入座。</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">18大核心实战</span></div>
-  <h3><a href="minexa-paper-server-setup-guide.html">手机开 Paper 高性能插件服：为什么 Paper 是 Minexa 新手的第一推荐</a></h3>
-  <p>解析 Paper 核心在性能、异步区块加载与插件生态上的优势，并演示如何在 Minexa 中通过 PaperMC v3 API 秒级部署 Paper 服务端。</p>
+  <h3><a href="minexa-paper-server-setup-guide.html">手机开 Paper 高性能插件服：为什么 Paper 是 Mineoxa 新手的第一推荐</a></h3>
+  <p>解析 Paper 核心在性能、异步区块加载与插件生态上的优势，并演示如何在 Mineoxa 中通过 PaperMC v3 API 秒级部署 Paper 服务端。</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">18大核心实战</span></div>
-  <h3><a href="minexa-purpur-server-deep-guide.html">比 Paper 更自由：用 Minexa 架设 Purpur 个性化娱乐生存服</a></h3>
+  <h3><a href="minexa-purpur-server-deep-guide.html">比 Paper 更自由：用 Mineoxa 架设 Purpur 个性化娱乐生存服</a></h3>
   <p>Purpur 继承 Paper 与 Pufferfish 优化并内置上百个趣味可调项（骑乘生物、可改刷怪笼、自定义配方），适合打造特色好友私服。</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">18大核心实战</span></div>
-  <h3><a href="minexa-leaves-and-leaf-cores-comparison.html">生电玩家看过来：Minexa 中的 Leaves 与 Leaf 核心有什么区别，该选谁？</a></h3>
+  <h3><a href="minexa-leaves-and-leaf-cores-comparison.html">生电玩家看过来：Mineoxa 中的 Leaves 与 Leaf 核心有什么区别，该选谁？</a></h3>
   <p>对比高版本生电修复核心 Leaves 与多分支融合优化核心 Leaf，帮助技术向生存服主在安卓端做出精准选择。</p>
 </article></div>
   </section>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p><strong>Mineoxa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
     <p>
-      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
-      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
-      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
+      <a href="https://github.com/lovehutaocute/Mineoxa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Mineoxa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://mineoxa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
       <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
       <a href="../sitemap.xml">Sitemap</a> ·
       <a href="../feed.xml">RSS Feed</a> ·

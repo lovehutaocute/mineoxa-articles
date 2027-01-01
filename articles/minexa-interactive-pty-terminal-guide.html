@@ -4,38 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解 | Minexa</title>
-  <meta name="description" content="告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。">
-  <meta name="keywords" content="Minexa终端, libminexapty, VT100伪终端, 安卓PTY控制台">
+  <title>真·终端体验：Mineoxa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解 | Mineoxa</title>
+  <meta name="description" content="告别普通文本框：体验 Mineoxa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。">
+  <meta name="keywords" content="Mineoxa终端, libminexapty, VT100伪终端, 安卓PTY控制台">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/minexa-interactive-pty-terminal-guide.html">
-  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <link rel="canonical" href="https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-interactive-pty-terminal-guide.html">
+  <link rel="alternate" type="application/rss+xml" title="Mineoxa Articles RSS" href="../feed.xml">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解 | Minexa">
-  <meta property="og:description" content="告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。">
-  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/minexa-interactive-pty-terminal-guide.html">
-  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta property="og:title" content="真·终端体验：Mineoxa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解 | Mineoxa">
+  <meta property="og:description" content="告别普通文本框：体验 Mineoxa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。">
+  <meta property="og:url" content="https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-interactive-pty-terminal-guide.html">
+  <meta property="og:site_name" content="Mineoxa Article Hub">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解 | Minexa">
-  <meta name="twitter:description" content="告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。">
+  <meta name="twitter:title" content="真·终端体验：Mineoxa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解 | Mineoxa">
+  <meta name="twitter:description" content="告别普通文本框：体验 Mineoxa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。">
   <link rel="stylesheet" href="../assets/styles.css">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解", "description": "告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。", "keywords": "Minexa终端, libminexapty, VT100伪终端, 安卓PTY控制台", "inLanguage": "zh-CN", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-interactive-pty-terminal-guide.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "特色功能深度游", "item": "https://lovehutaocute.github.io/minexa-articles/category-features.html"}, {"@type": "ListItem", "position": 3, "name": "真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解", "item": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-interactive-pty-terminal-guide.html"}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "真·终端体验：Mineoxa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解", "description": "告别普通文本框：体验 Mineoxa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。", "keywords": "Mineoxa终端, libminexapty, VT100伪终端, 安卓PTY控制台", "inLanguage": "zh-CN", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Mineoxa Project"}, "publisher": {"@type": "Organization", "name": "Mineoxa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-interactive-pty-terminal-guide.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/mineoxa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "特色功能深度游", "item": "https://lovehutaocute.github.io/mineoxa-articles/category-features.html"}, {"@type": "ListItem", "position": 3, "name": "真·终端体验：Mineoxa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解", "item": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-interactive-pty-terminal-guide.html"}]}]</script>
 </head>
 <body>
 <header class="site-header">
   <div class="container nav-bar">
     <a class="logo" href="../index.html">
       <span class="logo-badge">M</span>
-      <span>Minexa 专题百科 · Article Hub</span>
+      <span>Mineoxa 专题百科 · Article Hub</span>
     </a>
     <nav class="nav-links" aria-label="Primary navigation">
       <a href="../index.html" class="">全部文章 (120)</a>
       <a href="../zh.html" class="active">中文专栏 (70)</a>
       <a href="../en.html" class="">English Guides (50)</a>
-      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
+      <a href="https://mineoxa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
       <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">官方说明书</a>
-      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
-      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://github.com/lovehutaocute/Mineoxa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Mineoxa" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
   </div>
 </header>
@@ -43,7 +43,7 @@
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="../index.html">首页</a> /
     <a href="../category-features.html">特色功能深度游</a> /
-    <span>真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解</span>
+    <span>真·终端体验：Mineoxa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解</span>
   </nav>
   <article>
     <header class="article-header">
@@ -55,21 +55,21 @@
         <span>·</span>
         <span>约 3 分钟阅读</span>
       </div>
-      <h1>真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解</h1>
-      <p class="lead">告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。</p>
-      <div class="card-meta"><span class="tag">#Minexa终端</span><span class="tag">#libminexapty</span><span class="tag">#VT100伪终端</span><span class="tag">#安卓PTY控制台</span></div>
+      <h1>真·终端体验：Mineoxa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解</h1>
+      <p class="lead">告别普通文本框：体验 Mineoxa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。</p>
+      <div class="card-meta"><span class="tag">#Mineoxa终端</span><span class="tag">#libminexapty</span><span class="tag">#VT100伪终端</span><span class="tag">#安卓PTY控制台</span></div>
     </header>
     <div class="article-body">
       <h2>不只是看日志的控制台</h2>
-<p>早期开服器只是用 <code>ProcessBuilder</code> 读几行纯文本，既无法响应交互式终端按键（比如 <code>Ctrl+C</code>、<code>Tab</code> 补全或 <code>htop</code>），彩色日志也常变成乱码。Minexa 通过 NDK 自研 <code>libminexapty.so</code> 伪终端桥接与 <code>TerminalBuffer</code>（支持 1000 行滚动缓冲、UTF-8 跨包拼接、SGR 16/256/RGB 色彩与 CJK 宽字符），带来了接近桌面端 SSH 的交互质感。</p><h2>专为手机触屏打磨的终端功能</h2>
+<p>早期开服器只是用 <code>ProcessBuilder</code> 读几行纯文本，既无法响应交互式终端按键（比如 <code>Ctrl+C</code>、<code>Tab</code> 补全或 <code>htop</code>），彩色日志也常变成乱码。Mineoxa 通过 NDK 自研 <code>libminexapty.so</code> 伪终端桥接与 <code>TerminalBuffer</code>（支持 1000 行滚动缓冲、UTF-8 跨包拼接、SGR 16/256/RGB 色彩与 CJK 宽字符），带来了接近桌面端 SSH 的交互质感。</p><h2>专为手机触屏打磨的终端功能</h2>
 <ul><li><strong>Raw PTY / 命令行双模式一键切换</strong>：日常输 MC 指令用「命令行模式」（含 100 条历史记录与 23 个常用快捷指令如 <code>tps</code>、<code>save-all</code>、<code>list</code>）；进容器调试直接切「Raw PTY」配合 <code>TerminalKeyMap</code> 粘滞功能键。</li><li><strong>危险命令二次防误触</strong>：精确输入 <code>stop</code>、<code>kill @e[type=!player]</code>、<code>whitelist off</code> 时弹窗二次确认。</li><li><strong>多会话容器标签</strong>：同一页面可随时打开原生 <code>mksh</code>、独立 Termux 或 PRoot Ubuntu 容器标签页，与 MC 主控制台互不干扰。</li></ul>
       <div class="callout">
-  <strong>🚀 立即体验 Minexa（免 Root 安卓 Minecraft 开服器）</strong>
+  <strong>🚀 立即体验 Mineoxa（免 Root 安卓 Minecraft 开服器）</strong>
   <p>支持 Android 8.0–16（arm64-v8a），覆盖 Paper / Purpur / Leaves / Fabric / Forge / NeoForge / BDS 等 18 个核心选项。</p>
   <div class="cta-row">
-    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Mineoxa/releases" target="_blank" rel="noopener noreferrer">前往 GitHub 下载最新 APK</a>
     <a class="btn" href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">查阅官方 69 篇详细说明书</a>
-    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Mineoxa" target="_blank" rel="noopener noreferrer">开源仓库与源码 (GPL v3.0)</a>
   </div>
 </div>
     </div>
@@ -78,30 +78,30 @@
     <h2>延伸阅读与相关专题</h2>
     <div class="grid"><article class="card">
   <div class="card-meta"><span class="tag">特色功能深度游</span></div>
-  <h3><a href="minexa-standby-auto-wake-power-saving.html">黑科技：Minexa「低功耗待机自动唤醒」如何让手机关服省电、玩家一连即开？</a></h3>
-  <p>深度介绍 Minexa 的 StandbyPingManager：停服后释放 CPU/Wi-Fi 唤醒锁降低发热耗电，一旦玩家刷新服务器列表或发起连接即毫秒级唤醒服务端。</p>
+  <h3><a href="minexa-standby-auto-wake-power-saving.html">黑科技：Mineoxa「低功耗待机自动唤醒」如何让手机关服省电、玩家一连即开？</a></h3>
+  <p>深度介绍 Mineoxa 的 StandbyPingManager：停服后释放 CPU/Wi-Fi 唤醒锁降低发热耗电，一旦玩家刷新服务器列表或发起连接即毫秒级唤醒服务端。</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">特色功能深度游</span></div>
-  <h3><a href="minexa-chunk-optimizer-anvil-mca-pruner.html">存档动辄好几 GB？用 Minexa 内置 Anvil 区块优化器一键瘦身并压缩存储</a></h3>
-  <p>无需把存档拷回电脑跑 MCA Selector：Minexa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。</p>
+  <h3><a href="minexa-chunk-optimizer-anvil-mca-pruner.html">存档动辄好几 GB？用 Mineoxa 内置 Anvil 区块优化器一键瘦身并压缩存储</a></h3>
+  <p>无需把存档拷回电脑跑 MCA Selector：Mineoxa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">特色功能深度游</span></div>
-  <h3><a href="minexa-mcp-server-57-tools-ai-ops.html">AI 接管手机开服！Minexa 内置 95 工具 MCP 服务器与 Claude/ZCode 联动实战</a></h3>
-  <p>Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 95 个工具（1.6.1 口径），让 AI 助手直接帮你查崩溃、搜装插件、改配置、发指令与备份。</p>
+  <h3><a href="minexa-mcp-server-57-tools-ai-ops.html">AI 接管手机开服！Mineoxa 内置 95 工具 MCP 服务器与 Claude/ZCode 联动实战</a></h3>
+  <p>Mineoxa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 95 个工具（1.6.1 口径），让 AI 助手直接帮你查崩溃、搜装插件、改配置、发指令与备份。</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">特色功能深度游</span></div>
-  <h3><a href="minexa-automation-cron-and-schedules.html">无人值守运维：用 Minexa 自动化任务实现每日定时开停服、周期公告与定时备份</a></h3>
+  <h3><a href="minexa-automation-cron-and-schedules.html">无人值守运维：用 Mineoxa 自动化任务实现每日定时开停服、周期公告与定时备份</a></h3>
   <p>支持间隔、每 N 天、每周指定日与标准 5 段 Cron 表达式，7 种自动动作帮你把手机服务器打造成自律运转的 24 小时节点。</p>
 </article></div>
   </section>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p><strong>Mineoxa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
     <p>
-      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
-      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
-      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
+      <a href="https://github.com/lovehutaocute/Mineoxa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Mineoxa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://mineoxa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
       <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
       <a href="../sitemap.xml">Sitemap</a> ·
       <a href="../feed.xml">RSS Feed</a> ·

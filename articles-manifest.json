@@ -1,261 +1,261 @@
 [
   {
     "slug": "minexa-overview-rootless-android-mc-server",
-    "title": "Minexa 全景评测：不用 Root、不用电脑，一台闲置安卓手机如何稳定运行 Minecraft 服务端？",
+    "title": "Mineoxa 全景评测：不用 Root、不用电脑，一台闲置安卓手机如何稳定运行 Minecraft 服务端？",
     "lang": "zh",
     "category": "intro",
-    "summary": "深度介绍开源安卓应用 Minexa（旧名 MineServe Mobile）：支持 Android 8.0–16、arm64-v8a 16 KB 页对齐，免 Root 直接运行 Java 版与基岩版 18 个核心选项。",
+    "summary": "深度介绍开源安卓应用 Mineoxa（旧名 MineServe Mobile）：支持 Android 8.0–16、arm64-v8a 16 KB 页对齐，免 Root 直接运行 Java 版与基岩版 18 个核心选项。",
     "keywords": [
-      "Minexa",
+      "Mineoxa",
       "安卓开服",
       "Minecraft手机服务端",
       "免Root开服",
       "MineServe Mobile"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-overview-rootless-android-mc-server.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-overview-rootless-android-mc-server.html"
   },
   {
     "slug": "why-choose-minexa-over-rented-vps",
-    "title": "租云服务器还是用旧手机开服？Minexa 零成本私服方案算一笔经济账",
+    "title": "租云服务器还是用旧手机开服？Mineoxa 零成本私服方案算一笔经济账",
     "lang": "zh",
     "category": "intro",
-    "summary": "从硬件成本、电费、单核性能、内存容量与存档自主权五个维度，对比 2026 年租用 MC 面板服与用 Minexa 盘活旧安卓手机的真实性价比。",
+    "summary": "从硬件成本、电费、单核性能、内存容量与存档自主权五个维度，对比 2026 年租用 MC 面板服与用 Mineoxa 盘活旧安卓手机的真实性价比。",
     "keywords": [
       "MC开服成本",
       "旧手机开服",
-      "Minexa",
+      "Mineoxa",
       "Minecraft免费服务器",
       "手机私服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/why-choose-minexa-over-rented-vps.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/why-choose-minexa-over-rented-vps.html"
   },
   {
     "slug": "minexa-vs-termux-manual-hosting",
-    "title": "Minexa 对比纯手搓 Termux 开服：为什么开发者愿意花一年重构原生运行时？",
+    "title": "Mineoxa 对比纯手搓 Termux 开服：为什么开发者愿意花一年重构原生运行时？",
     "lang": "zh",
     "category": "intro",
-    "summary": "解析从手工折腾 Termux 命令行到 Minexa 原生运行时的体验跃迁：告别 50MB bootstrap 压缩包、W^X 权限报错与黑框操作。",
+    "summary": "解析从手工折腾 Termux 命令行到 Mineoxa 原生运行时的体验跃迁：告别 50MB bootstrap 压缩包、W^X 权限报错与黑框操作。",
     "keywords": [
       "Termux开服对比",
-      "Minexa优势",
+      "Mineoxa优势",
       "Android W^X",
       "手机MC开服工具"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-vs-termux-manual-hosting.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-vs-termux-manual-hosting.html"
   },
   {
     "slug": "minexa-android16-16kb-page-alignment-ready",
-    "title": "领先一步适配 Android 16：Minexa 的 targetSdk 36 与 16 KB 内存页对齐改造全解析",
+    "title": "领先一步适配 Android 16：Mineoxa 的 targetSdk 36 与 16 KB 内存页对齐改造全解析",
     "lang": "zh",
     "category": "intro",
-    "summary": "当大量安卓开服工具还在卡在旧 SDK 或因 16 KB 页大小闪退时，Minexa 已全面升级至 compileSdk 36 / targetSdk 36。",
+    "summary": "当大量安卓开服工具还在卡在旧 SDK 或因 16 KB 页大小闪退时，Mineoxa 已全面升级至 compileSdk 36 / targetSdk 36。",
     "keywords": [
       "Android 16开服",
       "targetSdk 36",
       "16KB页对齐",
-      "Minexa兼容性"
+      "Mineoxa兼容性"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-android16-16kb-page-alignment-ready.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-android16-16kb-page-alignment-ready.html"
   },
   {
     "slug": "minexa-java-and-bedrock-unified-manager",
-    "title": "Java 版与基岩版全都要：Minexa 如何在一款 App 里打通两大 MC 生态",
+    "title": "Java 版与基岩版全都要：Mineoxa 如何在一款 App 里打通两大 MC 生态",
     "lang": "zh",
     "category": "intro",
-    "summary": "无论你用电脑 Java 客户端还是手机/主机基岩版客户端，Minexa 都能在同一套多服架构下统一下载、配置、托管与穿透联机。",
+    "summary": "无论你用电脑 Java 客户端还是手机/主机基岩版客户端，Mineoxa 都能在同一套多服架构下统一下载、配置、托管与穿透联机。",
     "keywords": [
       "Minecraft基岩版开服",
       "Java版开服",
-      "Minexa",
+      "Mineoxa",
       "手机双端开服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-java-and-bedrock-unified-manager.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-java-and-bedrock-unified-manager.html"
   },
   {
     "slug": "minexa-open-source-transparency-and-security",
-    "title": "开源透明无暗箱：Minexa 基于 GPL v3.0 开源的安全与隐私设计拆解",
+    "title": "开源透明无暗箱：Mineoxa 基于 GPL v3.0 开源的安全与隐私设计拆解",
     "lang": "zh",
     "category": "intro",
-    "summary": "深入解读 Minexa 的安全设计：无 Root 沙盒边界、本地崩溃分析不上报隐私、MCP 默认仅监听本地回环与 Origin 防护。",
+    "summary": "深入解读 Mineoxa 的安全设计：无 Root 沙盒边界、本地崩溃分析不上报隐私、MCP 默认仅监听本地回环与 Origin 防护。",
     "keywords": [
-      "Minexa开源",
+      "Mineoxa开源",
       "GPLv3",
       "MC开服器安全",
       "MCP安全机制"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-open-source-transparency-and-security.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-open-source-transparency-and-security.html"
   },
   {
     "slug": "minexa-design-philosophy-material3-ui",
-    "title": "不止于工具：聊聊 Minexa 的 Material 3 界面交互与桌面小组件体验",
+    "title": "不止于工具：聊聊 Mineoxa 的 Material 3 界面交互与桌面小组件体验",
     "lang": "zh",
     "category": "intro",
-    "summary": "拆解 Minexa 的 6+1 底部导航结构、24 个二级功能页、4 种桌面小组件与可更换 `.mctheme` 主题包系统。",
+    "summary": "拆解 Mineoxa 的 6+1 底部导航结构、24 个二级功能页、4 种桌面小组件与可更换 `.mctheme` 主题包系统。",
     "keywords": [
-      "Minexa界面",
+      "Mineoxa界面",
       "Material 3",
       "Minecraft桌面小组件",
       "mctheme主题包"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-design-philosophy-material3-ui.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-design-philosophy-material3-ui.html"
   },
   {
     "slug": "minexa-ecosystem-manual-and-community",
-    "title": "从零基础说明书到 120 篇专题库：Minexa 的文档体系与中文社区支持",
+    "title": "从零基础说明书到 120 篇专题库：Mineoxa 的文档体系与中文社区支持",
     "lang": "zh",
     "category": "intro",
-    "summary": "介绍 Minexa 的官方 69 篇零基础中文说明书、QQ 交流群支持与版本更新机制，新手也能迅速找到答案。",
+    "summary": "介绍 Mineoxa 的官方 69 篇零基础中文说明书、QQ 交流群支持与版本更新机制，新手也能迅速找到答案。",
     "keywords": [
-      "Minexa说明书",
-      "Minexa官网",
+      "Mineoxa说明书",
+      "Mineoxa官网",
       "MC开服教程",
-      "Minexa QQ群"
+      "Mineoxa QQ群"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-ecosystem-manual-and-community.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-ecosystem-manual-and-community.html"
   },
   {
     "slug": "minexa-5-minute-quickstart-guide",
-    "title": "新手 5 分钟极速开服教程：用 Minexa 在安卓手机搭建第一个 Minecraft 服务器",
+    "title": "新手 5 分钟极速开服教程：用 Mineoxa 在安卓手机搭建第一个 Minecraft 服务器",
     "lang": "zh",
     "category": "tutorials",
     "summary": "从下载 APK、授予所有文件访问权限、一键安装 Java 运行环境到下载 Paper 核心并局域网进服的保姆级教程。",
     "keywords": [
-      "Minexa教程",
+      "Mineoxa教程",
       "手机5分钟开服",
       "Paper开服教程",
       "安卓MC开服步骤"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-5-minute-quickstart-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-5-minute-quickstart-guide.html"
   },
   {
     "slug": "minexa-storage-permission-and-migration",
-    "title": "Minexa 文件权限与存档路径详解：Android 11+ 所有文件访问授权与旧版数据迁移",
+    "title": "Mineoxa 文件权限与存档路径详解：Android 11+ 所有文件访问授权与旧版数据迁移",
     "lang": "zh",
     "category": "tutorials",
-    "summary": "为什么新版 Minexa 要把服务器存放在公共目录？一文看懂权限要求、目录命名规则以及从 1.3.2 旧版安全迁移存档的全过程。",
+    "summary": "为什么新版 Mineoxa 要把服务器存放在公共目录？一文看懂权限要求、目录命名规则以及从 1.3.2 旧版安全迁移存档的全过程。",
     "keywords": [
-      "Minexa存储路径",
+      "Mineoxa存储路径",
       "所有文件访问权限",
       "MC存档迁移",
-      "Minexa公共目录"
+      "Mineoxa公共目录"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-storage-permission-and-migration.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-storage-permission-and-migration.html"
   },
   {
     "slug": "minexa-java-runtime-selection-guide",
-    "title": "Termux JDK、Pojav JRE 还是 PRoot 容器？Minexa 三种 Java 来源怎么选不踩坑",
+    "title": "Termux JDK、Pojav JRE 还是 PRoot 容器？Mineoxa 三种 Java 来源怎么选不踩坑",
     "lang": "zh",
     "category": "tutorials",
-    "summary": "彻底讲透 Minexa 中宿主 Termux JDK、Pojav/FCL JRE 与 PRoot Ubuntu 容器（focal/jammy）的适用版本与选择策略。",
+    "summary": "彻底讲透 Mineoxa 中宿主 Termux JDK、Pojav/FCL JRE 与 PRoot Ubuntu 容器（focal/jammy）的适用版本与选择策略。",
     "keywords": [
-      "Minexa Java选择",
+      "Mineoxa Java选择",
       "PRoot Java8",
       "Pojav JRE",
       "Termux JDK"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-java-runtime-selection-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-java-runtime-selection-guide.html"
   },
   {
     "slug": "minexa-import-mrpack-zip-jar-tutorial",
-    "title": "已有整合包怎么导入手机？Minexa 导入 .mrpack、压缩包、文件夹与单 JAR 全指南",
+    "title": "已有整合包怎么导入手机？Mineoxa 导入 .mrpack、压缩包、文件夹与单 JAR 全指南",
     "lang": "zh",
     "category": "tutorials",
-    "summary": "详解 Minexa 的四大独立导入入口：支持 Modrinth .mrpack 自动下载校验模组、ZIP/7z/TAR.ZST 解包与自动核心识别。",
+    "summary": "详解 Mineoxa 的四大独立导入入口：支持 Modrinth .mrpack 自动下载校验模组、ZIP/7z/TAR.ZST 解包与自动核心识别。",
     "keywords": [
       "mrpack手机开服",
-      "Minexa导入整合包",
+      "Mineoxa导入整合包",
       "Modrinth整合包开服",
       "导入服务器"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-import-mrpack-zip-jar-tutorial.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-import-mrpack-zip-jar-tutorial.html"
   },
   {
     "slug": "minexa-server-properties-visual-editor",
-    "title": "不用手改配置文件：用 Minexa 可视化配置页调教 server.properties 与 pnx.yml",
+    "title": "不用手改配置文件：用 Mineoxa 可视化配置页调教 server.properties 与 pnx.yml",
     "lang": "zh",
     "category": "tutorials",
-    "summary": "介绍 Minexa 的智能配置表单生成器：中文翻译键名、范围校验、单项还原、差量合并写回，避免手滑改坏配置文件。",
+    "summary": "介绍 Mineoxa 的智能配置表单生成器：中文翻译键名、范围校验、单项还原、差量合并写回，避免手滑改坏配置文件。",
     "keywords": [
       "server.properties中文配置",
-      "Minexa配置页",
+      "Mineoxa配置页",
       "pnx.yml",
       "BDS配置"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-server-properties-visual-editor.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-server-properties-visual-editor.html"
   },
   {
     "slug": "minexa-player-whitelist-op-management",
-    "title": "玩家管理实战：在 Minexa 里配置白名单、OP 权限等级与封禁名单",
+    "title": "玩家管理实战：在 Mineoxa 里配置白名单、OP 权限等级与封禁名单",
     "lang": "zh",
     "category": "tutorials",
-    "summary": "手把手教你在 Minexa 的服务器管理流程中管理在线玩家、设置不同 OP 权限等级、开启正版或白名单防熊孩子。",
+    "summary": "手把手教你在 Mineoxa 的服务器管理流程中管理在线玩家、设置不同 OP 权限等级、开启正版或白名单防熊孩子。",
     "keywords": [
       "MC白名单设置",
       "OP权限等级",
-      "Minexa玩家管理",
+      "Mineoxa玩家管理",
       "防熊孩子"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-player-whitelist-op-management.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-player-whitelist-op-management.html"
   },
   {
     "slug": "minexa-build-from-source-android-studio",
-    "title": "开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK",
+    "title": "开发者指南：如何在 Windows 上从源码编译与本地测试 Mineoxa APK",
     "lang": "zh",
     "category": "tutorials",
     "summary": "面向 Android 与 Kotlin 开发者的本地编译教程：环境要求、NDK CMake 构建配置、单元测试命令与统一调试签名说明。",
     "keywords": [
-      "Minexa源码编译",
+      "Mineoxa源码编译",
       "Kotlin Android项目",
       "MCServerManager编译",
       "assembleDebug"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-build-from-source-android-studio.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-build-from-source-android-studio.html"
   },
   {
     "slug": "minexa-18-cores-overview-comparison",
-    "title": "18 个核心选项怎么选？Minexa 全核心定位、插件模组兼容性与性能总表",
+    "title": "18 个核心选项怎么选？Mineoxa 全核心定位、插件模组兼容性与性能总表",
     "lang": "zh",
     "category": "cores",
-    "summary": "一次性理清 Minexa 下载页提供的 18 个核心选项（17 个可下载 + 未知占位）：Java 插件服、模组服、代理端与基岩版核心如何对号入座。",
+    "summary": "一次性理清 Mineoxa 下载页提供的 18 个核心选项（17 个可下载 + 未知占位）：Java 插件服、模组服、代理端与基岩版核心如何对号入座。",
     "keywords": [
-      "Minexa核心选择",
+      "Mineoxa核心选择",
       "18个核心",
       "Paper Fabric Forge BDS",
       "MC服务端核心对比"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-18-cores-overview-comparison.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-18-cores-overview-comparison.html"
   },
   {
     "slug": "minexa-paper-server-setup-guide",
-    "title": "手机开 Paper 高性能插件服：为什么 Paper 是 Minexa 新手的第一推荐",
+    "title": "手机开 Paper 高性能插件服：为什么 Paper 是 Mineoxa 新手的第一推荐",
     "lang": "zh",
     "category": "cores",
-    "summary": "解析 Paper 核心在性能、异步区块加载与插件生态上的优势，并演示如何在 Minexa 中通过 PaperMC v3 API 秒级部署 Paper 服务端。",
+    "summary": "解析 Paper 核心在性能、异步区块加载与插件生态上的优势，并演示如何在 Mineoxa 中通过 PaperMC v3 API 秒级部署 Paper 服务端。",
     "keywords": [
       "Paper开服",
       "手机Paper服务端",
-      "Minexa Paper",
+      "Mineoxa Paper",
       "Minecraft插件服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-paper-server-setup-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-paper-server-setup-guide.html"
   },
   {
     "slug": "minexa-purpur-server-deep-guide",
-    "title": "比 Paper 更自由：用 Minexa 架设 Purpur 个性化娱乐生存服",
+    "title": "比 Paper 更自由：用 Mineoxa 架设 Purpur 个性化娱乐生存服",
     "lang": "zh",
     "category": "cores",
     "summary": "Purpur 继承 Paper 与 Pufferfish 优化并内置上百个趣味可调项（骑乘生物、可改刷怪笼、自定义配方），适合打造特色好友私服。",
     "keywords": [
       "Purpur开服",
       "手机Purpur",
-      "Minexa Purpur",
+      "Mineoxa Purpur",
       "MC特色服务端"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-purpur-server-deep-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-purpur-server-deep-guide.html"
   },
   {
     "slug": "minexa-leaves-and-leaf-cores-comparison",
-    "title": "生电玩家看过来：Minexa 中的 Leaves 与 Leaf 核心有什么区别，该选谁？",
+    "title": "生电玩家看过来：Mineoxa 中的 Leaves 与 Leaf 核心有什么区别，该选谁？",
     "lang": "zh",
     "category": "cores",
     "summary": "对比高版本生电修复核心 Leaves 与多分支融合优化核心 Leaf，帮助技术向生存服主在安卓端做出精准选择。",
@@ -263,125 +263,125 @@
       "Leaves核心",
       "Leaf核心",
       "MC生电开服",
-      "Minexa Leaves"
+      "Mineoxa Leaves"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-leaves-and-leaf-cores-comparison.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-leaves-and-leaf-cores-comparison.html"
   },
   {
     "slug": "minexa-spigot-craftbukkit-legacy-plugins",
-    "title": "兼容老牌插件的基石：Minexa 对 Spigot 与 CraftBukkit 核心的支持说明",
+    "title": "兼容老牌插件的基石：Mineoxa 对 Spigot 与 CraftBukkit 核心的支持说明",
     "lang": "zh",
     "category": "cores",
-    "summary": "详解为什么经典插件服 Spigot 与 CraftBukkit 依然在 Minexa 中保有一席之地，以及它们没有官方动态接口时的获取策略。",
+    "summary": "详解为什么经典插件服 Spigot 与 CraftBukkit 依然在 Mineoxa 中保有一席之地，以及它们没有官方动态接口时的获取策略。",
     "keywords": [
       "Spigot手机开服",
       "CraftBukkit",
-      "Minexa",
+      "Mineoxa",
       "老插件服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-spigot-craftbukkit-legacy-plugins.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-spigot-craftbukkit-legacy-plugins.html"
   },
   {
     "slug": "minexa-fabric-mod-server-android",
-    "title": "手机也能开轻量化模组服：Minexa 部署 Fabric 服务端与 Modrinth 模组联动教程",
+    "title": "手机也能开轻量化模组服：Mineoxa 部署 Fabric 服务端与 Modrinth 模组联动教程",
     "lang": "zh",
     "category": "cores",
-    "summary": "以 Fabric 核心为例，展示如何在 Minexa 中搭配原版优化模组（Lithium/FerriteCore）与实用玩法 Mod，打造低内存占用的手机 Mod 服。",
+    "summary": "以 Fabric 核心为例，展示如何在 Mineoxa 中搭配原版优化模组（Lithium/FerriteCore）与实用玩法 Mod，打造低内存占用的手机 Mod 服。",
     "keywords": [
       "Fabric手机开服",
-      "Minexa Fabric",
+      "Mineoxa Fabric",
       "手机Mod服务器",
       "Lithium优化"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-fabric-mod-server-android.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-fabric-mod-server-android.html"
   },
   {
     "slug": "minexa-forge-legacy-java8-and-modern",
-    "title": "从 1.12.2 到新版本：Minexa 运行 Forge 模组服的 Java 匹配与 installer 自动部署",
+    "title": "从 1.12.2 到新版本：Mineoxa 运行 Forge 模组服的 Java 匹配与 installer 自动部署",
     "lang": "zh",
     "category": "cores",
-    "summary": "深入讲解 Forge 核心在新老版本跨越中的最大痛点（Java 8 vs Java 17/21 与 `unix_args.txt`），看 Minexa 如何优雅搞定。",
+    "summary": "深入讲解 Forge 核心在新老版本跨越中的最大痛点（Java 8 vs Java 17/21 与 `unix_args.txt`），看 Mineoxa 如何优雅搞定。",
     "keywords": [
       "Forge手机开服",
       "Forge 1.12.2 Java8",
       "unix_args.txt",
-      "Minexa Forge"
+      "Mineoxa Forge"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-forge-legacy-java8-and-modern.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-forge-legacy-java8-and-modern.html"
   },
   {
     "slug": "minexa-neoforge-and-quilt-modern-modding",
-    "title": "拥抱次世代模组生态：在 Minexa 上搭建 NeoForge 与 Quilt 服务端全攻略",
+    "title": "拥抱次世代模组生态：在 Mineoxa 上搭建 NeoForge 与 Quilt 服务端全攻略",
     "lang": "zh",
     "category": "cores",
-    "summary": "1.20.2+ 模组界的新主角 NeoForge 与 Fabric 分支 Quilt 现已全面接入 Minexa 官方安装器流与 Modrinth 生态。",
+    "summary": "1.20.2+ 模组界的新主角 NeoForge 与 Fabric 分支 Quilt 现已全面接入 Mineoxa 官方安装器流与 Modrinth 生态。",
     "keywords": [
       "NeoForge开服",
       "Quilt开服",
-      "Minexa模组",
+      "Mineoxa模组",
       "手机开新版本Mod服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-neoforge-and-quilt-modern-modding.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-neoforge-and-quilt-modern-modding.html"
   },
   {
     "slug": "minexa-vanilla-pure-survival-server",
-    "title": "原汁原味无魔改：用 Minexa 一键开 Vanilla 官方原版纯生存服",
+    "title": "原汁原味无魔改：用 Mineoxa 一键开 Vanilla 官方原版纯生存服",
     "lang": "zh",
     "category": "cores",
-    "summary": "给只想体验 Mojang 原生特性、没有任何插件与服务端修改的纯粹主义玩家：Minexa 如何从 Mojang 清单与 BMCLAPI 极速部署 Vanilla。",
+    "summary": "给只想体验 Mojang 原生特性、没有任何插件与服务端修改的纯粹主义玩家：Mineoxa 如何从 Mojang 清单与 BMCLAPI 极速部署 Vanilla。",
     "keywords": [
       "Minecraft原版开服",
       "Vanilla服务端",
-      "Minexa原版",
+      "Mineoxa原版",
       "纯生存手机服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-vanilla-pure-survival-server.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-vanilla-pure-survival-server.html"
   },
   {
     "slug": "minexa-velocity-bungeecord-proxy-network",
-    "title": "手机也能搭跨服群组大厅？Minexa 运行 Velocity 与 BungeeCord 代理端指南",
+    "title": "手机也能搭跨服群组大厅？Mineoxa 运行 Velocity 与 BungeeCord 代理端指南",
     "lang": "zh",
     "category": "cores",
-    "summary": "结合 Minexa 的多实例隔离与 Modrinth 代理插件加载器支持，在一台或多台设备上构建登录服 + 生存服跨服架构。",
+    "summary": "结合 Mineoxa 的多实例隔离与 Modrinth 代理插件加载器支持，在一台或多台设备上构建登录服 + 生存服跨服架构。",
     "keywords": [
       "Velocity代理端",
       "BungeeCord手机",
       "MC跨服群组",
-      "Minexa群组服"
+      "Mineoxa群组服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-velocity-bungeecord-proxy-network.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-velocity-bungeecord-proxy-network.html"
   },
   {
     "slug": "minexa-bds-box64-official-bedrock-server",
-    "title": "重大突破！Minexa 如何用 box64 在 ARM64 安卓手机上跑起官方基岩版 BDS 服务端",
+    "title": "重大突破！Mineoxa 如何用 box64 在 ARM64 安卓手机上跑起官方基岩版 BDS 服务端",
     "lang": "zh",
     "category": "cores",
-    "summary": "Mojang 从未发布 ARM64 版官方基岩服务端（BDS）。看 Minexa 如何将 28MB box64 与 7 个 x86_64 运行库内置 APK，零门槛跑通官方 BDS。",
+    "summary": "Mojang 从未发布 ARM64 版官方基岩服务端（BDS）。看 Mineoxa 如何将 28MB box64 与 7 个 x86_64 运行库内置 APK，零门槛跑通官方 BDS。",
     "keywords": [
       "安卓运行BDS",
       "Minecraft官方基岩版服务端",
       "box64开服",
-      "Minexa BDS"
+      "Mineoxa BDS"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-bds-box64-official-bedrock-server.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-bds-box64-official-bedrock-server.html"
   },
   {
     "slug": "minexa-bds-123-versions-and-safe-upgrade",
-    "title": "官方 BDS 123 个历史版本随便切，升级还不丢存档！Minexa BDS 版本与三档校验详解",
+    "title": "官方 BDS 123 个历史版本随便切，升级还不丢存档！Mineoxa BDS 版本与三档校验详解",
     "lang": "zh",
     "category": "cores",
-    "summary": "解析 Minexa 1.5.0 打造的 BDS 版本矩阵（支持稳定版、Preview 与 123 个历史版本）、三档 SHA-256 校验以及不毁存档的增量合并升级机制。",
+    "summary": "解析 Mineoxa 1.5.0 打造的 BDS 版本矩阵（支持稳定版、Preview 与 123 个历史版本）、三档 SHA-256 校验以及不毁存档的增量合并升级机制。",
     "keywords": [
       "BDS历史版本",
       "BDS安全升级",
       "bedrock_server下载",
-      "Minexa BDS更新"
+      "Mineoxa BDS更新"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-bds-123-versions-and-safe-upgrade.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-bds-123-versions-and-safe-upgrade.html"
   },
   {
     "slug": "minexa-powernukkitx-bedrock-plugin-server",
-    "title": "基岩版也想玩高并发插件？Minexa 部署 PowerNukkitX (PNX) 全流程",
+    "title": "基岩版也想玩高并发插件？Mineoxa 部署 PowerNukkitX (PNX) 全流程",
     "lang": "zh",
     "category": "cores",
     "summary": "不想承受 BDS 转译性能折半，又希望在基岩版上使用丰富插件与红石指令？PowerNukkitX 跑在原生 JVM 上，速度更快。",
@@ -389,362 +389,362 @@
       "PowerNukkitX开服",
       "PNX手机开服",
       "基岩版插件服",
-      "Minexa PNX"
+      "Mineoxa PNX"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-powernukkitx-bedrock-plugin-server.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-powernukkitx-bedrock-plugin-server.html"
   },
   {
     "slug": "minexa-pocketmine-mp-php-elf-loader",
-    "title": "不用 Java 也能开基岩服：Minexa 用用户态 ELF 加载器跑通 PocketMine-MP",
+    "title": "不用 Java 也能开基岩服：Mineoxa 用用户态 ELF 加载器跑通 PocketMine-MP",
     "lang": "zh",
     "category": "cores",
-    "summary": "揭秘 PocketMine-MP 在 Minexa 中的专属运行链路：10MB 原生 PHP 运行时与 `libphploader.so` 如何突破 Android 14+ W^X 限制。",
+    "summary": "揭秘 PocketMine-MP 在 Mineoxa 中的专属运行链路：10MB 原生 PHP 运行时与 `libphploader.so` 如何突破 Android 14+ W^X 限制。",
     "keywords": [
       "PocketMine-MP手机开服",
       "PMMP安卓",
       "libphploader",
-      "Minexa PHP"
+      "Mineoxa PHP"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-pocketmine-mp-php-elf-loader.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-pocketmine-mp-php-elf-loader.html"
   },
   {
     "slug": "minexa-allay-next-gen-bedrock-server",
-    "title": "尝鲜次世代基岩核心 Allay：Minexa 如何自动匹配 Java 21+ 与 IPv6 监听",
+    "title": "尝鲜次世代基岩核心 Allay：Mineoxa 如何自动匹配 Java 21+ 与 IPv6 监听",
     "lang": "zh",
     "category": "cores",
-    "summary": "Allay 是由社区打造的新一代多核基岩版服务端核心。了解它在 Minexa 中对 Java 21+ 与 IPv6 监听特性的底层适配逻辑。",
+    "summary": "Allay 是由社区打造的新一代多核基岩版服务端核心。了解它在 Mineoxa 中对 Java 21+ 与 IPv6 监听特性的底层适配逻辑。",
     "keywords": [
       "Allay核心",
       "新一代基岩版服务端",
-      "Minexa Allay",
+      "Mineoxa Allay",
       "Allay开服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-allay-next-gen-bedrock-server.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-allay-next-gen-bedrock-server.html"
   },
   {
     "slug": "minexa-geyser-crossplay-java-and-bedrock",
-    "title": "手机、电脑、主机一起玩！用 Minexa 搭建 Paper + Geyser + Floodgate 互通服",
+    "title": "手机、电脑、主机一起玩！用 Mineoxa 搭建 Paper + Geyser + Floodgate 互通服",
     "lang": "zh",
     "category": "cores",
-    "summary": "利用 Minexa 一站式下载 Paper 核心、Modrinth 搜索 Geyser 与 Floodgate 插件，实现 Java 版与基岩版好友跨平台同服联机。",
+    "summary": "利用 Mineoxa 一站式下载 Paper 核心、Modrinth 搜索 Geyser 与 Floodgate 插件，实现 Java 版与基岩版好友跨平台同服联机。",
     "keywords": [
       "Geyser互通服",
       "手机电脑联机MC",
       "Paper Geyser教程",
-      "Minexa互通服"
+      "Mineoxa互通服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-geyser-crossplay-java-and-bedrock.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-geyser-crossplay-java-and-bedrock.html"
   },
   {
     "slug": "minexa-modpack-and-multi-server-isolation",
-    "title": "同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计",
+    "title": "同时养 5 个不同版本的服务端不串档：Mineoxa 的多核心沙盒隔离设计",
     "lang": "zh",
     "category": "cores",
-    "summary": "想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Minexa 如何保证多服配置与世界零冲突。",
+    "summary": "想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Mineoxa 如何保证多服配置与世界零冲突。",
     "keywords": [
       "多服务器管理",
-      "Minexa多核心",
+      "Mineoxa多核心",
       "MC多版本共存",
       "服务端隔离"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-modpack-and-multi-server-isolation.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-modpack-and-multi-server-isolation.html"
   },
   {
     "slug": "minexa-unknown-core-recovery-placeholder",
     "title": "为什么下载页有 18 个核心选项却只有 17 个能下载？揭秘「未知」占位核心的作用",
     "lang": "zh",
     "category": "cores",
-    "summary": "解读 Minexa `ServerCore` 枚举中第 18 项「未知（Unknown）」的工程用心：保护非标准三方魔改核心与失败还原存档的可访问性。",
+    "summary": "解读 Mineoxa `ServerCore` 枚举中第 18 项「未知（Unknown）」的工程用心：保护非标准三方魔改核心与失败还原存档的可访问性。",
     "keywords": [
       "ServerCore",
-      "Minexa未知核心",
+      "Mineoxa未知核心",
       "魔改核心导入",
       "MC服务端识别"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-unknown-core-recovery-placeholder.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-unknown-core-recovery-placeholder.html"
   },
   {
     "slug": "minexa-standby-auto-wake-power-saving",
-    "title": "黑科技：Minexa「低功耗待机自动唤醒」如何让手机关服省电、玩家一连即开？",
+    "title": "黑科技：Mineoxa「低功耗待机自动唤醒」如何让手机关服省电、玩家一连即开？",
     "lang": "zh",
     "category": "features",
-    "summary": "深度介绍 Minexa 的 StandbyPingManager：停服后释放 CPU/Wi-Fi 唤醒锁降低发热耗电，一旦玩家刷新服务器列表或发起连接即毫秒级唤醒服务端。",
+    "summary": "深度介绍 Mineoxa 的 StandbyPingManager：停服后释放 CPU/Wi-Fi 唤醒锁降低发热耗电，一旦玩家刷新服务器列表或发起连接即毫秒级唤醒服务端。",
     "keywords": [
       "待机自动唤醒",
       "StandbyPingManager",
       "手机开服省电",
-      "Minexa休眠唤醒"
+      "Mineoxa休眠唤醒"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-standby-auto-wake-power-saving.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-standby-auto-wake-power-saving.html"
   },
   {
     "slug": "minexa-chunk-optimizer-anvil-mca-pruner",
-    "title": "存档动辄好几 GB？用 Minexa 内置 Anvil 区块优化器一键瘦身并压缩存储",
+    "title": "存档动辄好几 GB？用 Mineoxa 内置 Anvil 区块优化器一键瘦身并压缩存储",
     "lang": "zh",
     "category": "features",
-    "summary": "无需把存档拷回电脑跑 MCA Selector：Minexa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。",
+    "summary": "无需把存档拷回电脑跑 MCA Selector：Mineoxa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。",
     "keywords": [
       "Minecraft区块清理",
       "Anvil mca优化",
       "ChunkOptimizer",
-      "Minexa世界瘦身"
+      "Mineoxa世界瘦身"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-chunk-optimizer-anvil-mca-pruner.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-chunk-optimizer-anvil-mca-pruner.html"
   },
   {
     "slug": "minexa-mcp-server-57-tools-ai-ops",
-    "title": "AI 接管手机开服！Minexa 内置 95 工具 MCP 服务器与 Claude/ZCode 联动实战",
+    "title": "AI 接管手机开服！Mineoxa 内置 95 工具 MCP 服务器与 Claude/ZCode 联动实战",
     "lang": "zh",
     "category": "features",
-    "summary": "Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 95 个工具（1.6.1 口径），让 AI 助手直接帮你查崩溃、搜装插件、改配置、发指令与备份。",
+    "summary": "Mineoxa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 95 个工具（1.6.1 口径），让 AI 助手直接帮你查崩溃、搜装插件、改配置、发指令与备份。",
     "keywords": [
       "Minecraft MCP",
       "AI管理MC服务器",
-      "Minexa MCP",
+      "Mineoxa MCP",
       "Streamable HTTP"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-mcp-server-57-tools-ai-ops.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-mcp-server-57-tools-ai-ops.html"
   },
   {
     "slug": "minexa-interactive-pty-terminal-guide",
-    "title": "真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解",
+    "title": "真·终端体验：Mineoxa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解",
     "lang": "zh",
     "category": "features",
-    "summary": "告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。",
+    "summary": "告别普通文本框：体验 Mineoxa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。",
     "keywords": [
-      "Minexa终端",
+      "Mineoxa终端",
       "libminexapty",
       "VT100伪终端",
       "安卓PTY控制台"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-interactive-pty-terminal-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-interactive-pty-terminal-guide.html"
   },
   {
     "slug": "minexa-automation-cron-and-schedules",
-    "title": "无人值守运维：用 Minexa 自动化任务实现每日定时开停服、周期公告与定时备份",
+    "title": "无人值守运维：用 Mineoxa 自动化任务实现每日定时开停服、周期公告与定时备份",
     "lang": "zh",
     "category": "features",
     "summary": "支持间隔、每 N 天、每周指定日与标准 5 段 Cron 表达式，7 种自动动作帮你把手机服务器打造成自律运转的 24 小时节点。",
     "keywords": [
       "MC定时重启",
-      "Minexa自动化",
+      "Mineoxa自动化",
       "Cron定时备份",
       "自动开停服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-automation-cron-and-schedules.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-automation-cron-and-schedules.html"
   },
   {
     "slug": "minexa-ftp-server-dual-stack-transfer",
-    "title": "电脑传大地图不用数据线：Minexa 内置 FTP 服务（2121 端口双栈）高效管理文件",
+    "title": "电脑传大地图不用数据线：Mineoxa 内置 FTP 服务（2121 端口双栈）高效管理文件",
     "lang": "zh",
     "category": "features",
-    "summary": "把几百兆的世界存档或整合包从电脑高速传进手机？开启 Minexa 内置 Apache FTPServer，支持账号密码、只读/可写控制与 IPv6 双栈。",
+    "summary": "把几百兆的世界存档或整合包从电脑高速传进手机？开启 Mineoxa 内置 Apache FTPServer，支持账号密码、只读/可写控制与 IPv6 双栈。",
     "keywords": [
-      "Minexa FTP",
+      "Mineoxa FTP",
       "手机传MC存档",
       "2121端口FTP",
       "局域网传文件"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-ftp-server-dual-stack-transfer.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-ftp-server-dual-stack-transfer.html"
   },
   {
     "slug": "minexa-file-manager-and-documents-provider",
-    "title": "不仅内置全功能文件管理器，还能免 Root 用 MT 管理器直连：Minexa 文件生态解析",
+    "title": "不仅内置全功能文件管理器，还能免 Root 用 MT 管理器直连：Mineoxa 文件生态解析",
     "lang": "zh",
     "category": "features",
-    "summary": "盘点 Minexa 内置文件管理器的排序、多选批量删除、文本编辑与 zip 导出能力，以及内置 DocumentsProvider 带来的跨应用文件互通。",
+    "summary": "盘点 Mineoxa 内置文件管理器的排序、多选批量删除、文本编辑与 zip 导出能力，以及内置 DocumentsProvider 带来的跨应用文件互通。",
     "keywords": [
-      "Minexa文件管理器",
+      "Mineoxa文件管理器",
       "MT管理器DocumentsProvider",
       "安卓MC改配置",
       "文件管理"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-file-manager-and-documents-provider.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-file-manager-and-documents-provider.html"
   },
   {
     "slug": "minexa-modrinth-search-and-plugin-manager",
-    "title": "告别网盘找假资源：在 Minexa 里直连 Modrinth 搜索下载正版插件与模组",
+    "title": "告别网盘找假资源：在 Mineoxa 里直连 Modrinth 搜索下载正版插件与模组",
     "lang": "zh",
     "category": "features",
     "summary": "内置插件/模组管理器不仅能扫描、一键启用/禁用、SAF 本地上传与 URL 下载，还深度对接 Modrinth 按游戏版本与加载器精确过滤。",
     "keywords": [
       "Modrinth下载插件",
-      "Minexa插件管理",
+      "Mineoxa插件管理",
       "MC模组管理",
       "安卓装Mod"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-modrinth-search-and-plugin-manager.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-modrinth-search-and-plugin-manager.html"
   },
   {
     "slug": "minexa-backup-snapshot-and-saf-export",
-    "title": "防熊防崩防手滑：Minexa 的世界快照、整服备份与 SAF 导出安全策略",
+    "title": "防熊防崩防手滑：Mineoxa 的世界快照、整服备份与 SAF 导出安全策略",
     "lang": "zh",
     "category": "features",
-    "summary": "详细说明 Minexa 在线备份不停服机制、还原自动停服逻辑、以及为什么还原前必须手动先留一份额外备份。",
+    "summary": "详细说明 Mineoxa 在线备份不停服机制、还原自动停服逻辑、以及为什么还原前必须手动先留一份额外备份。",
     "keywords": [
       "MC服务器备份",
-      "Minexa存档备份",
+      "Mineoxa存档备份",
       "世界快照还原",
       "SAF导出"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-backup-snapshot-and-saf-export.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-backup-snapshot-and-saf-export.html"
   },
   {
     "slug": "minexa-crash-diagnostics-and-11-health-checks",
-    "title": "服务端崩溃不再一头雾水：Minexa 的 11 项运行诊断与本地智能崩溃归因",
+    "title": "服务端崩溃不再一头雾水：Mineoxa 的 11 项运行诊断与本地智能崩溃归因",
     "lang": "zh",
     "category": "features",
     "summary": "解析 CrashReportManager 如何保住 Paper Watchdog 长堆栈不被截断，以及诊断页对 runtime/java/proot/端口的 11 类分层体检。",
     "keywords": [
       "MC服务器崩溃分析",
       "Watchdog报错",
-      "Minexa运行诊断",
+      "Mineoxa运行诊断",
       "开服闪退排查"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-crash-diagnostics-and-11-health-checks.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-crash-diagnostics-and-11-health-checks.html"
   },
   {
     "slug": "minexa-background-keepalive-and-status-overlay",
-    "title": "后台切出去不掉线：Minexa 前台保活服务、按需唤醒锁与悬浮状态条解析",
+    "title": "后台切出去不掉线：Mineoxa 前台保活服务、按需唤醒锁与悬浮状态条解析",
     "lang": "zh",
     "category": "features",
-    "summary": "了解 Minexa 如何通过 `specialUse` 前台服务、划卡 2 秒复活、WorkManager 巡检与可拖动悬浮条保障手机开服稳定性。",
+    "summary": "了解 Mineoxa 如何通过 `specialUse` 前台服务、划卡 2 秒复活、WorkManager 巡检与可拖动悬浮条保障手机开服稳定性。",
     "keywords": [
       "安卓后台保活",
-      "Minexa悬浮窗",
+      "Mineoxa悬浮窗",
       "手机开服防杀后台",
       "specialUse前台服务"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-background-keepalive-and-status-overlay.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-background-keepalive-and-status-overlay.html"
   },
   {
     "slug": "minexa-home-screen-widgets-4-types",
-    "title": "把 MC 控制台搬到手机桌面：Minexa 四种桌面小组件玩法介绍",
+    "title": "把 MC 控制台搬到手机桌面：Mineoxa 四种桌面小组件玩法介绍",
     "lang": "zh",
     "category": "features",
-    "summary": "不用每次都打开 App：利用 Minexa 提供的概览、控制台、事件日志、模组/插件四种桌面小组件，主屏直查在线人数与一键启停。",
+    "summary": "不用每次都打开 App：利用 Mineoxa 提供的概览、控制台、事件日志、模组/插件四种桌面小组件，主屏直查在线人数与一键启停。",
     "keywords": [
-      "Minexa桌面小组件",
+      "Mineoxa桌面小组件",
       "Android Widget开服",
       "手机桌面MC监控"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-home-screen-widgets-4-types.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-home-screen-widgets-4-types.html"
   },
   {
     "slug": "minexa-theme-pack-system-mctheme",
-    "title": "给开服器换上二次元皮肤：Minexa `.mctheme` 主题包与溢出立绘制作指南",
+    "title": "给开服器换上二次元皮肤：Mineoxa `.mctheme` 主题包与溢出立绘制作指南",
     "lang": "zh",
     "category": "features",
-    "summary": "Minexa 支持导入完整 `.mctheme` 主题包！了解「萤火 · 白蝶」内置主题是如何实现全屏背景、毛玻璃卡片与角色立绘溢出边框效果的。",
+    "summary": "Mineoxa 支持导入完整 `.mctheme` 主题包！了解「萤火 · 白蝶」内置主题是如何实现全屏背景、毛玻璃卡片与角色立绘溢出边框效果的。",
     "keywords": [
-      "Minexa主题包",
+      "Mineoxa主题包",
       "mctheme制作",
       "萤火白蝶主题",
       "开服器换肤"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-theme-pack-system-mctheme.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-theme-pack-system-mctheme.html"
   },
   {
     "slug": "minexa-multisource-downloader-speed-and-reliability",
-    "title": "下载核心不再慢如蜗牛或下出损坏包：Minexa 多源容错下载与校验体系",
+    "title": "下载核心不再慢如蜗牛或下出损坏包：Mineoxa 多源容错下载与校验体系",
     "lang": "zh",
     "category": "features",
     "summary": "在「设置 → 下载与更新」里体验多源测速、多线程滑块、自动换源以及防止半截文件落盘的 `.part` 原子下载机制。",
     "keywords": [
       "MC核心下载慢",
       "BMCLAPI镜像",
-      "Minexa多线程下载",
+      "Mineoxa多线程下载",
       "SHA256校验"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-multisource-downloader-speed-and-reliability.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-multisource-downloader-speed-and-reliability.html"
   },
   {
     "slug": "minexa-multi-lang-and-donate-ecosystem",
-    "title": "从设置重组到开源赞助页：Minexa 面向全球玩家的多语言与透明支持设计",
+    "title": "从设置重组到开源赞助页：Mineoxa 面向全球玩家的多语言与透明支持设计",
     "lang": "zh",
     "category": "features",
-    "summary": "介绍 Minexa 重构后的三组式设置界面、多语言切换、三级事件通知策略，以及完全可选的开源支持与赞助页设计。",
+    "summary": "介绍 Mineoxa 重构后的三组式设置界面、多语言切换、三级事件通知策略，以及完全可选的开源支持与赞助页设计。",
     "keywords": [
-      "Minexa设置",
-      "Minexa赞助",
+      "Mineoxa设置",
+      "Mineoxa赞助",
       "多语言开服器",
       "事件通知"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-multi-lang-and-donate-ecosystem.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-multi-lang-and-donate-ecosystem.html"
   },
   {
     "slug": "minexa-network-overview-lan-frp-stun-easytier",
-    "title": "怎么让外地朋友连进我的手机服务器？Minexa 四种联机通道全景对比与选型",
+    "title": "怎么让外地朋友连进我的手机服务器？Mineoxa 四种联机通道全景对比与选型",
     "lang": "zh",
     "category": "network",
     "summary": "没有公网 IP 也能愉快联机！一文对比局域网直连、FRP 内网穿透（自建/SakuraFrp/ME Frp）、STUN 打洞与 EasyTier 异地组网的优缺点。",
     "keywords": [
       "手机开服联机",
-      "Minexa内网穿透",
+      "Mineoxa内网穿透",
       "怎么让朋友进服",
       "MC联机方式对比"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-network-overview-lan-frp-stun-easytier.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-network-overview-lan-frp-stun-easytier.html"
   },
   {
     "slug": "minexa-sakurafrp-and-mefrp-step-by-step",
-    "title": "SakuraFrp 与 ME Frp 保姆级配置：在 Minexa 里 3 分钟打通公网联机",
+    "title": "SakuraFrp 与 ME Frp 保姆级配置：在 Mineoxa 里 3 分钟打通公网联机",
     "lang": "zh",
     "category": "network",
-    "summary": "手把手演示如何在 Minexa 网络页使用 Token 直连 SakuraFrp 与 ME Frp 官方 API，以及端口变更自动重读防踩坑技巧。",
+    "summary": "手把手演示如何在 Mineoxa 网络页使用 Token 直连 SakuraFrp 与 ME Frp 官方 API，以及端口变更自动重读防踩坑技巧。",
     "keywords": [
       "SakuraFrp手机开服",
       "ME Frp教程",
-      "Minexa FRP配置",
+      "Mineoxa FRP配置",
       "手机MC公网IP"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-sakurafrp-and-mefrp-step-by-step.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-sakurafrp-and-mefrp-step-by-step.html"
   },
   {
     "slug": "minexa-self-hosted-frp-toml-guide",
-    "title": "拥有自己的轻量云服务器？用 Minexa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透",
+    "title": "拥有自己的轻量云服务器？用 Mineoxa「自建 frp」粘贴 TOML 实现高带宽低延迟穿透",
     "lang": "zh",
     "category": "network",
-    "summary": "详解 Minexa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。",
+    "summary": "详解 Mineoxa 自建 frp 模式的正确填写姿势：直接粘贴完整 `frpc.toml`（兼容三方面板导出的 TOML 文本），同一时间稳跑高带宽隧道。",
     "keywords": [
       "自建frp",
       "frpc.toml配置",
-      "Minexa自建穿透",
+      "Mineoxa自建穿透",
       "MC高带宽联机"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-self-hosted-frp-toml-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-self-hosted-frp-toml-guide.html"
   },
   {
     "slug": "minexa-stun-nat1-direct-hole-punching",
-    "title": "不花一分钱也不限速：Minexa 内置 STUN 打洞直连的原理与使用门槛",
+    "title": "不花一分钱也不限速：Mineoxa 内置 STUN 打洞直连的原理与使用门槛",
     "lang": "zh",
     "category": "network",
     "summary": "实话实说 STUN 直连的能力边界：内置 6 台 STUN 服务器实现 TCP NAT1 零中继直连，哪些宽带环境能成功，哪些情况应该转用 FRP。",
     "keywords": [
       "STUN内网穿透",
       "NAT1 MC联机",
-      "Minexa STUN",
+      "Mineoxa STUN",
       "免服务器联机"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-stun-nat1-direct-hole-punching.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-stun-nat1-direct-hole-punching.html"
   },
   {
     "slug": "minexa-easytier-mesh-vpn-gaming",
-    "title": "基岩版与重度 Mod 服的联机福音：Minexa + EasyTier 异地组网与二维码邀请教程",
+    "title": "基岩版与重度 Mod 服的联机福音：Mineoxa + EasyTier 异地组网与二维码邀请教程",
     "lang": "zh",
     "category": "network",
-    "summary": "当移动网络遇上对称型 NAT 或需要超大流量传输整合包材质时，用 Minexa 内置的 EasyTier 引擎构建加密虚拟局域网。",
+    "summary": "当移动网络遇上对称型 NAT 或需要超大流量传输整合包材质时，用 Mineoxa 内置的 EasyTier 引擎构建加密虚拟局域网。",
     "keywords": [
       "EasyTier联机",
       "虚拟局域网开服",
-      "Minexa EasyTier",
+      "Mineoxa EasyTier",
       "基岩版异地组网"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-easytier-mesh-vpn-gaming.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-easytier-mesh-vpn-gaming.html"
   },
   {
     "slug": "minexa-lan-ipv6-and-nat-troubleshooting",
-    "title": "好友连不上我的手机服？Minexa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）",
+    "title": "好友连不上我的手机服？Mineoxa 网络联机排错清单（局域网/IPv6/端口占用/防火墙）",
     "lang": "zh",
     "category": "network",
     "summary": "遇到 Connection timed out、Connection refused 或基岩版「无法连接到世界」时，如何按步骤排查是手机 IP、端口、VPN 还是 NAT 锅。",
@@ -752,13 +752,13 @@
       "MC联机进不去",
       "Connection refused",
       "无法连接到世界",
-      "Minexa网络排错"
+      "Mineoxa网络排错"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-lan-ipv6-and-nat-troubleshooting.html"
   },
   {
     "slug": "minexa-arch-pure-kotlin-apt-and-deb-extractor",
-    "title": "技术拆解：Minexa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so",
+    "title": "技术拆解：Mineoxa 如何用纯 Kotlin 写出 APT 客户端，干掉 50MB Bootstrap 与 21 个预编译 .so",
     "lang": "zh",
     "category": "tech",
     "summary": "硬核架构解析：`TermuxAptClient` 与 `DebArchiveExtractor` 如何直接解析 RFC822 `Packages`、计算依赖闭包、剔除 X11 冗余并合规落盘。",
@@ -766,41 +766,41 @@
       "TermuxAptClient",
       "DebArchiveExtractor",
       "纯Kotlin APT",
-      "Minexa架构"
+      "Mineoxa架构"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-pure-kotlin-apt-and-deb-extractor.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-arch-pure-kotlin-apt-and-deb-extractor.html"
   },
   {
     "slug": "minexa-arch-four-runtime-pipelines-explained",
-    "title": "四条运行时链路并存不打架：Minexa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘",
+    "title": "四条运行时链路并存不打架：Mineoxa 的 liblaunch.so、PRoot 与 libphploader.so 架构揭秘",
     "lang": "zh",
     "category": "tech",
-    "summary": "深入 Minexa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。",
+    "summary": "深入 Mineoxa 的进程启动器：`liblaunch.so` 如何 `dlopen` `libjli.so`、PRoot 路径唯一真相原则，以及用户态静态 ELF 加载器 `libphploader.so`。",
     "keywords": [
       "liblaunch.so",
       "libphploader.so",
       "PRoot容器架构",
-      "Minexa技术原理"
+      "Mineoxa技术原理"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-four-runtime-pipelines-explained.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-arch-four-runtime-pipelines-explained.html"
   },
   {
     "slug": "minexa-arch-atomic-config-and-debounce-safety",
-    "title": "并发修改配置从不互相覆盖：Minexa 的权威 StateFlow 原子读改写与容错落盘",
+    "title": "并发修改配置从不互相覆盖：Mineoxa 的权威 StateFlow 原子读改写与容错落盘",
     "lang": "zh",
     "category": "tech",
-    "summary": "探讨 Android 工程中极易忽略的并发竞态：Minexa 如何用 `MutableStateFlow.updateAndGet` + `Channel.CONFLATED` 消灭配置丢失 Bug。",
+    "summary": "探讨 Android 工程中极易忽略的并发竞态：Mineoxa 如何用 `MutableStateFlow.updateAndGet` + `Channel.CONFLATED` 消灭配置丢失 Bug。",
     "keywords": [
       "Kotlin StateFlow并发",
       "DataStore防覆盖",
-      "Minexa源码分析",
+      "Mineoxa源码分析",
       "applyRuntimeSelection"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-atomic-config-and-debounce-safety.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-arch-atomic-config-and-debounce-safety.html"
   },
   {
     "slug": "minexa-arch-bds-elf-dependency-self-healing",
-    "title": "让 123 个历史版 BDS 在手机上自愈启动：Minexa 的 ELF64 DT_NEEDED 解析与兼容库闭包",
+    "title": "让 123 个历史版 BDS 在手机上自愈启动：Mineoxa 的 ELF64 DT_NEEDED 解析与兼容库闭包",
     "lang": "zh",
     "category": "tech",
     "summary": "揭秘 `BdsElfDeps` 与 `BdsCompatLibs`：如何在不依赖桌面包管理器的情况下，自动解析 x86_64 动态库依赖并补齐 `libnsl.so.1` 等老版本库。",
@@ -808,125 +808,125 @@
       "BdsElfDeps",
       "DT_NEEDED解析",
       "box64兼容库",
-      "Minexa BDS源码"
+      "Mineoxa BDS源码"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-bds-elf-dependency-self-healing.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-arch-bds-elf-dependency-self-healing.html"
   },
   {
     "slug": "minexa-arch-cacerts-pkcs12-jks-self-repair",
     "title": "彻底解决 Android 上 Java「trustAnchors parameter must be non-empty」顽疾的根因与自愈方案",
     "lang": "zh",
     "category": "tech",
-    "summary": "一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Minexa 1.5.7 如何用 JEP 330 根治。",
+    "summary": "一篇值得 Android Java 开发者收藏的技术实录：为什么 Conscrypt 写出的 PKCS12 证书库会让 OpenJDK 读成 0 条目，Mineoxa 1.5.7 如何用 JEP 330 根治。",
     "keywords": [
       "trustAnchors parameter must be non-empty",
       "Android Java证书库",
       "JKS PKCS12",
-      "Minexa 1.5.7"
+      "Mineoxa 1.5.7"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-cacerts-pkcs12-jks-self-repair.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-arch-cacerts-pkcs12-jks-self-repair.html"
   },
   {
     "slug": "minexa-arch-orphan-process-and-proot-lifecycle",
-    "title": "PRoot 套娃进程怎么杀才不会误伤自己？Minexa 进程归属识别与孤儿清理详解",
+    "title": "PRoot 套娃进程怎么杀才不会误伤自己？Mineoxa 进程归属识别与孤儿清理详解",
     "lang": "zh",
     "category": "tech",
-    "summary": "在 PRoot 容器内，被追踪的进程是 proot 追踪器本身，真实 Java 服务端是它的子进程且路径重写为 `/srv/mineserve`。看 Minexa 如何精确管好子进程。",
+    "summary": "在 PRoot 容器内，被追踪的进程是 proot 追踪器本身，真实 Java 服务端是它的子进程且路径重写为 `/srv/mineserve`。看 Mineoxa 如何精确管好子进程。",
     "keywords": [
       "PRoot进程管理",
       "孤儿进程清理",
       "OrphanProcessMatch",
-      "Minexa架构"
+      "Mineoxa架构"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-arch-orphan-process-and-proot-lifecycle.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-arch-orphan-process-and-proot-lifecycle.html"
   },
   {
     "slug": "minexa-scenario-repurpose-old-flagship-phone",
-    "title": "旧手机别卖废铁！用 Minexa 把闲置骁龙 865/870 改造成 24 小时 MC 家庭服务器",
+    "title": "旧手机别卖废铁！用 Mineoxa 把闲置骁龙 865/870 改造成 24 小时 MC 家庭服务器",
     "lang": "zh",
     "category": "scenarios",
     "summary": "详细拆解旧安卓机变身 Minecraft 家庭服务器的完整硬件准备、散热建议、充电保护、开机自启与待机唤醒设置方案。",
     "keywords": [
       "旧手机做服务器",
       "闲置安卓改MC主机",
-      "Minexa家庭服务器",
+      "Mineoxa家庭服务器",
       "手机24小时开服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-scenario-repurpose-old-flagship-phone.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-scenario-repurpose-old-flagship-phone.html"
   },
   {
     "slug": "minexa-scenario-dormitory-wifi-party-server",
     "title": "断网也能开黑！宿舍 / 旅行途中用一台手机开热点带全寝室联机 Minecraft",
     "lang": "zh",
     "category": "scenarios",
-    "summary": "没有校园网或室外露营信号差？直接打开手机个人热点 + Minexa，好友连入热点即可零流量、低延迟畅玩本地局域网服务器。",
+    "summary": "没有校园网或室外露营信号差？直接打开手机个人热点 + Mineoxa，好友连入热点即可零流量、低延迟畅玩本地局域网服务器。",
     "keywords": [
       "宿舍MC开黑",
       "手机热点开服",
-      "Minexa局域网联机",
+      "Mineoxa局域网联机",
       "离线开服"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-scenario-dormitory-wifi-party-server.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-scenario-dormitory-wifi-party-server.html"
   },
   {
     "slug": "minexa-scenario-ai-agent-ops-workflow",
-    "title": "用 Claude / ZCode 遥控你的手机开服器：Minexa MCP 自动化运维真实工作流分享",
+    "title": "用 Claude / ZCode 遥控你的手机开服器：Mineoxa MCP 自动化运维真实工作流分享",
     "lang": "zh",
     "category": "scenarios",
-    "summary": "演示如何通过 Minexa 的 `POST /mcp` 端点接入 AI 工具，实现自然语言查 TPS、分析崩溃根因、批量安装 Modrinth 插件与定时维护。",
+    "summary": "演示如何通过 Mineoxa 的 `POST /mcp` 端点接入 AI 工具，实现自然语言查 TPS、分析崩溃根因、批量安装 Modrinth 插件与定时维护。",
     "keywords": [
       "AI运维MC服务器",
-      "Minexa MCP教程",
+      "Mineoxa MCP教程",
       "Claude管理Minecraft",
       "ZCode MCP"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-scenario-ai-agent-ops-workflow.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-scenario-ai-agent-ops-workflow.html"
   },
   {
     "slug": "minexa-scenario-student-club-low-budget-server",
     "title": "学生社团/小型联机群低成本方案：零租费实现多存档轮换与透明权限分工",
     "lang": "zh",
     "category": "scenarios",
-    "summary": "社团活动经费有限？一台备机 + Minexa 多核心隔离 + 4 级精细 OP + 定时备份导出，轻松支撑周目轮换与假期养老服。",
+    "summary": "社团活动经费有限？一台备机 + Mineoxa 多核心隔离 + 4 级精细 OP + 定时备份导出，轻松支撑周目轮换与假期养老服。",
     "keywords": [
       "社团MC服务器",
       "低成本开服",
-      "Minexa多存档",
+      "Mineoxa多存档",
       "周目备份导出"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-scenario-student-club-low-budget-server.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-scenario-student-club-low-budget-server.html"
   },
   {
     "slug": "minexa-scenario-redstone-and-mod-developer-sandbox",
-    "title": "插件与数据包作者的随身沙盒：用 Minexa 在通勤路上调试代码、测试指令与验证核心",
+    "title": "插件与数据包作者的随身沙盒：用 Mineoxa 在通勤路上调试代码、测试指令与验证核心",
     "lang": "zh",
     "category": "scenarios",
     "summary": "不仅能玩，还能用来开发测试！借助内置 FTP（2121）、PTY 终端、多核心共存与崩溃日志秒级定位，把手机变成随身 MC 测试机。",
     "keywords": [
       "MC插件测试环境",
       "随身开服调试",
-      "Minexa开发者",
+      "Mineoxa开发者",
       "安卓测试服务端"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-scenario-redstone-and-mod-developer-sandbox.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-scenario-redstone-and-mod-developer-sandbox.html"
   },
   {
     "slug": "minexa-troubleshoot-server-start-fail-and-crash",
-    "title": "开服卡住、闪退或迟迟不出 Done？Minexa 启动失败五步排查法",
+    "title": "开服卡住、闪退或迟迟不出 Done？Mineoxa 启动失败五步排查法",
     "lang": "zh",
     "category": "troubleshoot",
-    "summary": "遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Minexa 运行诊断、PRoot 自检与终端日志快速定位元凶。",
+    "summary": "遇到服务器点击启动没反应、进度条停在半路或秒退时，如何利用 Mineoxa 运行诊断、PRoot 自检与终端日志快速定位元凶。",
     "keywords": [
       "MC开服闪退",
       "手机开服卡住",
-      "Minexa启动失败",
+      "Mineoxa启动失败",
       "PRoot超时"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-server-start-fail-and-crash.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-troubleshoot-server-start-fail-and-crash.html"
   },
   {
     "slug": "minexa-troubleshoot-oom-cpu-and-tps-tuning",
-    "title": "手机开服 TPS 掉到个位数、内存溢出（OOM）？Minexa 性能优化全攻略",
+    "title": "手机开服 TPS 掉到个位数、内存溢出（OOM）？Mineoxa 性能优化全攻略",
     "lang": "zh",
     "category": "troubleshoot",
     "summary": "从 JVM 内存设置黄金比例、视距与模拟距离裁剪、核心更换到定期区块清理，全面提升安卓端 Minecraft 服务端的流畅度。",
@@ -936,25 +936,25 @@
       "MC内存分配",
       "视距优化"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-oom-cpu-and-tps-tuning.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-troubleshoot-oom-cpu-and-tps-tuning.html"
   },
   {
     "slug": "minexa-troubleshoot-mod-and-plugin-conflicts",
-    "title": "装完模组或插件服务器就起不来了？用 Minexa 启停开关与日志关键词秒抓元凶",
+    "title": "装完模组或插件服务器就起不来了？用 Mineoxa 启停开关与日志关键词秒抓元凶",
     "lang": "zh",
     "category": "troubleshoot",
-    "summary": "面对动辄上百个文件的整合包冲突，教你在 Minexa 中看懂 `MissingMod`、`Mixin apply failed` 与 `ClassNotFoundException`，用二分法迅速救服。",
+    "summary": "面对动辄上百个文件的整合包冲突，教你在 Mineoxa 中看懂 `MissingMod`、`Mixin apply failed` 与 `ClassNotFoundException`，用二分法迅速救服。",
     "keywords": [
       "MC模组冲突",
       "插件报错排查",
       "Mixin报错",
-      "Minexa排错"
+      "Mineoxa排错"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-mod-and-plugin-conflicts.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-troubleshoot-mod-and-plugin-conflicts.html"
   },
   {
     "slug": "minexa-troubleshoot-read-logs-in-30-seconds",
-    "title": "小白看日志不求人：30 秒在 Minexa 终端与崩溃报告里读懂常见英文报错",
+    "title": "小白看日志不求人：30 秒在 Mineoxa 终端与崩溃报告里读懂常见英文报错",
     "lang": "zh",
     "category": "troubleshoot",
     "summary": "总结 Minecraft 服务端日志中最常见的 8 个关键信号（EULA、端口占用、正版验证、Java 版本错配、Watchdog 卡死），看懂一行就能自己修好。",
@@ -964,193 +964,193 @@
       "Failed to bind to port",
       "UnsupportedClassVersionError"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-read-logs-in-30-seconds.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-troubleshoot-read-logs-in-30-seconds.html"
   },
   {
     "slug": "minexa-troubleshoot-bds-and-box64-errors",
-    "title": "BDS 启动报错 exit=255 或提示缺 .so 库怎么办？Minexa BDS 环境排查指南",
+    "title": "BDS 启动报错 exit=255 或提示缺 .so 库怎么办？Mineoxa BDS 环境排查指南",
     "lang": "zh",
     "category": "troubleshoot",
     "summary": "汇总运行官方基岩版 BDS 时的典型故障：忘记初始化环境、历史版本缺 x86_64 兼容库、存储空间不足或降级存档警告处理。",
     "keywords": [
       "BDS启动报错",
       "exit 255",
-      "Minexa BDS排错",
+      "Mineoxa BDS排错",
       "bedrock_server缺失库"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/minexa-troubleshoot-bds-and-box64-errors.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-troubleshoot-bds-and-box64-errors.html"
   },
   {
     "slug": "en-minexa-rootless-android-minecraft-server-overview",
-    "title": "Minexa: Run Full Minecraft Java & Bedrock Servers on Android Without Root",
+    "title": "Mineoxa: Run Full Minecraft Java & Bedrock Servers on Android Without Root",
     "lang": "en",
     "category": "en-overview",
-    "summary": "Meet Minexa v1.6.1 (formerly MineServe Mobile), an open-source GPLv3 Android app supporting Android 8.0–16 (targetSdk 36, 16 KB page-aligned) with 18 core options, AI Agent v1.4.9, box64 BDS, 95 MCP tools, and 5 locales.",
+    "summary": "Meet Mineoxa v1.6.1 (formerly MineServe Mobile), an open-source GPLv3 Android app supporting Android 8.0–16 (targetSdk 36, 16 KB page-aligned) with 18 core options, AI Agent v1.4.9, box64 BDS, 95 MCP tools, and 5 locales.",
     "keywords": [
-      "Minexa",
+      "Mineoxa",
       "Android Minecraft Server",
       "No Root MC Server",
       "targetSdk 36",
       "MineServe Mobile"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-rootless-android-minecraft-server-overview.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-rootless-android-minecraft-server-overview.html"
   },
   {
     "slug": "en-minexa-vs-manual-termux-hosting",
-    "title": "Minexa vs. Manual Termux Server Setup: Why Native Runtime Architecture Matters",
+    "title": "Mineoxa vs. Manual Termux Server Setup: Why Native Runtime Architecture Matters",
     "lang": "en",
     "category": "en-overview",
-    "summary": "Compare DIY Termux + proot shell scripts against Minexa's pure-Kotlin APT client, four isolated runtimes, interactive PTY, and automated crash diagnostics.",
+    "summary": "Compare DIY Termux + proot shell scripts against Mineoxa's pure-Kotlin APT client, four isolated runtimes, interactive PTY, and automated crash diagnostics.",
     "keywords": [
-      "Minexa vs Termux",
+      "Mineoxa vs Termux",
       "Android Termux Minecraft",
       "Pure Kotlin APT",
       "W^X Android"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-vs-manual-termux-hosting.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-vs-manual-termux-hosting.html"
   },
   {
     "slug": "en-minexa-cost-comparison-spare-phone-vs-vps",
-    "title": "Spare Android Phone vs. Cloud VPS: The Economics of Hosting With Minexa",
+    "title": "Spare Android Phone vs. Cloud VPS: The Economics of Hosting With Mineoxa",
     "lang": "en",
     "category": "en-overview",
-    "summary": "Why a retired Snapdragon 865/870 phone running Minexa outperforms budget shared Minecraft hosts in RAM, NVMe/UFS speed, and long-term cost.",
+    "summary": "Why a retired Snapdragon 865/870 phone running Mineoxa outperforms budget shared Minecraft hosts in RAM, NVMe/UFS speed, and long-term cost.",
     "keywords": [
       "Free Minecraft Hosting",
       "Spare Phone Server",
-      "Minexa Economics",
+      "Mineoxa Economics",
       "Self Hosted MC"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-cost-comparison-spare-phone-vs-vps.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-cost-comparison-spare-phone-vs-vps.html"
   },
   {
     "slug": "en-minexa-material3-ui-and-widgets-tour",
-    "title": "Inside Minexa's Material 3 Interface: 7 Navigation Tabs, 24 Subpages & 4 Home Widgets",
+    "title": "Inside Mineoxa's Material 3 Interface: 7 Navigation Tabs, 24 Subpages & 4 Home Widgets",
     "lang": "en",
     "category": "en-overview",
-    "summary": "Explore Minexa's Jetpack Compose Material 3 layout, custom back-stack navigation, `.mctheme` skinning engine, and four interactive Android home-screen widgets.",
+    "summary": "Explore Mineoxa's Jetpack Compose Material 3 layout, custom back-stack navigation, `.mctheme` skinning engine, and four interactive Android home-screen widgets.",
     "keywords": [
-      "Minexa UI",
+      "Mineoxa UI",
       "Jetpack Compose Minecraft",
       "Android Server Widgets",
       "mctheme"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-material3-ui-and-widgets-tour.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-material3-ui-and-widgets-tour.html"
   },
   {
     "slug": "en-minexa-open-source-security-model",
-    "title": "Open-Source Security & Privacy in Minexa: No Root, Local Crash Analysis & Loopback MCP",
+    "title": "Open-Source Security & Privacy in Mineoxa: No Root, Local Crash Analysis & Loopback MCP",
     "lang": "en",
     "category": "en-overview",
-    "summary": "A transparent look at Minexa's GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.",
+    "summary": "A transparent look at Mineoxa's GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.",
     "keywords": [
-      "Minexa Security",
+      "Mineoxa Security",
       "Open Source Minecraft Android",
       "GPLv3",
       "MCP Security"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-open-source-security-model.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-open-source-security-model.html"
   },
   {
     "slug": "en-minexa-java-and-bedrock-all-in-one",
-    "title": "Java Edition & Bedrock Edition Together: How Minexa Unifies Both Minecraft Worlds",
+    "title": "Java Edition & Bedrock Edition Together: How Mineoxa Unifies Both Minecraft Worlds",
     "lang": "en",
     "category": "en-overview",
-    "summary": "Whether your friends play PC Java (Paper/Fabric/NeoForge) or console/mobile Bedrock (PowerNukkitX/PocketMine-MP/Allay/BDS), Minexa manages them side by side.",
+    "summary": "Whether your friends play PC Java (Paper/Fabric/NeoForge) or console/mobile Bedrock (PowerNukkitX/PocketMine-MP/Allay/BDS), Mineoxa manages them side by side.",
     "keywords": [
       "Java and Bedrock Android",
       "Crossplay Server Android",
-      "Minexa Cores",
+      "Mineoxa Cores",
       "Paper Geyser"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-java-and-bedrock-all-in-one.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-java-and-bedrock-all-in-one.html"
   },
   {
     "slug": "en-minexa-1-5-8-changelog-and-evolution",
-    "title": "What's New in Minexa 1.5.x & Beyond: Android 16, Native Runtime, Standby Wake & Chunk Pruner",
+    "title": "What's New in Mineoxa 1.5.x & Beyond: Android 16, Native Runtime, Standby Wake & Chunk Pruner",
     "lang": "en",
     "category": "en-overview",
-    "summary": "Review the major engineering milestones transforming Minexa: from PKCS12/JKS cacerts self-repair in 1.5.7 and Forge PRoot fixes in 1.5.8 to Android 16 native runtimes.",
+    "summary": "Review the major engineering milestones transforming Mineoxa: from PKCS12/JKS cacerts self-repair in 1.5.7 and Forge PRoot fixes in 1.5.8 to Android 16 native runtimes.",
     "keywords": [
-      "Minexa Changelog",
-      "Minexa 1.5.8",
+      "Mineoxa Changelog",
+      "Mineoxa 1.5.8",
       "Android 16 MC Server",
-      "Minexa Updates"
+      "Mineoxa Updates"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-1-5-8-changelog-and-evolution.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-1-5-8-changelog-and-evolution.html"
   },
   {
     "slug": "en-minexa-5-minute-quickstart-guide",
-    "title": "5-Minute Quick Start: Launching Your First Paper Server on Android With Minexa",
+    "title": "5-Minute Quick Start: Launching Your First Paper Server on Android With Mineoxa",
     "lang": "en",
     "category": "en-guides",
-    "summary": "A concise step-by-step walkthrough from installing the Minexa arm64-v8a APK and granting storage access to installing Java 21 and connecting over LAN.",
+    "summary": "A concise step-by-step walkthrough from installing the Mineoxa arm64-v8a APK and granting storage access to installing Java 21 and connecting over LAN.",
     "keywords": [
-      "Minexa Quickstart",
+      "Mineoxa Quickstart",
       "Android PaperMC Tutorial",
       "How to Host MC on Phone"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-5-minute-quickstart-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-5-minute-quickstart-guide.html"
   },
   {
     "slug": "en-minexa-choosing-java-vendor-termux-fcl-proot",
-    "title": "Termux JDK vs. Pojav JRE vs. PRoot Container: Choosing the Right Java Runtime in Minexa",
+    "title": "Termux JDK vs. Pojav JRE vs. PRoot Container: Choosing the Right Java Runtime in Mineoxa",
     "lang": "en",
     "category": "en-guides",
-    "summary": "Understand the exact version matrix for Minexa's three Java sources—and why Java 8 lives exclusively in PRoot Ubuntu 20.04 (focal) while Java 25 is host-only.",
+    "summary": "Understand the exact version matrix for Mineoxa's three Java sources—and why Java 8 lives exclusively in PRoot Ubuntu 20.04 (focal) while Java 25 is host-only.",
     "keywords": [
-      "Minexa Java Runtime",
+      "Mineoxa Java Runtime",
       "PRoot Java 8",
       "Pojav JRE",
       "Termux APT JDK"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-choosing-java-vendor-termux-fcl-proot.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-choosing-java-vendor-termux-fcl-proot.html"
   },
   {
     "slug": "en-minexa-18-server-cores-cheat-sheet",
-    "title": "All 18 Server Cores in Minexa Explained: Paper, Purpur, Fabric, NeoForge, BDS & More",
+    "title": "All 18 Server Cores in Mineoxa Explained: Paper, Purpur, Fabric, NeoForge, BDS & More",
     "lang": "en",
     "category": "en-guides",
-    "summary": "A practical cheat sheet comparing every downloadable core in Minexa—from Paper forks and mod loaders to Velocity proxies and Bedrock engines.",
+    "summary": "A practical cheat sheet comparing every downloadable core in Mineoxa—from Paper forks and mod loaders to Velocity proxies and Bedrock engines.",
     "keywords": [
-      "Minexa Server Cores",
+      "Mineoxa Server Cores",
       "Paper vs Purpur",
       "Fabric vs NeoForge",
       "Bedrock Cores"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-18-server-cores-cheat-sheet.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-18-server-cores-cheat-sheet.html"
   },
   {
     "slug": "en-minexa-official-bedrock-bds-box64-guide",
-    "title": "Running Mojang's Official Bedrock Dedicated Server (BDS) on ARM64 Android With Minexa",
+    "title": "Running Mojang's Official Bedrock Dedicated Server (BDS) on ARM64 Android With Mineoxa",
     "lang": "en",
     "category": "en-guides",
-    "summary": "How Minexa runs x86_64 `bedrock_server` on arm64-v8a phones using on-demand box64 (externalized since 1.6.0), a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.",
+    "summary": "How Mineoxa runs x86_64 `bedrock_server` on arm64-v8a phones using on-demand box64 (externalized since 1.6.0), a 32 MB PRoot Ubuntu container, 123 historical builds, and non-destructive upgrades.",
     "keywords": [
       "Android BDS Server",
       "box64 Bedrock Server",
-      "Minexa BDS",
+      "Mineoxa BDS",
       "bedrock_server arm64"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-official-bedrock-bds-box64-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-official-bedrock-bds-box64-guide.html"
   },
   {
     "slug": "en-minexa-import-mrpack-zip-and-folders",
-    "title": "Importing Existing Servers & Modrinth .mrpack Modpacks Into Minexa",
+    "title": "Importing Existing Servers & Modrinth .mrpack Modpacks Into Mineoxa",
     "lang": "en",
     "category": "en-guides",
     "summary": "Move an existing server or `.mrpack` modpack onto your Android phone effortlessly—with automatic client-only mod filtering, SHA-1 checks, and core detection.",
     "keywords": [
       "mrpack Android Server",
       "Import Minecraft Server",
-      "Minexa Modpack",
+      "Mineoxa Modpack",
       "ServerCoreDetector"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-import-mrpack-zip-and-folders.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-import-mrpack-zip-and-folders.html"
   },
   {
     "slug": "en-minexa-forge-neoforge-and-fabric-modding-guide",
-    "title": "Modded Minecraft on Mobile: Running Fabric, Forge & NeoForge Servers in Minexa",
+    "title": "Modded Minecraft on Mobile: Running Fabric, Forge & NeoForge Servers in Mineoxa",
     "lang": "en",
     "category": "en-guides",
     "summary": "Tips for smooth modded multiplayer on Android: automated installer execution, Java 8 PRoot setup for 1.12.2 Forge, and Modrinth server-side filtering.",
@@ -1158,183 +1158,183 @@
       "Android Modded Server",
       "Fabric Mobile Server",
       "Forge 1.12.2 Android",
-      "NeoForge Minexa"
+      "NeoForge Mineoxa"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-forge-neoforge-and-fabric-modding-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-forge-neoforge-and-fabric-modding-guide.html"
   },
   {
     "slug": "en-minexa-paper-purpur-leaves-leaf-comparison",
-    "title": "Paper vs. Purpur vs. Leaves vs. Leaf: Picking the Best Plugin Core in Minexa",
+    "title": "Paper vs. Purpur vs. Leaves vs. Leaf: Picking the Best Plugin Core in Mineoxa",
     "lang": "en",
     "category": "en-guides",
-    "summary": "Compare PaperMC's four major forks supported natively by Minexa's Download tab—and learn which one fits casual survival, technical redstone, or high-TPS worlds.",
+    "summary": "Compare PaperMC's four major forks supported natively by Mineoxa's Download tab—and learn which one fits casual survival, technical redstone, or high-TPS worlds.",
     "keywords": [
       "Paper vs Purpur",
       "Leaves Server",
       "LeafMC",
-      "Minexa Plugin Server"
+      "Mineoxa Plugin Server"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-paper-purpur-leaves-leaf-comparison.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-paper-purpur-leaves-leaf-comparison.html"
   },
   {
     "slug": "en-minexa-powernukkitx-and-allay-bedrock",
-    "title": "High-Speed Native Bedrock Servers on Android: PowerNukkitX & Allay in Minexa",
+    "title": "High-Speed Native Bedrock Servers on Android: PowerNukkitX & Allay in Mineoxa",
     "lang": "en",
     "category": "en-guides",
-    "summary": "Want native arm64 JVM performance for Bedrock Edition instead of box64 translation? Compare PowerNukkitX and Allay inside Minexa.",
+    "summary": "Want native arm64 JVM performance for Bedrock Edition instead of box64 translation? Compare PowerNukkitX and Allay inside Mineoxa.",
     "keywords": [
       "PowerNukkitX Android",
       "Allay Bedrock Server",
-      "Minexa Bedrock",
+      "Mineoxa Bedrock",
       "UDP 19132"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-powernukkitx-and-allay-bedrock.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-powernukkitx-and-allay-bedrock.html"
   },
   {
     "slug": "en-minexa-pocketmine-mp-php-runtime",
-    "title": "Running PocketMine-MP on Android Without Root via Minexa's User-Space PHP ELF Loader",
+    "title": "Running PocketMine-MP on Android Without Root via Mineoxa's User-Space PHP ELF Loader",
     "lang": "en",
     "category": "en-guides",
-    "summary": "How Minexa downloads a compact 10 MB Android aarch64 PHP runtime with `chunkutils2`/`leveldb`/`pmmpthread` and executes it safely via `libphploader.so`.",
+    "summary": "How Mineoxa downloads a compact 10 MB Android aarch64 PHP runtime with `chunkutils2`/`leveldb`/`pmmpthread` and executes it safely via `libphploader.so`.",
     "keywords": [
       "PocketMine Android",
       "PMMP Mobile Server",
       "libphploader",
-      "Minexa PHP"
+      "Mineoxa PHP"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-pocketmine-mp-php-runtime.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-pocketmine-mp-php-runtime.html"
   },
   {
     "slug": "en-minexa-velocity-and-bungeecord-proxies",
-    "title": "Hosting Velocity & BungeeCord Proxy Hubs on Android With Minexa",
+    "title": "Hosting Velocity & BungeeCord Proxy Hubs on Android With Mineoxa",
     "lang": "en",
     "category": "en-guides",
-    "summary": "Set up a multi-server lobby and backend network on a single Android device using Minexa's isolated server directories and Modrinth proxy plugin filters.",
+    "summary": "Set up a multi-server lobby and backend network on a single Android device using Mineoxa's isolated server directories and Modrinth proxy plugin filters.",
     "keywords": [
       "Velocity Proxy Android",
       "BungeeCord Mobile",
-      "Minexa Multi Server"
+      "Mineoxa Multi Server"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-velocity-and-bungeecord-proxies.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-velocity-and-bungeecord-proxies.html"
   },
   {
     "slug": "en-minexa-server-properties-and-pnx-editor",
-    "title": "Visual Config Editing in Minexa: Safe Merge-Writes for server.properties, pnx.yml & BDS",
+    "title": "Visual Config Editing in Mineoxa: Safe Merge-Writes for server.properties, pnx.yml & BDS",
     "lang": "en",
     "category": "en-guides",
     "summary": "Edit difficulty, view distance, max players, and Bedrock-specific keys with range validation, per-key revert, and zero-clobber diff merging.",
     "keywords": [
       "server.properties Android",
-      "Minexa Config Editor",
+      "Mineoxa Config Editor",
       "pnx.yml Editor"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-server-properties-and-pnx-editor.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-server-properties-and-pnx-editor.html"
   },
   {
     "slug": "en-minexa-players-whitelist-op-levels",
-    "title": "Managing Players, Whitelists, Bans & Custom OP Levels in Minexa",
+    "title": "Managing Players, Whitelists, Bans & Custom OP Levels in Mineoxa",
     "lang": "en",
     "category": "en-guides",
-    "summary": "Keep griefers out using Minexa's Player controls—supporting online tracking, whitelist enforcement, bans, and 1–4 OP permission levels.",
+    "summary": "Keep griefers out using Mineoxa's Player controls—supporting online tracking, whitelist enforcement, bans, and 1–4 OP permission levels.",
     "keywords": [
       "Minecraft Whitelist Android",
-      "Minexa Player Management",
+      "Mineoxa Player Management",
       "OP Levels"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-players-whitelist-op-levels.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-players-whitelist-op-levels.html"
   },
   {
     "slug": "en-minexa-building-from-source-gradle",
-    "title": "Developer Guide: Building & Testing Minexa From Source With Gradle and NDK",
+    "title": "Developer Guide: Building & Testing Mineoxa From Source With Gradle and NDK",
     "lang": "en",
     "category": "en-guides",
-    "summary": "Clone `lovehutaocute/Minexa`, run Kotlin unit tests, compile native C/CMake loaders (`liblaunch.so`, `libphploader.so`), and produce an arm64-v8a APK.",
+    "summary": "Clone `lovehutaocute/Mineoxa`, run Kotlin unit tests, compile native C/CMake loaders (`liblaunch.so`, `libphploader.so`), and produce an arm64-v8a APK.",
     "keywords": [
-      "Build Minexa APK",
+      "Build Mineoxa APK",
       "Kotlin Android NDK",
       "MCServerManager Gradle"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-building-from-source-gradle.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-building-from-source-gradle.html"
   },
   {
     "slug": "en-minexa-standby-auto-wake-feature",
-    "title": "Low-Power Standby Auto-Wake: How Minexa Sleeps When Empty and Wakes on Player Ping",
+    "title": "Low-Power Standby Auto-Wake: How Mineoxa Sleeps When Empty and Wakes on Player Ping",
     "lang": "en",
     "category": "en-features",
-    "summary": "Save battery and reduce phone heat by letting Minexa release WakeLock/WifiLock when stopped, then automatically boot the server on Java SLP or Bedrock RakNet pings.",
+    "summary": "Save battery and reduce phone heat by letting Mineoxa release WakeLock/WifiLock when stopped, then automatically boot the server on Java SLP or Bedrock RakNet pings.",
     "keywords": [
       "Minecraft Standby Wake",
       "StandbyPingManager",
-      "Minexa Battery Saving"
+      "Mineoxa Battery Saving"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-standby-auto-wake-feature.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-standby-auto-wake-feature.html"
   },
   {
     "slug": "en-minexa-anvil-mca-chunk-optimizer",
-    "title": "Shrink Bloated Worlds on Your Phone: Minexa's Pure-Kotlin Anvil .mca Chunk Optimizer",
+    "title": "Shrink Bloated Worlds on Your Phone: Mineoxa's Pure-Kotlin Anvil .mca Chunk Optimizer",
     "lang": "en",
     "category": "en-features",
     "summary": "Prune unvisited or brief-pass-through chunks across Overworld, Nether, and End using `InhabitedTime` presets, dry-run previews, pre-backups, and atomic compaction.",
     "keywords": [
       "Minecraft Chunk Pruner",
       "Anvil MCA Optimizer",
-      "ChunkOptimizer Minexa"
+      "ChunkOptimizer Mineoxa"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-anvil-mca-chunk-optimizer.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-anvil-mca-chunk-optimizer.html"
   },
   {
     "slug": "en-minexa-mcp-server-57-tools-guide",
-    "title": "AI-Assisted Server Ops: Controlling Minexa Through Its 95-Tool Embedded MCP Server",
+    "title": "AI-Assisted Server Ops: Controlling Mineoxa Through Its 95-Tool Embedded MCP Server",
     "lang": "en",
     "category": "en-features",
-    "summary": "Connect Claude or ZCode to Minexa's Streamable HTTP `POST /mcp` server to inspect TPS, diagnose crashes, edit configs, install mods, and trigger backups via natural language.",
+    "summary": "Connect Claude or ZCode to Mineoxa's Streamable HTTP `POST /mcp` server to inspect TPS, diagnose crashes, edit configs, install mods, and trigger backups via natural language.",
     "keywords": [
       "Minecraft MCP Server",
       "Claude Minecraft Ops",
-      "Minexa 95 Tools",
+      "Mineoxa 95 Tools",
       "Streamable HTTP"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-mcp-server-57-tools-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-mcp-server-57-tools-guide.html"
   },
   {
     "slug": "en-minexa-interactive-pty-vt100-terminal",
     "title": "Real VT100 PTY Terminal on Android: Raw Mode, 23 Quick Commands & Multi-Session Tabs",
     "lang": "en",
     "category": "en-features",
-    "summary": "Powered by `libminexapty.so`, Minexa's terminal offers a 1,000-line VT100/ANSI scrollback buffer, sticky CTRL/ALT keys, and side-by-side mksh/Termux/PRoot tabs.",
+    "summary": "Powered by `libminexapty.so`, Mineoxa's terminal offers a 1,000-line VT100/ANSI scrollback buffer, sticky CTRL/ALT keys, and side-by-side mksh/Termux/PRoot tabs.",
     "keywords": [
       "Android PTY Terminal",
       "libminexapty",
-      "Minexa Console",
+      "Mineoxa Console",
       "VT100 Terminal"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-interactive-pty-vt100-terminal.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-interactive-pty-vt100-terminal.html"
   },
   {
     "slug": "en-minexa-automation-cron-and-auto-backup",
     "title": "Hands-Free Server Maintenance: Cron Tasks, Daily Schedules & Staggered Auto-Backups",
     "lang": "en",
     "category": "en-features",
-    "summary": "Automate restarts, broadcasts, world snapshots, and custom commands in Minexa using interval triggers, weekly schedules, or 5-field Cron expressions.",
+    "summary": "Automate restarts, broadcasts, world snapshots, and custom commands in Mineoxa using interval triggers, weekly schedules, or 5-field Cron expressions.",
     "keywords": [
       "Minecraft Cron Android",
       "Auto Backup MC",
-      "Minexa Automation"
+      "Mineoxa Automation"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-automation-cron-and-auto-backup.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-automation-cron-and-auto-backup.html"
   },
   {
     "slug": "en-minexa-file-manager-ftp-and-documents-provider",
-    "title": "Seamless File Access: Minexa's Full File Manager, Dual-Stack FTP (2121) & DocumentsProvider",
+    "title": "Seamless File Access: Mineoxa's Full File Manager, Dual-Stack FTP (2121) & DocumentsProvider",
     "lang": "en",
     "category": "en-features",
     "summary": "Transfer worlds over Wi-Fi using the embedded Apache FTP server, edit JSON/YAML atomically on-device, export folders as ZIPs, or browse via MT Manager.",
     "keywords": [
-      "Minexa File Manager",
+      "Mineoxa File Manager",
       "Android FTP Minecraft",
       "DocumentsProvider"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-file-manager-ftp-and-documents-provider.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-file-manager-ftp-and-documents-provider.html"
   },
   {
     "slug": "en-minexa-modrinth-browser-and-plugin-toggles",
@@ -1344,167 +1344,167 @@
     "summary": "Install version-matched plugins and mods directly from Modrinth, upload local files via SAF, or toggle extensions on/off for quick conflict isolation.",
     "keywords": [
       "Modrinth Android",
-      "Minexa Plugin Manager",
+      "Mineoxa Plugin Manager",
       "Minecraft Mod Installer"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-modrinth-browser-and-plugin-toggles.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-modrinth-browser-and-plugin-toggles.html"
   },
   {
     "slug": "en-minexa-backup-restore-and-saf-export",
-    "title": "World Snapshots, Full-Server Backups & SAF Export in Minexa",
+    "title": "World Snapshots, Full-Server Backups & SAF Export in Mineoxa",
     "lang": "en",
     "category": "en-features",
-    "summary": "Create hot backups while players stay online, export archives via Android SAF, and understand Minexa's safety workflow before restoring worlds.",
+    "summary": "Create hot backups while players stay online, export archives via Android SAF, and understand Mineoxa's safety workflow before restoring worlds.",
     "keywords": [
       "Minecraft Backup Android",
-      "Minexa World Restore",
+      "Mineoxa World Restore",
       "SAF Export"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-backup-restore-and-saf-export.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-backup-restore-and-saf-export.html"
   },
   {
     "slug": "en-minexa-keepalive-foreground-service-and-overlay",
-    "title": "Keeping Your Server Alive in the Background: Minexa's specialUse Service & Status Overlay",
+    "title": "Keeping Your Server Alive in the Background: Mineoxa's specialUse Service & Status Overlay",
     "lang": "en",
     "category": "en-features",
-    "summary": "Learn how Minexa combines `specialUse` foreground services, on-demand wake locks, WorkManager checks, boot startup, and a draggable CPU/RAM overlay.",
+    "summary": "Learn how Mineoxa combines `specialUse` foreground services, on-demand wake locks, WorkManager checks, boot startup, and a draggable CPU/RAM overlay.",
     "keywords": [
       "Android Keep Alive Server",
-      "Minexa Overlay",
+      "Mineoxa Overlay",
       "specialUse Foreground Service"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-keepalive-foreground-service-and-overlay.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-keepalive-foreground-service-and-overlay.html"
   },
   {
     "slug": "en-minexa-multisource-mirror-downloader",
-    "title": "Fast, Reliable Downloads Everywhere: Inside Minexa's Multi-Source Mirror & Digest Engine",
+    "title": "Fast, Reliable Downloads Everywhere: Inside Mineoxa's Multi-Source Mirror & Digest Engine",
     "lang": "en",
     "category": "en-features",
     "summary": "How `MultiSourceDownload` prevents stalled progress bars with per-source hard timeouts, automatic mirror fallback, `.part` staging, and SHA-256 verification.",
     "keywords": [
       "MultiSourceDownload",
       "Minecraft Mirror Download",
-      "Minexa Downloader"
+      "Mineoxa Downloader"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-multisource-mirror-downloader.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-multisource-mirror-downloader.html"
   },
   {
     "slug": "en-minexa-theme-packs-and-custom-skins",
     "title": "Customize Your Host UI: Creating `.mctheme` Skins With Overflow Art & Glassmorphism",
     "lang": "en",
     "category": "en-features",
-    "summary": "Explore Minexa's `.mctheme` v1 specification (`firefly-pearl`, `mist-neutral`) with 32 Material 3 tokens, 24 extended glass tokens, and `themetool.py`.",
+    "summary": "Explore Mineoxa's `.mctheme` v1 specification (`firefly-pearl`, `mist-neutral`) with 32 Material 3 tokens, 24 extended glass tokens, and `themetool.py`.",
     "keywords": [
-      "Minexa Theme Pack",
+      "Mineoxa Theme Pack",
       "mctheme Spec",
       "Android Glassmorphism UI"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-theme-packs-and-custom-skins.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-theme-packs-and-custom-skins.html"
   },
   {
     "slug": "en-minexa-networking-guide-lan-frp-stun-easytier",
-    "title": "Multiplayer Networking in Minexa: Choosing Between LAN, FRP, STUN & EasyTier",
+    "title": "Multiplayer Networking in Mineoxa: Choosing Between LAN, FRP, STUN & EasyTier",
     "lang": "en",
     "category": "en-networking",
-    "summary": "A clear comparison of every networking lane inside Minexa so friends across town or across the world can join your phone-hosted Minecraft server.",
+    "summary": "A clear comparison of every networking lane inside Mineoxa so friends across town or across the world can join your phone-hosted Minecraft server.",
     "keywords": [
       "Minecraft Android Port Forwarding",
-      "Minexa Networking",
+      "Mineoxa Networking",
       "FRP vs EasyTier"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-networking-guide-lan-frp-stun-easytier.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-networking-guide-lan-frp-stun-easytier.html"
   },
   {
     "slug": "en-minexa-sakurafrp-and-mefrp-tunnels",
-    "title": "Setting Up Managed FRP Tunnels (SakuraFrp & ME Frp) Directly Inside Minexa",
+    "title": "Setting Up Managed FRP Tunnels (SakuraFrp & ME Frp) Directly Inside Mineoxa",
     "lang": "en",
     "category": "en-networking",
-    "summary": "Connect managed FRP tunnels via official API tokens in Minexa, copy public addresses with one tap, and benefit from automatic port-source re-reading.",
+    "summary": "Connect managed FRP tunnels via official API tokens in Mineoxa, copy public addresses with one tap, and benefit from automatic port-source re-reading.",
     "keywords": [
-      "SakuraFrp Minexa",
+      "SakuraFrp Mineoxa",
       "ME Frp Android",
       "FRP Minecraft Tunnel"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-sakurafrp-and-mefrp-tunnels.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-sakurafrp-and-mefrp-tunnels.html"
   },
   {
     "slug": "en-minexa-self-hosted-frp-toml-config",
-    "title": "Self-Hosted frp With Minexa: Paste Any `frpc.toml` for High-Bandwidth Relay",
+    "title": "Self-Hosted frp With Mineoxa: Paste Any `frpc.toml` for High-Bandwidth Relay",
     "lang": "en",
     "category": "en-networking",
-    "summary": "Already own a cheap VPS? Run `frps` on your VPS and paste a complete `frpc.toml` into Minexa's self-hosted frp tab for uncapped private multiplayer.",
+    "summary": "Already own a cheap VPS? Run `frps` on your VPS and paste a complete `frpc.toml` into Mineoxa's self-hosted frp tab for uncapped private multiplayer.",
     "keywords": [
       "frpc.toml Android",
       "Self Hosted FRP",
-      "Minexa frp"
+      "Mineoxa frp"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-self-hosted-frp-toml-config.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-self-hosted-frp-toml-config.html"
   },
   {
     "slug": "en-minexa-stun-hole-punching-explained",
-    "title": "Zero-Cost Direct P2P: When Minexa's TCP NAT1 STUN Hole Punching Works (and When It Doesn't)",
+    "title": "Zero-Cost Direct P2P: When Mineoxa's TCP NAT1 STUN Hole Punching Works (and When It Doesn't)",
     "lang": "en",
     "category": "en-networking",
-    "summary": "Honest engineering breakdown of Minexa's 6-server STUN lane: full-cone NAT1 TCP speedups, `TIME_WAIT` port reuse fixes, and why UDP/symmetric NAT needs FRP or EasyTier.",
+    "summary": "Honest engineering breakdown of Mineoxa's 6-server STUN lane: full-cone NAT1 TCP speedups, `TIME_WAIT` port reuse fixes, and why UDP/symmetric NAT needs FRP or EasyTier.",
     "keywords": [
       "STUN Minecraft",
       "NAT1 Hole Punching",
-      "Minexa STUN"
+      "Mineoxa STUN"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-stun-hole-punching-explained.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-stun-hole-punching-explained.html"
   },
   {
     "slug": "en-minexa-easytier-mesh-vpn-and-qr-invite",
-    "title": "Decentralized Mesh Multiplayer: EasyTier VPN Setup & QR Invites in Minexa",
+    "title": "Decentralized Mesh Multiplayer: EasyTier VPN Setup & QR Invites in Mineoxa",
     "lang": "en",
     "category": "en-networking",
     "summary": "Bypass tricky symmetric NATs for both Java TCP and Bedrock UDP servers by spinning up an EasyTier mesh network with one-tap QR invites.",
     "keywords": [
       "EasyTier Android",
       "Mesh VPN Minecraft",
-      "Minexa EasyTier"
+      "Mineoxa EasyTier"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-easytier-mesh-vpn-and-qr-invite.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-easytier-mesh-vpn-and-qr-invite.html"
   },
   {
     "slug": "en-minexa-lan-hotspot-offline-play",
-    "title": "Offline & Hotspot Multiplayer: Hosting Local Minecraft Sessions Anywhere With Minexa",
+    "title": "Offline & Hotspot Multiplayer: Hosting Local Minecraft Sessions Anywhere With Mineoxa",
     "lang": "en",
     "category": "en-networking",
-    "summary": "Traveling or on restrictive campus Wi-Fi? Turn on your phone's mobile hotspot and host zero-internet LAN Minecraft sessions straight from Minexa.",
+    "summary": "Traveling or on restrictive campus Wi-Fi? Turn on your phone's mobile hotspot and host zero-internet LAN Minecraft sessions straight from Mineoxa.",
     "keywords": [
       "Hotspot Minecraft Server",
       "Offline LAN Server Android",
-      "Minexa LAN"
+      "Mineoxa LAN"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-lan-hotspot-offline-play.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-lan-hotspot-offline-play.html"
   },
   {
     "slug": "en-minexa-troubleshooting-connection-timeouts",
-    "title": "Fixing Connection Refused & Timed Out Errors When Friends Join Your Minexa Server",
+    "title": "Fixing Connection Refused & Timed Out Errors When Friends Join Your Mineoxa Server",
     "lang": "en",
     "category": "en-networking",
     "summary": "Diagnose port mismatches, router AP isolation, CGNAT blocks, and Bedrock UDP vs. Java TCP tunnel mistakes in minutes.",
     "keywords": [
       "Minecraft Connection Timed Out",
       "Connection Refused Android",
-      "Minexa Network Fix"
+      "Mineoxa Network Fix"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-troubleshooting-connection-timeouts.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-troubleshooting-connection-timeouts.html"
   },
   {
     "slug": "en-minexa-arch-android16-wx-and-16kb-pages",
     "title": "Targeting Android 16 (API 36) & 16 KB Memory Pages in a Rootless Server App",
     "lang": "en",
     "category": "en-architecture",
-    "summary": "How Minexa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside `nativeLibraryDir` and locking `.so` files to `0444`.",
+    "summary": "How Mineoxa satisfies Android 14–16 W^X restrictions and 16 KB page alignment by packaging NDK launchers inside `nativeLibraryDir` and locking `.so` files to `0444`.",
     "keywords": [
       "Android 16 16KB Pages",
       "targetSdk 36 W^X",
       "nativeLibraryDir",
-      "Minexa Architecture"
+      "Mineoxa Architecture"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-android16-wx-and-16kb-pages.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-arch-android16-wx-and-16kb-pages.html"
   },
   {
     "slug": "en-minexa-arch-pure-kotlin-apt-client",
@@ -1515,26 +1515,26 @@
     "keywords": [
       "TermuxAptClient",
       "Kotlin deb Extractor",
-      "Minexa Native Runtime"
+      "Mineoxa Native Runtime"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-pure-kotlin-apt-client.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-arch-pure-kotlin-apt-client.html"
   },
   {
     "slug": "en-minexa-arch-libphploader-userspace-elf",
     "title": "Inside `libphploader.so`: A User-Space Static ELF Loader With SECCOMP `flock()` Translation",
     "lang": "en",
     "category": "en-architecture",
-    "summary": "How Minexa executes an aarch64 static PHP binary on strict Android FUSE storage without RW→RX violations or FUSE file-locking failures.",
+    "summary": "How Mineoxa executes an aarch64 static PHP binary on strict Android FUSE storage without RW→RX violations or FUSE file-locking failures.",
     "keywords": [
       "libphploader.so",
       "User Space ELF Loader Android",
       "SECCOMP flock fcntl"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-libphploader-userspace-elf.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-arch-libphploader-userspace-elf.html"
   },
   {
     "slug": "en-minexa-arch-bds-dt-needed-and-zstd-workaround",
-    "title": "Why Minexa Bundles box64 & Parses ELF64 `DT_NEEDED` for Historical BDS Builds",
+    "title": "Why Mineoxa Bundles box64 & Parses ELF64 `DT_NEEDED` for Historical BDS Builds",
     "lang": "en",
     "category": "en-architecture",
     "summary": "Solving Android 14+ ART `sun.misc.Unsafe` zstd crashes and automatically resolving x86_64 `.so` dependency closures for 123 Bedrock Dedicated Server builds.",
@@ -1544,33 +1544,33 @@
       "Android 14 zstd Unsafe",
       "box64 Android"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-bds-dt-needed-and-zstd-workaround.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-arch-bds-dt-needed-and-zstd-workaround.html"
   },
   {
     "slug": "en-minexa-arch-cacerts-jep330-jks-fix",
     "title": "Fixing `trustAnchors parameter must be non-empty` on Android OpenJDK via JEP 330",
     "lang": "en",
     "category": "en-architecture",
-    "summary": "A deep dive into Android Conscrypt BER PKCS12 incompatibilities with OpenJDK `DerInputStream`, and how Minexa uses JDK-built JKS stores for 100% TLS reliability.",
+    "summary": "A deep dive into Android Conscrypt BER PKCS12 incompatibilities with OpenJDK `DerInputStream`, and how Mineoxa uses JDK-built JKS stores for 100% TLS reliability.",
     "keywords": [
       "trustAnchors parameter must be non-empty",
       "Conscrypt PKCS12 JKS",
       "JEP 330 Android"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-cacerts-jep330-jks-fix.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-arch-cacerts-jep330-jks-fix.html"
   },
   {
     "slug": "en-minexa-arch-stateflow-atomic-config",
-    "title": "Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Minexa",
+    "title": "Zero Race Conditions in Server Settings: Atomic StateFlow Read-Modify-Write in Mineoxa",
     "lang": "en",
     "category": "en-architecture",
     "summary": "How `ServerRepository` eliminates stale snapshot overwrites using `MutableStateFlow.updateAndGet`, `Channel.CONFLATED` 300 ms debounce, and decode-failure guards.",
     "keywords": [
       "Kotlin StateFlow Atomic",
       "DataStore Race Condition",
-      "Minexa ServerRepository"
+      "Mineoxa ServerRepository"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-arch-stateflow-atomic-config.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-arch-stateflow-atomic-config.html"
   },
   {
     "slug": "en-minexa-usecase-24-7-home-server-old-flagship",
@@ -1581,9 +1581,9 @@
     "keywords": [
       "Old Phone Minecraft Server",
       "24/7 Mobile Server",
-      "Minexa Home Lab"
+      "Mineoxa Home Lab"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-usecase-24-7-home-server-old-flagship.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-usecase-24-7-home-server-old-flagship.html"
   },
   {
     "slug": "en-minexa-usecase-ai-devops-with-claude",
@@ -1593,23 +1593,23 @@
     "summary": "Forward port 8931 over ADB or trusted LAN and let an AI coding assistant inspect logs, diagnose crashes, tune view-distance, and manage plugins.",
     "keywords": [
       "AI Minecraft Admin",
-      "Claude MCP Minexa",
+      "Claude MCP Mineoxa",
       "ADB MCP Server"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-usecase-ai-devops-with-claude.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-usecase-ai-devops-with-claude.html"
   },
   {
     "slug": "en-minexa-usecase-plugin-dev-portable-testbed",
     "title": "A Portable Sandbox for Bukkit, Paper & Fabric Developers on the Go",
     "lang": "en",
     "category": "en-usecases",
-    "summary": "Test JAR builds across Paper, Purpur, Leaves, and Spigot right from your pocket using Minexa's FTP server, Raw PTY logs, and multi-core switching.",
+    "summary": "Test JAR builds across Paper, Purpur, Leaves, and Spigot right from your pocket using Mineoxa's FTP server, Raw PTY logs, and multi-core switching.",
     "keywords": [
       "Bukkit Plugin Testing Mobile",
       "Portable Minecraft Dev",
-      "Minexa Sandbox"
+      "Mineoxa Sandbox"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-usecase-plugin-dev-portable-testbed.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-usecase-plugin-dev-portable-testbed.html"
   },
   {
     "slug": "en-minexa-tuning-ram-tps-and-view-distance",
@@ -1622,32 +1622,32 @@
       "20 TPS Mobile Server",
       "JVM Heap Android"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-tuning-ram-tps-and-view-distance.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-tuning-ram-tps-and-view-distance.html"
   },
   {
     "slug": "en-minexa-diagnostics-and-crash-analysis-guide",
-    "title": "Reading Crash Reports & 11-Point Diagnostics in Minexa Like a Pro",
+    "title": "Reading Crash Reports & 11-Point Diagnostics in Mineoxa Like a Pro",
     "lang": "en",
     "category": "en-usecases",
-    "summary": "Use Minexa's 11-layer diagnostics (`runtime`, `java`, `proot`, `commands`, `fonts`, `storage`, `port`) and Watchdog-preserving crash reports to resolve failures fast.",
+    "summary": "Use Mineoxa's 11-layer diagnostics (`runtime`, `java`, `proot`, `commands`, `fonts`, `storage`, `port`) and Watchdog-preserving crash reports to resolve failures fast.",
     "keywords": [
-      "Minexa Crash Report",
+      "Mineoxa Crash Report",
       "Watchdog Stack Trace",
       "Android Server Diagnostics"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-diagnostics-and-crash-analysis-guide.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-diagnostics-and-crash-analysis-guide.html"
   },
   {
     "slug": "en-minexa-troubleshooting-bds-and-proot-timeouts",
-    "title": "Solving First-Boot PRoot Timeouts, Java 8 Mismatches & BDS Init Errors in Minexa",
+    "title": "Solving First-Boot PRoot Timeouts, Java 8 Mismatches & BDS Init Errors in Mineoxa",
     "lang": "en",
     "category": "en-usecases",
     "summary": "Quick fixes for slow initial rootfs probes on budget devices, why Java 8 requires Ubuntu 20.04 (focal), and how to recover BDS gen=2 environments.",
     "keywords": [
-      "Minexa PRoot Timeout",
+      "Mineoxa PRoot Timeout",
       "BDS Init Error",
       "Java 8 Ubuntu Focal"
     ],
-    "url": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-troubleshooting-bds-and-proot-timeouts.html"
+    "url": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-troubleshooting-bds-and-proot-timeouts.html"
   }
 ]

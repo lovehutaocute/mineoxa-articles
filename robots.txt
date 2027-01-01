@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lovehutaocute.github.io/minexa-articles/sitemap.xml
+Sitemap: https://lovehutaocute.github.io/mineoxa-articles/sitemap.xml

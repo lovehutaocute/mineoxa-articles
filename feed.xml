@@ -1,287 +1,287 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>Minexa Article Hub</title>
-  <link>https://lovehutaocute.github.io/minexa-articles/</link>
-  <description>Guides, tutorials, and technical deep-dives for Minexa (Android Minecraft Server Manager)</description>
+  <title>Mineoxa Article Hub</title>
+  <link>https://lovehutaocute.github.io/mineoxa-articles/</link>
+  <description>Guides, tutorials, and technical deep-dives for Mineoxa (Android Minecraft Server Manager)</description>
   <item>
-    <title>Minexa 全景评测：不用 Root、不用电脑，一台闲置安卓手机如何稳定运行 Minecraft 服务端？</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-overview-rootless-android-mc-server.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-overview-rootless-android-mc-server.html</guid>
-    <description>深度介绍开源安卓应用 Minexa（旧名 MineServe Mobile）：支持 Android 8.0–16、arm64-v8a 16 KB 页对齐，免 Root 直接运行 Java 版与基岩版 18 个核心选项。</description>
+    <title>Mineoxa 全景评测：不用 Root、不用电脑，一台闲置安卓手机如何稳定运行 Minecraft 服务端？</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-overview-rootless-android-mc-server.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-overview-rootless-android-mc-server.html</guid>
+    <description>深度介绍开源安卓应用 Mineoxa（旧名 MineServe Mobile）：支持 Android 8.0–16、arm64-v8a 16 KB 页对齐，免 Root 直接运行 Java 版与基岩版 18 个核心选项。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>租云服务器还是用旧手机开服？Minexa 零成本私服方案算一笔经济账</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/why-choose-minexa-over-rented-vps.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/why-choose-minexa-over-rented-vps.html</guid>
-    <description>从硬件成本、电费、单核性能、内存容量与存档自主权五个维度，对比 2026 年租用 MC 面板服与用 Minexa 盘活旧安卓手机的真实性价比。</description>
+    <title>租云服务器还是用旧手机开服？Mineoxa 零成本私服方案算一笔经济账</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/why-choose-minexa-over-rented-vps.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/why-choose-minexa-over-rented-vps.html</guid>
+    <description>从硬件成本、电费、单核性能、内存容量与存档自主权五个维度，对比 2026 年租用 MC 面板服与用 Mineoxa 盘活旧安卓手机的真实性价比。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>Minexa 对比纯手搓 Termux 开服：为什么开发者愿意花一年重构原生运行时？</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-vs-termux-manual-hosting.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-vs-termux-manual-hosting.html</guid>
-    <description>解析从手工折腾 Termux 命令行到 Minexa 原生运行时的体验跃迁：告别 50MB bootstrap 压缩包、W^X 权限报错与黑框操作。</description>
+    <title>Mineoxa 对比纯手搓 Termux 开服：为什么开发者愿意花一年重构原生运行时？</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-vs-termux-manual-hosting.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-vs-termux-manual-hosting.html</guid>
+    <description>解析从手工折腾 Termux 命令行到 Mineoxa 原生运行时的体验跃迁：告别 50MB bootstrap 压缩包、W^X 权限报错与黑框操作。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>领先一步适配 Android 16：Minexa 的 targetSdk 36 与 16 KB 内存页对齐改造全解析</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-android16-16kb-page-alignment-ready.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-android16-16kb-page-alignment-ready.html</guid>
-    <description>当大量安卓开服工具还在卡在旧 SDK 或因 16 KB 页大小闪退时，Minexa 已全面升级至 compileSdk 36 / targetSdk 36。</description>
+    <title>领先一步适配 Android 16：Mineoxa 的 targetSdk 36 与 16 KB 内存页对齐改造全解析</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-android16-16kb-page-alignment-ready.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-android16-16kb-page-alignment-ready.html</guid>
+    <description>当大量安卓开服工具还在卡在旧 SDK 或因 16 KB 页大小闪退时，Mineoxa 已全面升级至 compileSdk 36 / targetSdk 36。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>Java 版与基岩版全都要：Minexa 如何在一款 App 里打通两大 MC 生态</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-java-and-bedrock-unified-manager.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-java-and-bedrock-unified-manager.html</guid>
-    <description>无论你用电脑 Java 客户端还是手机/主机基岩版客户端，Minexa 都能在同一套多服架构下统一下载、配置、托管与穿透联机。</description>
+    <title>Java 版与基岩版全都要：Mineoxa 如何在一款 App 里打通两大 MC 生态</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-java-and-bedrock-unified-manager.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-java-and-bedrock-unified-manager.html</guid>
+    <description>无论你用电脑 Java 客户端还是手机/主机基岩版客户端，Mineoxa 都能在同一套多服架构下统一下载、配置、托管与穿透联机。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>开源透明无暗箱：Minexa 基于 GPL v3.0 开源的安全与隐私设计拆解</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-open-source-transparency-and-security.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-open-source-transparency-and-security.html</guid>
-    <description>深入解读 Minexa 的安全设计：无 Root 沙盒边界、本地崩溃分析不上报隐私、MCP 默认仅监听本地回环与 Origin 防护。</description>
+    <title>开源透明无暗箱：Mineoxa 基于 GPL v3.0 开源的安全与隐私设计拆解</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-open-source-transparency-and-security.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-open-source-transparency-and-security.html</guid>
+    <description>深入解读 Mineoxa 的安全设计：无 Root 沙盒边界、本地崩溃分析不上报隐私、MCP 默认仅监听本地回环与 Origin 防护。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>不止于工具：聊聊 Minexa 的 Material 3 界面交互与桌面小组件体验</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-design-philosophy-material3-ui.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-design-philosophy-material3-ui.html</guid>
-    <description>拆解 Minexa 的 6+1 底部导航结构、24 个二级功能页、4 种桌面小组件与可更换 `.mctheme` 主题包系统。</description>
+    <title>不止于工具：聊聊 Mineoxa 的 Material 3 界面交互与桌面小组件体验</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-design-philosophy-material3-ui.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-design-philosophy-material3-ui.html</guid>
+    <description>拆解 Mineoxa 的 6+1 底部导航结构、24 个二级功能页、4 种桌面小组件与可更换 `.mctheme` 主题包系统。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>从零基础说明书到 120 篇专题库：Minexa 的文档体系与中文社区支持</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-ecosystem-manual-and-community.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-ecosystem-manual-and-community.html</guid>
-    <description>介绍 Minexa 的官方 69 篇零基础中文说明书、QQ 交流群支持与版本更新机制，新手也能迅速找到答案。</description>
+    <title>从零基础说明书到 120 篇专题库：Mineoxa 的文档体系与中文社区支持</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-ecosystem-manual-and-community.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-ecosystem-manual-and-community.html</guid>
+    <description>介绍 Mineoxa 的官方 69 篇零基础中文说明书、QQ 交流群支持与版本更新机制，新手也能迅速找到答案。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>新手 5 分钟极速开服教程：用 Minexa 在安卓手机搭建第一个 Minecraft 服务器</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-5-minute-quickstart-guide.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-5-minute-quickstart-guide.html</guid>
+    <title>新手 5 分钟极速开服教程：用 Mineoxa 在安卓手机搭建第一个 Minecraft 服务器</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-5-minute-quickstart-guide.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-5-minute-quickstart-guide.html</guid>
     <description>从下载 APK、授予所有文件访问权限、一键安装 Java 运行环境到下载 Paper 核心并局域网进服的保姆级教程。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>Minexa 文件权限与存档路径详解：Android 11+ 所有文件访问授权与旧版数据迁移</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-storage-permission-and-migration.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-storage-permission-and-migration.html</guid>
-    <description>为什么新版 Minexa 要把服务器存放在公共目录？一文看懂权限要求、目录命名规则以及从 1.3.2 旧版安全迁移存档的全过程。</description>
+    <title>Mineoxa 文件权限与存档路径详解：Android 11+ 所有文件访问授权与旧版数据迁移</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-storage-permission-and-migration.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-storage-permission-and-migration.html</guid>
+    <description>为什么新版 Mineoxa 要把服务器存放在公共目录？一文看懂权限要求、目录命名规则以及从 1.3.2 旧版安全迁移存档的全过程。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>Termux JDK、Pojav JRE 还是 PRoot 容器？Minexa 三种 Java 来源怎么选不踩坑</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-java-runtime-selection-guide.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-java-runtime-selection-guide.html</guid>
-    <description>彻底讲透 Minexa 中宿主 Termux JDK、Pojav/FCL JRE 与 PRoot Ubuntu 容器（focal/jammy）的适用版本与选择策略。</description>
+    <title>Termux JDK、Pojav JRE 还是 PRoot 容器？Mineoxa 三种 Java 来源怎么选不踩坑</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-java-runtime-selection-guide.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-java-runtime-selection-guide.html</guid>
+    <description>彻底讲透 Mineoxa 中宿主 Termux JDK、Pojav/FCL JRE 与 PRoot Ubuntu 容器（focal/jammy）的适用版本与选择策略。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>已有整合包怎么导入手机？Minexa 导入 .mrpack、压缩包、文件夹与单 JAR 全指南</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-import-mrpack-zip-jar-tutorial.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-import-mrpack-zip-jar-tutorial.html</guid>
-    <description>详解 Minexa 的四大独立导入入口：支持 Modrinth .mrpack 自动下载校验模组、ZIP/7z/TAR.ZST 解包与自动核心识别。</description>
+    <title>已有整合包怎么导入手机？Mineoxa 导入 .mrpack、压缩包、文件夹与单 JAR 全指南</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-import-mrpack-zip-jar-tutorial.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-import-mrpack-zip-jar-tutorial.html</guid>
+    <description>详解 Mineoxa 的四大独立导入入口：支持 Modrinth .mrpack 自动下载校验模组、ZIP/7z/TAR.ZST 解包与自动核心识别。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>不用手改配置文件：用 Minexa 可视化配置页调教 server.properties 与 pnx.yml</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-server-properties-visual-editor.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-server-properties-visual-editor.html</guid>
-    <description>介绍 Minexa 的智能配置表单生成器：中文翻译键名、范围校验、单项还原、差量合并写回，避免手滑改坏配置文件。</description>
+    <title>不用手改配置文件：用 Mineoxa 可视化配置页调教 server.properties 与 pnx.yml</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-server-properties-visual-editor.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-server-properties-visual-editor.html</guid>
+    <description>介绍 Mineoxa 的智能配置表单生成器：中文翻译键名、范围校验、单项还原、差量合并写回，避免手滑改坏配置文件。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>玩家管理实战：在 Minexa 里配置白名单、OP 权限等级与封禁名单</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-player-whitelist-op-management.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-player-whitelist-op-management.html</guid>
-    <description>手把手教你在 Minexa 的服务器管理流程中管理在线玩家、设置不同 OP 权限等级、开启正版或白名单防熊孩子。</description>
+    <title>玩家管理实战：在 Mineoxa 里配置白名单、OP 权限等级与封禁名单</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-player-whitelist-op-management.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-player-whitelist-op-management.html</guid>
+    <description>手把手教你在 Mineoxa 的服务器管理流程中管理在线玩家、设置不同 OP 权限等级、开启正版或白名单防熊孩子。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>开发者指南：如何在 Windows 上从源码编译与本地测试 Minexa APK</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-build-from-source-android-studio.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-build-from-source-android-studio.html</guid>
+    <title>开发者指南：如何在 Windows 上从源码编译与本地测试 Mineoxa APK</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-build-from-source-android-studio.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-build-from-source-android-studio.html</guid>
     <description>面向 Android 与 Kotlin 开发者的本地编译教程：环境要求、NDK CMake 构建配置、单元测试命令与统一调试签名说明。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>18 个核心选项怎么选？Minexa 全核心定位、插件模组兼容性与性能总表</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-18-cores-overview-comparison.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-18-cores-overview-comparison.html</guid>
-    <description>一次性理清 Minexa 下载页提供的 18 个核心选项（17 个可下载 + 未知占位）：Java 插件服、模组服、代理端与基岩版核心如何对号入座。</description>
+    <title>18 个核心选项怎么选？Mineoxa 全核心定位、插件模组兼容性与性能总表</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-18-cores-overview-comparison.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-18-cores-overview-comparison.html</guid>
+    <description>一次性理清 Mineoxa 下载页提供的 18 个核心选项（17 个可下载 + 未知占位）：Java 插件服、模组服、代理端与基岩版核心如何对号入座。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>手机开 Paper 高性能插件服：为什么 Paper 是 Minexa 新手的第一推荐</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-paper-server-setup-guide.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-paper-server-setup-guide.html</guid>
-    <description>解析 Paper 核心在性能、异步区块加载与插件生态上的优势，并演示如何在 Minexa 中通过 PaperMC v3 API 秒级部署 Paper 服务端。</description>
+    <title>手机开 Paper 高性能插件服：为什么 Paper 是 Mineoxa 新手的第一推荐</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-paper-server-setup-guide.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-paper-server-setup-guide.html</guid>
+    <description>解析 Paper 核心在性能、异步区块加载与插件生态上的优势，并演示如何在 Mineoxa 中通过 PaperMC v3 API 秒级部署 Paper 服务端。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>比 Paper 更自由：用 Minexa 架设 Purpur 个性化娱乐生存服</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-purpur-server-deep-guide.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-purpur-server-deep-guide.html</guid>
+    <title>比 Paper 更自由：用 Mineoxa 架设 Purpur 个性化娱乐生存服</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-purpur-server-deep-guide.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-purpur-server-deep-guide.html</guid>
     <description>Purpur 继承 Paper 与 Pufferfish 优化并内置上百个趣味可调项（骑乘生物、可改刷怪笼、自定义配方），适合打造特色好友私服。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>生电玩家看过来：Minexa 中的 Leaves 与 Leaf 核心有什么区别，该选谁？</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-leaves-and-leaf-cores-comparison.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-leaves-and-leaf-cores-comparison.html</guid>
+    <title>生电玩家看过来：Mineoxa 中的 Leaves 与 Leaf 核心有什么区别，该选谁？</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-leaves-and-leaf-cores-comparison.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-leaves-and-leaf-cores-comparison.html</guid>
     <description>对比高版本生电修复核心 Leaves 与多分支融合优化核心 Leaf，帮助技术向生存服主在安卓端做出精准选择。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>兼容老牌插件的基石：Minexa 对 Spigot 与 CraftBukkit 核心的支持说明</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-spigot-craftbukkit-legacy-plugins.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-spigot-craftbukkit-legacy-plugins.html</guid>
-    <description>详解为什么经典插件服 Spigot 与 CraftBukkit 依然在 Minexa 中保有一席之地，以及它们没有官方动态接口时的获取策略。</description>
+    <title>兼容老牌插件的基石：Mineoxa 对 Spigot 与 CraftBukkit 核心的支持说明</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-spigot-craftbukkit-legacy-plugins.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-spigot-craftbukkit-legacy-plugins.html</guid>
+    <description>详解为什么经典插件服 Spigot 与 CraftBukkit 依然在 Mineoxa 中保有一席之地，以及它们没有官方动态接口时的获取策略。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>手机也能开轻量化模组服：Minexa 部署 Fabric 服务端与 Modrinth 模组联动教程</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-fabric-mod-server-android.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-fabric-mod-server-android.html</guid>
-    <description>以 Fabric 核心为例，展示如何在 Minexa 中搭配原版优化模组（Lithium/FerriteCore）与实用玩法 Mod，打造低内存占用的手机 Mod 服。</description>
+    <title>手机也能开轻量化模组服：Mineoxa 部署 Fabric 服务端与 Modrinth 模组联动教程</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-fabric-mod-server-android.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-fabric-mod-server-android.html</guid>
+    <description>以 Fabric 核心为例，展示如何在 Mineoxa 中搭配原版优化模组（Lithium/FerriteCore）与实用玩法 Mod，打造低内存占用的手机 Mod 服。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>从 1.12.2 到新版本：Minexa 运行 Forge 模组服的 Java 匹配与 installer 自动部署</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-forge-legacy-java8-and-modern.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-forge-legacy-java8-and-modern.html</guid>
-    <description>深入讲解 Forge 核心在新老版本跨越中的最大痛点（Java 8 vs Java 17/21 与 `unix_args.txt`），看 Minexa 如何优雅搞定。</description>
+    <title>从 1.12.2 到新版本：Mineoxa 运行 Forge 模组服的 Java 匹配与 installer 自动部署</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-forge-legacy-java8-and-modern.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-forge-legacy-java8-and-modern.html</guid>
+    <description>深入讲解 Forge 核心在新老版本跨越中的最大痛点（Java 8 vs Java 17/21 与 `unix_args.txt`），看 Mineoxa 如何优雅搞定。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>拥抱次世代模组生态：在 Minexa 上搭建 NeoForge 与 Quilt 服务端全攻略</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-neoforge-and-quilt-modern-modding.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-neoforge-and-quilt-modern-modding.html</guid>
-    <description>1.20.2+ 模组界的新主角 NeoForge 与 Fabric 分支 Quilt 现已全面接入 Minexa 官方安装器流与 Modrinth 生态。</description>
+    <title>拥抱次世代模组生态：在 Mineoxa 上搭建 NeoForge 与 Quilt 服务端全攻略</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-neoforge-and-quilt-modern-modding.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-neoforge-and-quilt-modern-modding.html</guid>
+    <description>1.20.2+ 模组界的新主角 NeoForge 与 Fabric 分支 Quilt 现已全面接入 Mineoxa 官方安装器流与 Modrinth 生态。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>原汁原味无魔改：用 Minexa 一键开 Vanilla 官方原版纯生存服</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-vanilla-pure-survival-server.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-vanilla-pure-survival-server.html</guid>
-    <description>给只想体验 Mojang 原生特性、没有任何插件与服务端修改的纯粹主义玩家：Minexa 如何从 Mojang 清单与 BMCLAPI 极速部署 Vanilla。</description>
+    <title>原汁原味无魔改：用 Mineoxa 一键开 Vanilla 官方原版纯生存服</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-vanilla-pure-survival-server.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-vanilla-pure-survival-server.html</guid>
+    <description>给只想体验 Mojang 原生特性、没有任何插件与服务端修改的纯粹主义玩家：Mineoxa 如何从 Mojang 清单与 BMCLAPI 极速部署 Vanilla。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>手机也能搭跨服群组大厅？Minexa 运行 Velocity 与 BungeeCord 代理端指南</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-velocity-bungeecord-proxy-network.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-velocity-bungeecord-proxy-network.html</guid>
-    <description>结合 Minexa 的多实例隔离与 Modrinth 代理插件加载器支持，在一台或多台设备上构建登录服 + 生存服跨服架构。</description>
+    <title>手机也能搭跨服群组大厅？Mineoxa 运行 Velocity 与 BungeeCord 代理端指南</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-velocity-bungeecord-proxy-network.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-velocity-bungeecord-proxy-network.html</guid>
+    <description>结合 Mineoxa 的多实例隔离与 Modrinth 代理插件加载器支持，在一台或多台设备上构建登录服 + 生存服跨服架构。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>重大突破！Minexa 如何用 box64 在 ARM64 安卓手机上跑起官方基岩版 BDS 服务端</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-bds-box64-official-bedrock-server.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-bds-box64-official-bedrock-server.html</guid>
-    <description>Mojang 从未发布 ARM64 版官方基岩服务端（BDS）。看 Minexa 如何将 28MB box64 与 7 个 x86_64 运行库内置 APK，零门槛跑通官方 BDS。</description>
+    <title>重大突破！Mineoxa 如何用 box64 在 ARM64 安卓手机上跑起官方基岩版 BDS 服务端</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-bds-box64-official-bedrock-server.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-bds-box64-official-bedrock-server.html</guid>
+    <description>Mojang 从未发布 ARM64 版官方基岩服务端（BDS）。看 Mineoxa 如何将 28MB box64 与 7 个 x86_64 运行库内置 APK，零门槛跑通官方 BDS。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>官方 BDS 123 个历史版本随便切，升级还不丢存档！Minexa BDS 版本与三档校验详解</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-bds-123-versions-and-safe-upgrade.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-bds-123-versions-and-safe-upgrade.html</guid>
-    <description>解析 Minexa 1.5.0 打造的 BDS 版本矩阵（支持稳定版、Preview 与 123 个历史版本）、三档 SHA-256 校验以及不毁存档的增量合并升级机制。</description>
+    <title>官方 BDS 123 个历史版本随便切，升级还不丢存档！Mineoxa BDS 版本与三档校验详解</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-bds-123-versions-and-safe-upgrade.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-bds-123-versions-and-safe-upgrade.html</guid>
+    <description>解析 Mineoxa 1.5.0 打造的 BDS 版本矩阵（支持稳定版、Preview 与 123 个历史版本）、三档 SHA-256 校验以及不毁存档的增量合并升级机制。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>基岩版也想玩高并发插件？Minexa 部署 PowerNukkitX (PNX) 全流程</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-powernukkitx-bedrock-plugin-server.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-powernukkitx-bedrock-plugin-server.html</guid>
+    <title>基岩版也想玩高并发插件？Mineoxa 部署 PowerNukkitX (PNX) 全流程</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-powernukkitx-bedrock-plugin-server.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-powernukkitx-bedrock-plugin-server.html</guid>
     <description>不想承受 BDS 转译性能折半，又希望在基岩版上使用丰富插件与红石指令？PowerNukkitX 跑在原生 JVM 上，速度更快。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>不用 Java 也能开基岩服：Minexa 用用户态 ELF 加载器跑通 PocketMine-MP</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-pocketmine-mp-php-elf-loader.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-pocketmine-mp-php-elf-loader.html</guid>
-    <description>揭秘 PocketMine-MP 在 Minexa 中的专属运行链路：10MB 原生 PHP 运行时与 `libphploader.so` 如何突破 Android 14+ W^X 限制。</description>
+    <title>不用 Java 也能开基岩服：Mineoxa 用用户态 ELF 加载器跑通 PocketMine-MP</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-pocketmine-mp-php-elf-loader.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-pocketmine-mp-php-elf-loader.html</guid>
+    <description>揭秘 PocketMine-MP 在 Mineoxa 中的专属运行链路：10MB 原生 PHP 运行时与 `libphploader.so` 如何突破 Android 14+ W^X 限制。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>尝鲜次世代基岩核心 Allay：Minexa 如何自动匹配 Java 21+ 与 IPv6 监听</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-allay-next-gen-bedrock-server.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-allay-next-gen-bedrock-server.html</guid>
-    <description>Allay 是由社区打造的新一代多核基岩版服务端核心。了解它在 Minexa 中对 Java 21+ 与 IPv6 监听特性的底层适配逻辑。</description>
+    <title>尝鲜次世代基岩核心 Allay：Mineoxa 如何自动匹配 Java 21+ 与 IPv6 监听</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-allay-next-gen-bedrock-server.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-allay-next-gen-bedrock-server.html</guid>
+    <description>Allay 是由社区打造的新一代多核基岩版服务端核心。了解它在 Mineoxa 中对 Java 21+ 与 IPv6 监听特性的底层适配逻辑。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>手机、电脑、主机一起玩！用 Minexa 搭建 Paper + Geyser + Floodgate 互通服</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-geyser-crossplay-java-and-bedrock.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-geyser-crossplay-java-and-bedrock.html</guid>
-    <description>利用 Minexa 一站式下载 Paper 核心、Modrinth 搜索 Geyser 与 Floodgate 插件，实现 Java 版与基岩版好友跨平台同服联机。</description>
+    <title>手机、电脑、主机一起玩！用 Mineoxa 搭建 Paper + Geyser + Floodgate 互通服</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-geyser-crossplay-java-and-bedrock.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-geyser-crossplay-java-and-bedrock.html</guid>
+    <description>利用 Mineoxa 一站式下载 Paper 核心、Modrinth 搜索 Geyser 与 Floodgate 插件，实现 Java 版与基岩版好友跨平台同服联机。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>同时养 5 个不同版本的服务端不串档：Minexa 的多核心沙盒隔离设计</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-modpack-and-multi-server-isolation.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-modpack-and-multi-server-isolation.html</guid>
-    <description>想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Minexa 如何保证多服配置与世界零冲突。</description>
+    <title>同时养 5 个不同版本的服务端不串档：Mineoxa 的多核心沙盒隔离设计</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-modpack-and-multi-server-isolation.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-modpack-and-multi-server-isolation.html</guid>
+    <description>想周一玩 Paper 插件生存、周末和朋友开 Fabric 模组、偶尔再测试一下官方 BDS？看看 Mineoxa 如何保证多服配置与世界零冲突。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
     <title>为什么下载页有 18 个核心选项却只有 17 个能下载？揭秘「未知」占位核心的作用</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-unknown-core-recovery-placeholder.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-unknown-core-recovery-placeholder.html</guid>
-    <description>解读 Minexa `ServerCore` 枚举中第 18 项「未知（Unknown）」的工程用心：保护非标准三方魔改核心与失败还原存档的可访问性。</description>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-unknown-core-recovery-placeholder.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-unknown-core-recovery-placeholder.html</guid>
+    <description>解读 Mineoxa `ServerCore` 枚举中第 18 项「未知（Unknown）」的工程用心：保护非标准三方魔改核心与失败还原存档的可访问性。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>黑科技：Minexa「低功耗待机自动唤醒」如何让手机关服省电、玩家一连即开？</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-standby-auto-wake-power-saving.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-standby-auto-wake-power-saving.html</guid>
-    <description>深度介绍 Minexa 的 StandbyPingManager：停服后释放 CPU/Wi-Fi 唤醒锁降低发热耗电，一旦玩家刷新服务器列表或发起连接即毫秒级唤醒服务端。</description>
+    <title>黑科技：Mineoxa「低功耗待机自动唤醒」如何让手机关服省电、玩家一连即开？</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-standby-auto-wake-power-saving.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-standby-auto-wake-power-saving.html</guid>
+    <description>深度介绍 Mineoxa 的 StandbyPingManager：停服后释放 CPU/Wi-Fi 唤醒锁降低发热耗电，一旦玩家刷新服务器列表或发起连接即毫秒级唤醒服务端。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>存档动辄好几 GB？用 Minexa 内置 Anvil 区块优化器一键瘦身并压缩存储</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-chunk-optimizer-anvil-mca-pruner.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-chunk-optimizer-anvil-mca-pruner.html</guid>
-    <description>无需把存档拷回电脑跑 MCA Selector：Minexa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。</description>
+    <title>存档动辄好几 GB？用 Mineoxa 内置 Anvil 区块优化器一键瘦身并压缩存储</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-chunk-optimizer-anvil-mca-pruner.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-chunk-optimizer-anvil-mca-pruner.html</guid>
+    <description>无需把存档拷回电脑跑 MCA Selector：Mineoxa 内置纯 Kotlin Anvil `.mca` 区块清理器，支持按居住时间预览、自动备份与原子写回。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>AI 接管手机开服！Minexa 内置 95 工具 MCP 服务器与 Claude/ZCode 联动实战</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-mcp-server-57-tools-ai-ops.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-mcp-server-57-tools-ai-ops.html</guid>
-    <description>Minexa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 95 个工具（1.6.1 口径），让 AI 助手直接帮你查崩溃、搜装插件、改配置、发指令与备份。</description>
+    <title>AI 接管手机开服！Mineoxa 内置 95 工具 MCP 服务器与 Claude/ZCode 联动实战</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-mcp-server-57-tools-ai-ops.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-mcp-server-57-tools-ai-ops.html</guid>
+    <description>Mineoxa 是业内少见内嵌标准 Streamable HTTP MCP 服务端的开服器：开放 95 个工具（1.6.1 口径），让 AI 助手直接帮你查崩溃、搜装插件、改配置、发指令与备份。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>真·终端体验：Minexa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-interactive-pty-terminal-guide.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-interactive-pty-terminal-guide.html</guid>
-    <description>告别普通文本框：体验 Minexa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。</description>
+    <title>真·终端体验：Mineoxa 基于 libminexapty.so 的 VT100 伪终端与多容器会话详解</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-interactive-pty-terminal-guide.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-interactive-pty-terminal-guide.html</guid>
+    <description>告别普通文本框：体验 Mineoxa 的 Raw PTY / 命令行双模式、SGR 全彩 ANSI 渲染、粘滞 CTRL/ALT 功能键与独立 Termux 标签页。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>无人值守运维：用 Minexa 自动化任务实现每日定时开停服、周期公告与定时备份</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-automation-cron-and-schedules.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-automation-cron-and-schedules.html</guid>
+    <title>无人值守运维：用 Mineoxa 自动化任务实现每日定时开停服、周期公告与定时备份</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-automation-cron-and-schedules.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-automation-cron-and-schedules.html</guid>
     <description>支持间隔、每 N 天、每周指定日与标准 5 段 Cron 表达式，7 种自动动作帮你把手机服务器打造成自律运转的 24 小时节点。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>电脑传大地图不用数据线：Minexa 内置 FTP 服务（2121 端口双栈）高效管理文件</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-ftp-server-dual-stack-transfer.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-ftp-server-dual-stack-transfer.html</guid>
-    <description>把几百兆的世界存档或整合包从电脑高速传进手机？开启 Minexa 内置 Apache FTPServer，支持账号密码、只读/可写控制与 IPv6 双栈。</description>
+    <title>电脑传大地图不用数据线：Mineoxa 内置 FTP 服务（2121 端口双栈）高效管理文件</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-ftp-server-dual-stack-transfer.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-ftp-server-dual-stack-transfer.html</guid>
+    <description>把几百兆的世界存档或整合包从电脑高速传进手机？开启 Mineoxa 内置 Apache FTPServer，支持账号密码、只读/可写控制与 IPv6 双栈。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
   <item>
-    <title>不仅内置全功能文件管理器，还能免 Root 用 MT 管理器直连：Minexa 文件生态解析</title>
-    <link>https://lovehutaocute.github.io/minexa-articles/articles/minexa-file-manager-and-documents-provider.html</link>
-    <guid>https://lovehutaocute.github.io/minexa-articles/articles/minexa-file-manager-and-documents-provider.html</guid>
-    <description>盘点 Minexa 内置文件管理器的排序、多选批量删除、文本编辑与 zip 导出能力，以及内置 DocumentsProvider 带来的跨应用文件互通。</description>
+    <title>不仅内置全功能文件管理器，还能免 Root 用 MT 管理器直连：Mineoxa 文件生态解析</title>
+    <link>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-file-manager-and-documents-provider.html</link>
+    <guid>https://lovehutaocute.github.io/mineoxa-articles/articles/minexa-file-manager-and-documents-provider.html</guid>
+    <description>盘点 Mineoxa 内置文件管理器的排序、多选批量删除、文本编辑与 zip 导出能力，以及内置 DocumentsProvider 带来的跨应用文件互通。</description>
     <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
   </item>
 </channel>

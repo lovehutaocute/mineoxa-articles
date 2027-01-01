@@ -4,38 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Open-Source Security &amp; Privacy in Minexa: No Root, Local Crash Analysis &amp; Loopback MCP | Minexa</title>
-  <meta name="description" content="A transparent look at Minexa&#x27;s GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.">
-  <meta name="keywords" content="Minexa Security, Open Source Minecraft Android, GPLv3, MCP Security">
+  <title>Open-Source Security &amp; Privacy in Mineoxa: No Root, Local Crash Analysis &amp; Loopback MCP | Mineoxa</title>
+  <meta name="description" content="A transparent look at Mineoxa&#x27;s GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.">
+  <meta name="keywords" content="Mineoxa Security, Open Source Minecraft Android, GPLv3, MCP Security">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-  <link rel="canonical" href="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-open-source-security-model.html">
-  <link rel="alternate" type="application/rss+xml" title="Minexa Articles RSS" href="../feed.xml">
+  <link rel="canonical" href="https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-open-source-security-model.html">
+  <link rel="alternate" type="application/rss+xml" title="Mineoxa Articles RSS" href="../feed.xml">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Open-Source Security &amp; Privacy in Minexa: No Root, Local Crash Analysis &amp; Loopback MCP | Minexa">
-  <meta property="og:description" content="A transparent look at Minexa&#x27;s GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.">
-  <meta property="og:url" content="https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-open-source-security-model.html">
-  <meta property="og:site_name" content="Minexa Article Hub">
+  <meta property="og:title" content="Open-Source Security &amp; Privacy in Mineoxa: No Root, Local Crash Analysis &amp; Loopback MCP | Mineoxa">
+  <meta property="og:description" content="A transparent look at Mineoxa&#x27;s GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.">
+  <meta property="og:url" content="https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-open-source-security-model.html">
+  <meta property="og:site_name" content="Mineoxa Article Hub">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Open-Source Security &amp; Privacy in Minexa: No Root, Local Crash Analysis &amp; Loopback MCP | Minexa">
-  <meta name="twitter:description" content="A transparent look at Minexa&#x27;s GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.">
+  <meta name="twitter:title" content="Open-Source Security &amp; Privacy in Mineoxa: No Root, Local Crash Analysis &amp; Loopback MCP | Mineoxa">
+  <meta name="twitter:description" content="A transparent look at Mineoxa&#x27;s GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.">
   <link rel="stylesheet" href="../assets/styles.css">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Open-Source Security & Privacy in Minexa: No Root, Local Crash Analysis & Loopback MCP", "description": "A transparent look at Minexa's GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.", "keywords": "Minexa Security, Open Source Minecraft Android, GPLv3, MCP Security", "inLanguage": "en", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Minexa Project"}, "publisher": {"@type": "Organization", "name": "Minexa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-open-source-security-model.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/minexa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Overview & Comparisons", "item": "https://lovehutaocute.github.io/minexa-articles/category-en-overview.html"}, {"@type": "ListItem", "position": 3, "name": "Open-Source Security & Privacy in Minexa: No Root, Local Crash Analysis & Loopback MCP", "item": "https://lovehutaocute.github.io/minexa-articles/articles/en-minexa-open-source-security-model.html"}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Open-Source Security & Privacy in Mineoxa: No Root, Local Crash Analysis & Loopback MCP", "description": "A transparent look at Mineoxa's GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.", "keywords": "Mineoxa Security, Open Source Minecraft Android, GPLv3, MCP Security", "inLanguage": "en", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "Mineoxa Project"}, "publisher": {"@type": "Organization", "name": "Mineoxa Project"}, "mainEntityOfPage": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-open-source-security-model.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lovehutaocute.github.io/mineoxa-articles/index.html"}, {"@type": "ListItem", "position": 2, "name": "Overview & Comparisons", "item": "https://lovehutaocute.github.io/mineoxa-articles/category-en-overview.html"}, {"@type": "ListItem", "position": 3, "name": "Open-Source Security & Privacy in Mineoxa: No Root, Local Crash Analysis & Loopback MCP", "item": "https://lovehutaocute.github.io/mineoxa-articles/articles/en-minexa-open-source-security-model.html"}]}]</script>
 </head>
 <body>
 <header class="site-header">
   <div class="container nav-bar">
     <a class="logo" href="../index.html">
       <span class="logo-badge">M</span>
-      <span>Minexa 专题百科 · Article Hub</span>
+      <span>Mineoxa 专题百科 · Article Hub</span>
     </a>
     <nav class="nav-links" aria-label="Primary navigation">
       <a href="../index.html" class="">全部文章 (120)</a>
       <a href="../zh.html" class="">中文专栏 (70)</a>
       <a href="../en.html" class="active">English Guides (50)</a>
-      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
+      <a href="https://mineoxa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">主官网</a>
       <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">官方说明书</a>
-      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
-      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://github.com/lovehutaocute/Mineoxa/releases" target="_blank" rel="noopener noreferrer">下载 APK</a>
+      <a href="https://github.com/lovehutaocute/Mineoxa" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
   </div>
 </header>
@@ -43,7 +43,7 @@
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="../index.html">Home</a> /
     <a href="../category-en-overview.html">Overview &amp; Comparisons</a> /
-    <span>Open-Source Security &amp; Privacy in Minexa: No Root, Local Crash Analysis &amp; Loopback MCP</span>
+    <span>Open-Source Security &amp; Privacy in Mineoxa: No Root, Local Crash Analysis &amp; Loopback MCP</span>
   </nav>
   <article>
     <header class="article-header">
@@ -55,19 +55,19 @@
         <span>·</span>
         <span>3 min read</span>
       </div>
-      <h1>Open-Source Security &amp; Privacy in Minexa: No Root, Local Crash Analysis &amp; Loopback MCP</h1>
-      <p class="lead">A transparent look at Minexa's GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.</p>
-      <div class="card-meta"><span class="tag">#Minexa Security</span><span class="tag">#Open Source Minecraft Android</span><span class="tag">#GPLv3</span><span class="tag">#MCP Security</span></div>
+      <h1>Open-Source Security &amp; Privacy in Mineoxa: No Root, Local Crash Analysis &amp; Loopback MCP</h1>
+      <p class="lead">A transparent look at Mineoxa's GPLv3 codebase: path-traversal defenses, zero telemetry crash reporting, and strict Bearer + Origin checks on its MCP endpoint.</p>
+      <div class="card-meta"><span class="tag">#Mineoxa Security</span><span class="tag">#Open Source Minecraft Android</span><span class="tag">#GPLv3</span><span class="tag">#MCP Security</span></div>
     </header>
     <div class="article-body">
       <h2>Security Principles Built Into Every Layer</h2>
 <ul><li><strong>Zero Root Escalation</strong>: Server processes run strictly as unprivileged child processes via PTY (<code>libminexapty.so</code>) or <code>ProcessBuilder</code>.</li><li><strong>Archive Extraction Guards</strong>: TAR symlinks and hardlinks are ignored and canonical destination paths are enforced during modpack/server imports.</li><li><strong>Local-Only Crash Analysis</strong>: Crash logs and native <code>crash-reports/</code> are analyzed locally on-device by <code>CrashReportAnalyzer</code>—never uploaded automatically.</li><li><strong>Hardened MCP Server</strong>: Defaults to <code>127.0.0.1:8931</code>, enforces a 32-char hex Bearer token, and rejects any HTTP request bearing an <code>Origin</code> header with <code>403</code>.</li></ul>
       <div class="callout">
-  <strong>🚀 Try Minexa — Rootless Minecraft Server Manager for Android</strong>
+  <strong>🚀 Try Mineoxa — Rootless Minecraft Server Manager for Android</strong>
   <p>Supports Android 8.0–16 (arm64-v8a), 18 core options including Paper, Purpur, Fabric, Forge, NeoForge, PowerNukkitX, PocketMine-MP, Allay, and official BDS via box64.</p>
   <div class="cta-row">
-    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Download Latest APK on GitHub</a>
-    <a class="btn" href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">View Source Code (GPL v3.0)</a>
+    <a class="btn btn-primary" href="https://github.com/lovehutaocute/Mineoxa/releases" target="_blank" rel="noopener noreferrer">Download Latest APK on GitHub</a>
+    <a class="btn" href="https://github.com/lovehutaocute/Mineoxa" target="_blank" rel="noopener noreferrer">View Source Code (GPL v3.0)</a>
     <a class="btn" href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Manual</a>
   </div>
 </div>
@@ -77,30 +77,30 @@
     <h2>Related Guides &amp; Technical Articles</h2>
     <div class="grid"><article class="card">
   <div class="card-meta"><span class="tag">Overview &amp; Comparisons</span></div>
-  <h3><a href="en-minexa-rootless-android-minecraft-server-overview.html">Minexa: Run Full Minecraft Java &amp; Bedrock Servers on Android Without Root</a></h3>
-  <p>Meet Minexa v1.6.1 (formerly MineServe Mobile), an open-source GPLv3 Android app supporting Android 8.0–16 (targetSdk 36, 16 KB page-aligned) with 18 core options, AI Agent v1.4.9, box64 BDS, 95 MCP tools, and 5 locales.</p>
+  <h3><a href="en-minexa-rootless-android-minecraft-server-overview.html">Mineoxa: Run Full Minecraft Java &amp; Bedrock Servers on Android Without Root</a></h3>
+  <p>Meet Mineoxa v1.6.1 (formerly MineServe Mobile), an open-source GPLv3 Android app supporting Android 8.0–16 (targetSdk 36, 16 KB page-aligned) with 18 core options, AI Agent v1.4.9, box64 BDS, 95 MCP tools, and 5 locales.</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">Overview &amp; Comparisons</span></div>
-  <h3><a href="en-minexa-vs-manual-termux-hosting.html">Minexa vs. Manual Termux Server Setup: Why Native Runtime Architecture Matters</a></h3>
-  <p>Compare DIY Termux + proot shell scripts against Minexa&#x27;s pure-Kotlin APT client, four isolated runtimes, interactive PTY, and automated crash diagnostics.</p>
+  <h3><a href="en-minexa-vs-manual-termux-hosting.html">Mineoxa vs. Manual Termux Server Setup: Why Native Runtime Architecture Matters</a></h3>
+  <p>Compare DIY Termux + proot shell scripts against Mineoxa&#x27;s pure-Kotlin APT client, four isolated runtimes, interactive PTY, and automated crash diagnostics.</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">Overview &amp; Comparisons</span></div>
-  <h3><a href="en-minexa-cost-comparison-spare-phone-vs-vps.html">Spare Android Phone vs. Cloud VPS: The Economics of Hosting With Minexa</a></h3>
-  <p>Why a retired Snapdragon 865/870 phone running Minexa outperforms budget shared Minecraft hosts in RAM, NVMe/UFS speed, and long-term cost.</p>
+  <h3><a href="en-minexa-cost-comparison-spare-phone-vs-vps.html">Spare Android Phone vs. Cloud VPS: The Economics of Hosting With Mineoxa</a></h3>
+  <p>Why a retired Snapdragon 865/870 phone running Mineoxa outperforms budget shared Minecraft hosts in RAM, NVMe/UFS speed, and long-term cost.</p>
 </article><article class="card">
   <div class="card-meta"><span class="tag">Overview &amp; Comparisons</span></div>
-  <h3><a href="en-minexa-material3-ui-and-widgets-tour.html">Inside Minexa&#x27;s Material 3 Interface: 7 Navigation Tabs, 24 Subpages &amp; 4 Home Widgets</a></h3>
-  <p>Explore Minexa&#x27;s Jetpack Compose Material 3 layout, custom back-stack navigation, `.mctheme` skinning engine, and four interactive Android home-screen widgets.</p>
+  <h3><a href="en-minexa-material3-ui-and-widgets-tour.html">Inside Mineoxa&#x27;s Material 3 Interface: 7 Navigation Tabs, 24 Subpages &amp; 4 Home Widgets</a></h3>
+  <p>Explore Mineoxa&#x27;s Jetpack Compose Material 3 layout, custom back-stack navigation, `.mctheme` skinning engine, and four interactive Android home-screen widgets.</p>
 </article></div>
   </section>
 </main>
 <footer class="site-footer">
   <div class="container">
-    <p><strong>Minexa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
+    <p><strong>Mineoxa (MineServe Mobile)</strong> · Open-source Android Minecraft Server Manager (GPL v3.0+).</p>
     <p>
-      <a href="https://github.com/lovehutaocute/Minexa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
-      <a href="https://github.com/lovehutaocute/Minexa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
-      <a href="https://minexa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
+      <a href="https://github.com/lovehutaocute/Mineoxa" target="_blank" rel="noopener noreferrer">GitHub Repository</a> ·
+      <a href="https://github.com/lovehutaocute/Mineoxa/releases" target="_blank" rel="noopener noreferrer">Latest APK Releases</a> ·
+      <a href="https://mineoxa.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Website</a> ·
       <a href="https://manual.xn--fjqu03a.top" target="_blank" rel="noopener noreferrer">Official Chinese Manual</a> ·
       <a href="../sitemap.xml">Sitemap</a> ·
       <a href="../feed.xml">RSS Feed</a> ·
